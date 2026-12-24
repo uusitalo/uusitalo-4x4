@@ -11,6 +11,8 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 - Get out and walk, run, climb and swim. Get into any other car: seven kinds, each with its own weight, engine and grip.
 - Guns, grenades and remote charges, and an M249 on the roll bar. Police, money, shops and garages.
 - Multiplayer: up to 16 players in the same world, Mac, Windows and Linux together. Ride in a friend's car or stand at the gun on their roll bar.
+- Jobs with the way shown on the map: deliveries, taxi, towing and timber. Races on eight street circuits and seven forest trails, against computer drivers and friends.
+- Tune and paint any car, and keep up to eight in your garage.
 - Highway 8 from Turku to Reposaari, 168 km, and the islands with their ferries.
 - Mud, snow, rain, fog, day and night. Traffic and people in town.
 - A car radio with live Finnish stations and your own music.
@@ -21,6 +23,7 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 |---|---|
 | ![The Ranger and its driver](docs/img/ranger.jpg) | ![An explosion](docs/img/explosion.jpg) |
 | ![Box trailer on a forest trail](docs/img/box-trailer.jpg) | ![Log trailer](docs/img/log-trailer.jpg) |
+| ![Logs from a forest road, a job](docs/img/jobs.jpg) | ![Two players in one Ranger](docs/img/together.jpg) |
 | ![Ferry pier on an island](docs/img/island.jpg) | ![Reposaari](docs/img/reposaari.jpg) |
 | ![The map](docs/img/map.jpg) | ![At night](docs/img/night.jpg) |
 
@@ -86,12 +89,14 @@ If it does not start, the reason is in `uusitalo4x4-error.txt` in your user fold
 | On foot: choose a gun, set off charges | 1 to 5, G | LB and RB, D-pad right |
 | On foot: torch | L | |
 | Shop, or the M249 behind the truck | E on foot, F in the car | X |
+| Way to a place on the big map | Shift + click | |
+| Join a race one is invited to | J | D-pad left |
 | Write to other players, who is here | Z, Tab | |
 | Menu, all keys | Esc, F1 | Start |
 
 Low range (4L) engages only at a standstill.
 
-If it runs slowly: Settings > Graphics: Medium or Low, and a shorter drawing distance. T shows the frame rate.
+If it runs slowly: Settings > Graphics: Medium or Low, and a shorter drawing distance. Settings > Show FPS shows the frame rate.
 
 ## Playing together
 

@@ -1,5 +1,35 @@
 # Uusitalo 4x4, changes
 
+## 2.5.0 (24 December 2026)
+Jobs (Esc > Jobs)
+- Deliveries against the clock, taxi rides where a smooth ride gives a tip, broken cars to the garage on your trailer, and timber from forest roads.
+- A blue line on both maps shows the way. Friends who ride along get the same pay.
+- Shift + click on the big map marks any place, and the line leads there.
+
+Races (Esc > Races)
+- Eight street circuits in Turku, Kaarina, Laitila and Rauma, and seven forest trails, the Häämäki loop among them.
+- Against computer drivers in the same kind of car as yours, and against other players: they get an invitation and join with J. Money for the first three.
+
+Garages
+- Every car can be tuned: engine, tyres and suspension. Fourteen colours.
+- Keep up to eight cars. Every garage gives them back.
+
+Easier off road
+- Grass and gravel have more grip, and grass is not as soft.
+- Driving help: the car eases the throttle when the wheels spin and helps to hold the tail. Off, Normal or Strong in Settings.
+- 4H turns on by itself on soft ground and off on a hard road. It can be turned off under Truck.
+
+Multiplayer
+- You choose where you start: next to the others, where you were last, a place you pick on the map, or a random place.
+- Wheel tracks and brake lights of the other players' cars.
+- The game goes on for the others when your window is minimized.
+- If the driver leaves the game, the car stays and one of the riders gets the wheel.
+
+Other
+- Settings > Show FPS keeps the frame rate on the screen.
+- Go to a random place, in the menu.
+- Fixed: a wheel pressed straight against a rock or a wall could stop the game.
+
 ## 2.4.0 (24 December 2026)
 Multiplayer
 - Up to 16 players in the same world, on Mac, Windows and Linux together. Everyone needs the same version.
