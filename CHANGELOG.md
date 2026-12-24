@@ -1,0 +1,57 @@
+# Uusitalo 4x4, changes
+
+## 2.1.0 (24 December 2026)
+- Trailers: a one-axle box trailer (up to 1000 kg of firewood) and a two-axle flat trailer (up to 2500 kg of logs). They have their own weight, springs, tyres and tow ball, push and pull the truck, swing, fold when reversed badly and hit trees. The two-axle one and any heavier than 750 kg brake by themselves.
+- Engine power from 50 to 300 %, under Truck.
+- Drawing distance: 1 km, 1.8 km, 2.6 km (now the standard) or 3.3 km. Before, trees ended at 1.1 km and houses at 1.5 km.
+- Grass and close trees can also be drawn further away.
+- Clear weather is clearer.
+
+## 2.0.1 (24 December 2026)
+- Fixed: on a gamepad the hand brake (A), horn (left stick press) and winch pull (B) stayed on after the button was let go.
+- Gamepad vibration is back on Linux: soft ground, scraping and hits. It can be switched off in Settings.
+- The map works with one stick: left stick moves, right stick zooms, A goes there, B closes. Menus also follow the left stick.
+
+## 2.0.0 (24 December 2026)
+Own engine
+- The whole game is now one program written for it in Rust, for Mac (Metal) and Linux (Vulkan). Godot is no longer used.
+- Automatic resolution holds the frame rate.
+One map
+- Turku, Raisio and everything around them, 585 square kilometres, with no loading while driving: 5 million trees where the laser scans and canopy data show them, 70,000 houses with their real outlines and measured heights, real roads and bridges, 1,200 place names.
+- Häämäki and Kakskerta are part of the same map, so you can drive from one to the other.
+- 14 trails and 4 longer drives on real roads. Forest trails start in four-wheel drive.
+- The engine no longer overheats from hard work in low gears, only when the radiator is broken.
+A living town
+- Cars, vans, trucks and buses follow the real road net, keep their distance, slow down for bends and give way. They can be hit and pushed.
+- Parked cars, people on the pavements who step out of the way, white lines and zebra crossings.
+- At night lit windows, street lamps and headlights. The clock can stand still, run in real time or run fast.
+Sound
+- All sounds are new and made from real recordings. The old ones were made by the computer, and their short ringing tones were the dripping, dribbling noise.
+- Fixed: the countdown beep of the trails repeated a dozen times in a row.
+Trail times from 1.x are not comparable.
+
+## 1.1.0 (23 December 2026)
+Crash damage
+- The body dents and scrapes where it is hit. Bonnet, doors, tailgate and bumpers come loose, swing, and tear off in hard crashes.
+- Windscreen cracks, side windows and headlights break.
+- Realistic mode: leaking radiator and overheating, less engine power, bent steering, broken shock absorbers, punctures from sharp stones.
+- K repairs everything (60 s penalty on a trail). Damage can be turned off or set to looks only under Truck.
+- Thin trees snap and fall when hit hard enough. Thick ones do not.
+Graphics
+- Puddles and paint reflect the forest, sunbeams through trees, sharper spruce and pine branches, sharper ground close up, darker shade under trees.
+- Flowers, young spruces, stumps and fallen trunks. Stumps and trunks are solid and can be driven over; some lie across the trails.
+- Rain drops on the windows. Branches bend around the truck instead of growing into the cab.
+Trail times from 1.0 are not comparable, because of the trunks.
+
+## 1.0.1 (23 December 2026)
+- Fixed: 4H/4L, diff lock, lights, engine, map, winch, tyre pressure, reset, figures and help did not react to keys or gamepad buttons.
+- Fixed: clicking a place on the big map now goes by the exact click position.
+- R now says so when it puts the truck back outside a trail.
+
+## 1.0.0 (23 December 2026)
+First version.
+- Two real places, 2 x 2 km each: Häämäki and Kakskerta, from survey heights, laser scans, map database and aerial photos.
+- About 137,000 trees where the laser scans found them, bridges, houses, power lines, water.
+- Seven 4x4 trails, free driving, seasons, weather and time of day.
+- Own truck physics at 240 steps a second: engine, turbo, clutch, gearbox, 2H/4H/4L, limited slip and diff lock, torsion bars, leaf springs, tyres, soft ground, ruts, winch.
+- Keyboard, gamepad and steering wheel.
