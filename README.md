@@ -4,7 +4,7 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 
 ![The Ranger in the forest](docs/img/title.jpg)
 
-**[Download the latest version](https://github.com/uusitalo/uusitalo-4x4/releases/latest)** · [Changes](CHANGELOG.md) · [Page](https://uusitalo.github.io/uusitalo-4x4/)
+**[Download the latest version](https://github.com/uusitalo/uusitalo-4x4/releases)** · [Changes](CHANGELOG.md) · [Page](https://uusitalo.github.io/uusitalo-4x4/)
 
 - Real physics: engine torque, gearbox, low range, diff lock, springs and shock absorbers, tyre grip and pressure, weight, trailers.
 - The ground, roads, bridges, houses and trees come from survey data and laser scans.
