@@ -10,6 +10,7 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 - The ground, roads, bridges, houses and trees come from survey data and laser scans.
 - Get out and walk, run, climb and swim. Get into any other car: seven kinds, each with its own weight, engine and grip.
 - Guns, grenades and remote charges, and an M249 on the roll bar. Police, money, shops and garages.
+- Multiplayer: up to 16 players in the same world, Mac, Windows and Linux together. Ride in a friend's car or stand at the gun on their roll bar.
 - Highway 8 from Turku to Reposaari, 168 km, and the islands with their ferries.
 - Mud, snow, rain, fog, day and night. Traffic and people in town.
 - A car radio with live Finnish stations and your own music.
@@ -77,7 +78,7 @@ If it does not start, the reason is in `uusitalo4x4-error.txt` in your user fold
 | Radio on or off, next, back | O, N, J | LB, RB (automatic shifting) |
 | Tyre pressure | , and . | |
 | Back on the wheels | R | press the right stick |
-| Repair | K | |
+| Repair on the spot, 1000 € (a garage does it for 250 €) | K | |
 | Camera, map, lights | C, M, L | tap Y, Back, D-pad right |
 | Get in or out | Enter | hold Y in the car, Y on foot |
 | On foot: walk, run, jump and climb, crouch | W A S D, Shift, Space, X | left stick, press it, A, press right stick |
@@ -85,11 +86,55 @@ If it does not start, the reason is in `uusitalo4x4-error.txt` in your user fold
 | On foot: choose a gun, set off charges | 1 to 5, G | LB and RB, D-pad right |
 | On foot: torch | L | |
 | Shop, or the M249 behind the truck | E on foot, F in the car | X |
+| Write to other players, who is here | Z, Tab | |
 | Menu, all keys | Esc, F1 | Start |
 
 Low range (4L) engages only at a standstill.
 
 If it runs slowly: Settings > Graphics: Medium or Low, and a shorter drawing distance. T shows the frame rate.
+
+## Playing together
+
+Everyone needs the same version. Menu > **Multiplayer**.
+
+- **Same network:** one player presses **Open the game**. The others see it in the list.
+- **Over the internet:** the one who opens the game opens UDP port 27444 in the router and gives the public address. The others write it under **By address** and press **Join**.
+- If Windows or macOS asks whether the game may use the network, allow it.
+
+## Server for Docker and Unraid
+
+A server that runs all the time. It needs no graphics card and about 1 MB of memory. The image is half a megabyte.
+
+**Unraid:** open the terminal and run these two lines:
+
+```
+curl -L https://uusitalo.github.io/uusitalo-4x4/server/uusitalo4x4-server.tar | docker load
+curl -Lo /boot/config/plugins/dockerMan/templates-user/my-Uusitalo4x4-Server.xml https://uusitalo.github.io/uusitalo-4x4/server/uusitalo4x4-server.xml
+```
+
+Then **Docker > Add Container**, choose **Uusitalo4x4-Server** as the template, set the name and password, and press **Apply**.
+
+**Any other Docker:**
+
+```
+curl -L https://uusitalo.github.io/uusitalo-4x4/server/uusitalo4x4-server.tar | docker load
+docker run -d --name uusitalo4x4 --restart unless-stopped -p 27444:27444/udp \
+  -e SERVER_NAME="My game" -e PASSWORD=secret uusitalo4x4-server
+```
+
+Players write the server's address under **Multiplayer > By address**. For players from the internet, open UDP port 27444 in the router. To update, stop the container, run the first line again and start it as new: the players' game and the server need the same version.
+
+| Setting | Without it | |
+|---|---|---|
+| `SERVER_NAME` | Uusitalo 4x4 | shown to the players |
+| `PASSWORD` | none | needed to join |
+| `ADMIN_PASSWORD` | none | who joins with this one can change the time, season and weather from the menu |
+| `MAX_PLAYERS` | 16 | 1 to 32 |
+| `SEASON` | summer | summer, autumn, winter |
+| `WEATHER` | changing | changing, clear, cloudy, rain, fog |
+| `TIME` | 12:00 | time of day at the start |
+| `CLOCK` | fast | fast (a day in 48 minutes), real, still |
+| `PLAYERS_CAN_HURT` | yes | yes, no |
 
 ## Your own music
 

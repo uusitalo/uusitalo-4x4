@@ -58,6 +58,7 @@ footer.in{padding:46px 24px 60px;color:var(--dim);font-size:16px}
 <li>Ground, roads, bridges, houses and trees come from survey data and laser scans.</li>
 <li>Get out and walk, run, climb and swim. Get into any other car: seven kinds, each with its own weight, engine and grip.</li>
 <li>Guns, grenades and remote charges, and an M249 on the roll bar. Police, money, shops and garages.</li>
+<li>Multiplayer: up to 16 players in the same world, on Mac, Windows and Linux together. Ride in a friend's car or stand at the gun on their roll bar.</li>
 <li>Highway 8 from Turku to Reposaari, 168 km, and the islands with their ferries.</li>
 <li>A car radio with live Finnish stations and your own music.</li>
 <li>Mud, snow, rain, fog, day and night.</li>
@@ -67,6 +68,7 @@ footer.in{padding:46px 24px 60px;color:var(--dim);font-size:16px}
 </ul>
 </section>
 <section class="pics">
+<img src="img/together.jpg" alt="Two players: one drives the Ranger, the other stands at the gun on its roll bar" loading="lazy">
 <img src="img/ranger.jpg" alt="The Ranger with its driver and the M249 on the roll bar" loading="lazy">
 <img src="img/explosion.jpg" alt="A grenade goes off behind a parked estate car" loading="lazy">
 <img src="img/foot.jpg" alt="The driver on foot behind the Ranger" loading="lazy">
@@ -111,6 +113,43 @@ cd "Uusitalo 4x4"
 <p>This version is new and has not been tried on many computers yet. If it does not start, the reason is in <code>uusitalo4x4-error.txt</code> in your user folder.</p>
 </div>
 </section>
+<section id="together">
+<div class="box">
+<h2>Playing together</h2>
+<p>Everyone needs the same version. Press <b>Multiplayer</b> in the menu.</p>
+<ul>
+<li><b>Same network:</b> one player presses <b>Open the game</b>. The others see it in the list.</li>
+<li><b>Over the internet:</b> the one who opens the game opens UDP port 27444 in the router and gives the public address. The others write it under <b>By address</b> and press <b>Join</b>.</li>
+</ul>
+<p>If Windows or macOS asks whether the game may use the network, allow it.</p>
+</div>
+<div class="box" id="server">
+<h2>Server for Docker and Unraid</h2>
+<p>A server that runs all the time. It needs no graphics card and about 1 MB of memory.</p>
+<h3>Unraid</h3>
+<p>Open the terminal and run these two lines:</p>
+<pre>curl -L https://uusitalo.github.io/uusitalo-4x4/server/uusitalo4x4-server.tar | docker load
+curl -Lo /boot/config/plugins/dockerMan/templates-user/my-Uusitalo4x4-Server.xml https://uusitalo.github.io/uusitalo-4x4/server/uusitalo4x4-server.xml</pre>
+<p>Then open <b>Docker &gt; Add Container</b>, choose <b>Uusitalo4x4-Server</b> as the template, set the name and password, and press <b>Apply</b>.</p>
+<h3>Any other Docker</h3>
+<pre>curl -L https://uusitalo.github.io/uusitalo-4x4/server/uusitalo4x4-server.tar | docker load
+docker run -d --name uusitalo4x4 --restart unless-stopped -p 27444:27444/udp \
+  -e SERVER_NAME="My game" -e PASSWORD=secret uusitalo4x4-server</pre>
+<p>Players write the server's address under <b>Multiplayer &gt; By address</b>. For players from the internet, open UDP port 27444 in the router.</p>
+<table>
+<tr><th>Setting</th><th>Without it</th><th></th></tr>
+<tr><td><code>SERVER_NAME</code></td><td>Uusitalo 4x4</td><td>shown to the players</td></tr>
+<tr><td><code>PASSWORD</code></td><td>none</td><td>needed to join</td></tr>
+<tr><td><code>ADMIN_PASSWORD</code></td><td>none</td><td>who joins with this one can change the time, season and weather from the menu</td></tr>
+<tr><td><code>MAX_PLAYERS</code></td><td>16</td><td>1 to 32</td></tr>
+<tr><td><code>SEASON</code></td><td>summer</td><td>summer, autumn, winter</td></tr>
+<tr><td><code>WEATHER</code></td><td>changing</td><td>changing, clear, cloudy, rain, fog</td></tr>
+<tr><td><code>TIME</code></td><td>12:00</td><td>time of day at the start</td></tr>
+<tr><td><code>CLOCK</code></td><td>fast</td><td>fast (a day in 48 minutes), real, still</td></tr>
+<tr><td><code>PLAYERS_CAN_HURT</code></td><td>yes</td><td>yes, no</td></tr>
+</table>
+</div>
+</section>
 <section>
 <h2>Keys</h2>
 <table>
@@ -124,7 +163,7 @@ cd "Uusitalo 4x4"
 <tr><td>Ferry, at a pier</td><td>F</td><td>X</td></tr>
 <tr><td>Radio on or off, next, back</td><td>O, N, J</td><td>LB, RB (automatic)</td></tr>
 <tr><td>Back on the wheels</td><td>R</td><td>press right stick</td></tr>
-<tr><td>Repair</td><td>K</td><td></td></tr>
+<tr><td>Repair on the spot, 1000 € (a garage does it for 250 €)</td><td>K</td><td></td></tr>
 <tr><td>Camera, map, lights</td><td>C, M, L</td><td>tap Y, Back, D-pad right</td></tr>
 <tr><td>Get in or out</td><td>Enter</td><td>hold Y in the car, Y on foot</td></tr>
 <tr><td>On foot: walk, run, jump and climb, crouch</td><td>W A S D, Shift, Space, X</td><td>left stick, press it, A, press right stick</td></tr>
@@ -132,6 +171,7 @@ cd "Uusitalo 4x4"
 <tr><td>On foot: choose a gun, set off charges</td><td>1 to 5, G</td><td>LB and RB, D-pad right</td></tr>
 <tr><td>On foot: torch</td><td>L</td><td></td></tr>
 <tr><td>Shop, or the M249 behind the truck</td><td>E on foot, F in the car</td><td>X</td></tr>
+<tr><td>Write to other players, who is here</td><td>Z, Tab</td><td></td></tr>
 <tr><td>Menu, all keys</td><td>Esc, F1</td><td>Start</td></tr>
 </table>
 </section>

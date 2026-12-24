@@ -1,5 +1,24 @@
 # Uusitalo 4x4, changes
 
+## 2.4.0 (24 December 2026)
+Multiplayer
+- Up to 16 players in the same world, on Mac, Windows and Linux together. Everyone needs the same version.
+- Open a game on your own computer or join one: games in the same network appear in a list, others by address. A password if you want one.
+- Ride in a friend's car, or stand at the M249 on their roll bar while they drive.
+- Shared: cars with their dents and loads, traffic, people, police, explosions, felled trees, bent lamps, time and weather.
+- Players can hurt each other, or not: the one who opens the game chooses.
+- Names over the players, on both maps too. Z writes to the others, Tab shows who is here, and the menu takes you to another player.
+- A server of its own for Docker and Unraid (up to 32 players). It needs no graphics card and next to no memory.
+
+Money
+- K repairs on the spot for 1000 €. A garage does the same for 250 €. On a trail against the clock K still costs 60 seconds and no money.
+- Going to another place on the map and Bring my Ranger here no longer repair the truck for nothing. A burned out Ranger is replaced for 1000 €, or for what you have if that is less.
+
+Other
+- Nine looks for your own character, under Multiplayer.
+- The engines of other players' cars are heard, and their horns.
+- Parked cars are always the same ones in the same places.
+
 ## 2.3.1 (24 December 2026)
 - Getting into a car could leave you in the free flying camera, where the car does not obey. C now goes only through the normal cameras, and getting in always gives a normal view.
 - The free camera is Shift + C (gamepad: press the left stick and Y). C goes back to the car.
