@@ -8,6 +8,8 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 
 - Real physics: engine torque, gearbox, low range, diff lock, springs and shock absorbers, tyre grip and pressure, weight, trailers.
 - The ground, roads, bridges, houses and trees come from survey data and laser scans.
+- Get out and walk, run, climb and swim. Get into any other car: seven kinds, each with its own weight, engine and grip.
+- Guns, grenades and remote charges, and an M249 on the roll bar. Police, money, shops and garages.
 - Highway 8 from Turku to Reposaari, 168 km, and the islands with their ferries.
 - Mud, snow, rain, fog, day and night. Traffic and people in town.
 - A car radio with live Finnish stations and your own music.
@@ -16,6 +18,7 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 
 | | |
 |---|---|
+| ![The Ranger and its driver](docs/img/ranger.jpg) | ![An explosion](docs/img/explosion.jpg) |
 | ![Box trailer on a forest trail](docs/img/box-trailer.jpg) | ![Log trailer](docs/img/log-trailer.jpg) |
 | ![Ferry pier on an island](docs/img/island.jpg) | ![Reposaari](docs/img/reposaari.jpg) |
 | ![The map](docs/img/map.jpg) | ![At night](docs/img/night.jpg) |
@@ -75,7 +78,13 @@ If it does not start, the reason is in `uusitalo4x4-error.txt` in your user fold
 | Tyre pressure | , and . | |
 | Back on the wheels | R | press the right stick |
 | Repair | K | |
-| Camera, map, lights | C, M, L | Y, Back, D-pad right |
+| Camera, map, lights | C, M, L | tap Y, Back, D-pad right |
+| Get in or out | Enter | hold Y in the car, Y on foot |
+| On foot: walk, run, jump and climb, crouch | W A S D, Shift, Space, X | left stick, press it, A, press right stick |
+| On foot: shoot, aim, reload | mouse left, right, R | RT, LT, X |
+| On foot: choose a gun, set off charges | 1 to 5, G | LB and RB, D-pad right |
+| On foot: torch | L | |
+| Shop, or the M249 behind the truck | E on foot, F in the car | X |
 | Menu, all keys | Esc, F1 | Start |
 
 Low range (4L) engages only at a standstill.

@@ -1,5 +1,23 @@
 # Uusitalo 4x4, changes
 
+## 2.3.0 (24 December 2026)
+On foot
+- Get out of the truck anywhere (Enter, or hold Y on a gamepad). Walk, run, crouch, jump, swim, climb on cars, rocks and rails. Over the shoulder or through your own eyes (C). A torch for the dark (L).
+- New people everywhere: real-looking bodies, faces and clothes, and you see yourself at the wheel.
+- Guns: pistol, assault rifle, M249 machine gun, hand grenades and remote charges, with aiming, recoil and reloading. Out of the car window the pistol works too.
+- An M249 on the Ranger's roll bar. Stand behind the truck and press E. It can be taken off under Truck.
+- Explosions throw cars, fell trees, break windows and leave a hole in soft ground. Cars that are shot or crashed enough smoke, burn and blow up.
+Other cars
+- Get into any car: saloon, small hatchback, estate, city SUV, van, city bus or box truck. Each has its own weight, engine, gears, springs, drive and grip, and an inside with a steering wheel.
+- Places on the map (C) always have cars to take.
+- All cars have new, much better shapes. Other cars get dents and real physics when they are hit.
+Town
+- Police with a wanted level from one to five stars. They follow by road, get out, arrest and shoot. Hide, or paint the car. They can be turned off in the settings.
+- Money, health and a protective vest. Gun shops, garages (repair, paint), hospitals and a buyer of cars, all marked on the map.
+- People run from shots, and drivers speed up.
+Lighter
+- The Ranger has 90 000 triangles instead of 256 000 and looks the same. Farther away and in shadows, all cars and people use lighter models. A whole picture has about a quarter fewer triangles.
+
 ## 2.2.0 (24 December 2026)
 A much bigger map: 2548 square kilometres instead of 585
 - Highway 8 from Turku through Laitila, Rauma and Pori all the way to Reposaari.

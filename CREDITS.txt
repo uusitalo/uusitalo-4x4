@@ -3,5 +3,7 @@ data, orthophotos. Licence CC BY 4.0, https://www.maanmittauslaitos.fi/en/openda
 Contains data from the Finnish Forest Centre (Metsäkeskus): canopy height model and forest grid data. Licence CC BY 4.0.
 Changed: trails, small bumps, mud, stones, road paint, lamps, cars and people were added; tree kinds are estimates.
 Scanned trees, stumps, stones and ground textures: Poly Haven, CC0. Sounds: recordings from freesound.org, CC0.
+People: bodies, clothes, hair and skins from the MakeHuman project, CC0. Pistol: Poly Haven, CC0. Sounds of guns, steps and the
+siren were made for this game.
 Fonts: Barlow, SIL Open Font License 1.1.
 The game program is written for this game in Rust. The free libraries it uses are listed in THIRD-PARTY.txt.
