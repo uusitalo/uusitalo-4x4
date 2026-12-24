@@ -1,6 +1,6 @@
 # Uusitalo 4x4
 
-A realistic four-wheel drive simulation with a Ford Ranger, on the real ground of Turku and Raisio in Finland. It has its own engine, written in Rust. Runs on Mac and Linux.
+A realistic four-wheel drive simulation with a Ford Ranger, on the real ground of Turku, the archipelago and the road to Reposaari in Finland: 2548 square kilometres. It has its own engine, written in Rust. Runs on Mac, Windows and Linux.
 
 ![The Ranger in the forest](docs/img/title.jpg)
 
@@ -8,14 +8,17 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 
 - Real physics: engine torque, gearbox, low range, diff lock, springs and shock absorbers, tyre grip and pressure, weight, trailers.
 - The ground, roads, bridges, houses and trees come from survey data and laser scans.
+- Highway 8 from Turku to Reposaari, 168 km, and the islands with their ferries.
 - Mud, snow, rain, fog, day and night. Traffic and people in town.
+- A car radio with live Finnish stations and your own music.
 - Crash damage that also breaks the truck: radiator, steering, tyres, lights.
 - Keyboard, gamepad or steering wheel.
 
 | | |
 |---|---|
 | ![Box trailer on a forest trail](docs/img/box-trailer.jpg) | ![Log trailer](docs/img/log-trailer.jpg) |
-| ![In the city](docs/img/city.jpg) | ![At night](docs/img/night.jpg) |
+| ![Ferry pier on an island](docs/img/island.jpg) | ![Reposaari](docs/img/reposaari.jpg) |
+| ![The map](docs/img/map.jpg) | ![At night](docs/img/night.jpg) |
 
 ## Install on a Mac
 
@@ -47,9 +50,15 @@ cd "Uusitalo 4x4"
 
 If it does not start, the reason is in `uusitalo4x4-error.txt` in your home folder.
 
-## Windows
+## Install on Windows
 
-Not available yet. A Windows 10/11 version is being made.
+Needs 64-bit Windows 10 or 11 and a graphics card with up-to-date drivers. This version is new: it runs in our tests, but has not been tried on many computers yet.
+
+1. Download `Uusitalo4x4-windows-….zip` and unzip the whole folder. The game does not run from inside the zip.
+2. Run `uusitalo4x4.exe`.
+3. If a blue "Windows protected your PC" box comes up, press **More info** and **Run anyway**. It comes because the program is not signed.
+
+If it does not start, the reason is in `uusitalo4x4-error.txt` in your user folder.
 
 ## Keys
 
@@ -61,6 +70,8 @@ Not available yet. A Windows 10/11 version is being made.
 | 2H / 4H / 4L | 1 / 2 / 3 | D-pad up, down |
 | Rear diff lock | X | D-pad left |
 | Winch: hook, pull, let out | F, G, B | X, B |
+| Ferry, at a pier | F | X |
+| Radio on or off, next, back | O, N, J | LB, RB (automatic shifting) |
 | Tyre pressure | , and . | |
 | Back on the wheels | R | press the right stick |
 | Repair | K | |
@@ -70,6 +81,10 @@ Not available yet. A Windows 10/11 version is being made.
 Low range (4L) engages only at a standstill.
 
 If it runs slowly: Settings > Graphics: Medium or Low, and a shorter drawing distance. T shows the frame rate.
+
+## Your own music
+
+Put mp3, m4a, flac, ogg or wav files in a folder named `Uusitalo 4x4` inside your Music folder and choose Own music on the radio. More stations: a file `radio.txt` in the same folder, one a line: `Name | https://address`.
 
 ## Signing the Mac app
 

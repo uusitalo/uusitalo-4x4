@@ -1,5 +1,25 @@
 # Uusitalo 4x4, changes
 
+## 2.2.0 (24 December 2026)
+A much bigger map: 2548 square kilometres instead of 585
+- Highway 8 from Turku through Laitila, Rauma and Pori all the way to Reposaari.
+- The islands: Naantali, Rymättylä, Parainen, Nauvo, Korppoo, Houtskari, Iniö, Kustavi and others, with their real roads, houses, forests and shores.
+- Ferries: stop at a pier and press F (X on a gamepad) to choose where to go. The truck, its load, trailer and dents stay as they are.
+- 7 new forest trails and 7 new drives on real roads. The longest is Turku to Reposaari, 168 km.
+- The map shows where you can drive (the bright part), the piers, and sharp roads when zoomed in.
+Radio
+- 26 live Finnish stations, and your own songs from Music / Uusitalo 4x4. Clear in the cab, muffled outside.
+- O on and off, N next, J back, P skips an own song. With automatic shifting LB and RB on a gamepad. Volume and all stations under Radio in the menu.
+Bridges and roads
+- Bridges no longer hang across the roads under them. 150 crossings were too low and now have room for the truck and the traffic. Two junctions in Turku and Raisio that are newer than the laser data are still flat.
+- Bridge pillars no longer stand in the lanes.
+- Bridge rails, pillars and power poles are solid. A street lamp breaks off when hit hard.
+- Sharp holes in main roads are filled.
+Other
+- On the roof or side, the game tells how to get up (R, or press the right stick).
+- R on a bridge puts the truck back on the bridge, not under it.
+- New: Windows 10 and 11 version.
+
 ## 2.1.0 (24 December 2026)
 - Trailers: a one-axle box trailer (up to 1000 kg of firewood) and a two-axle flat trailer (up to 2500 kg of logs). They have their own weight, springs, tyres and tow ball, push and pull the truck, swing, fold when reversed badly and hit trees. The two-axle one and any heavier than 750 kg brake by themselves.
 - Engine power from 50 to 300 %, under Truck.
