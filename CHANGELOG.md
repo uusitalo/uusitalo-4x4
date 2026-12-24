@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.3.1 (24 December 2026)
+- Getting into a car could leave you in the free flying camera, where the car does not obey. C now goes only through the normal cameras, and getting in always gives a normal view.
+- The free camera is Shift + C (gamepad: press the left stick and Y). C goes back to the car.
+
 ## 2.3.0 (24 December 2026)
 On foot
 - Get out of the truck anywhere (Enter, or hold Y on a gamepad). Walk, run, crouch, jump, swim, climb on cars, rocks and rails. Over the shoulder or through your own eyes (C). A torch for the dark (L).
