@@ -1,5 +1,26 @@
 # Uusitalo 4x4, changes
 
+## 2.8.0 (25 December 2026)
+Work of the other kind
+- Four new jobs from people in the street and in bars: take a man in hiding to a ship, drive boxes past police checks, take a car from Conmando's yard, and a contract. Others want the same things: they block the road and shoot.
+- Conmando, the Valkyries and Turkusoft. The Valkyries are hired men in green 4x4s with a winged shield; make enemies and there is a contract on you. Turkusoft is the local military, and helps the police from four stars up. Each side has camouflage of its own, and when the Valkyries and Turkusoft meet, they fight.
+- How each side sees you is kept, and it matters.
+- Things happen by themselves: a broken-down car, a bag on the road, a thief, a shooting, a driver who wants to race. Settings > Things that happen by themselves.
+
+You
+- A pack to carry things in, square by square (I). Three sizes of pack, a holster, a sling and a belt. What does not fit stays behind.
+- A home in Häämäki: free healing, sleep, a safe for money and a store for guns and goods. What is at home is safe if you die or are caught.
+- First aid from the pack with H.
+- Five saves of your own: Esc > Save and load, and Load in the first menu.
+
+Driving
+- Traffic lights at 174 junctions. Cars keep to the right, stop at red and wait at the line. Driving through red in front of the police is noticed.
+- Cars use fuel. 94 petrol stations stand where they do in reality, and all have working pumps. An empty tank: K pours in a jerry can or calls for help. Settings > Cars use fuel.
+- New dashboard: speed, revs, gear, fuel, how far it lasts, and the radio. The old tyre panel is under Settings > Tyre and tilt panel.
+- The navigator has a new, clearer and louder voice, and the radio goes quieter while it speaks.
+- Change cars during a job and the customer or the goods come along.
+- Shot tyres go flat at once, and it shows. People sit in the cars, and can be hit.
+
 ## 2.7.0 (25 December 2026)
 Updates and servers
 - Small updates: the main menu shows when a new version is out, and Update fetches only what has changed, not the whole game. Settings > New versions. This is the last version that has to be downloaded whole, unless the map changes.

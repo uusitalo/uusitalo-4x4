@@ -11,6 +11,9 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 - Get out and walk, run, climb and swim. Get into any other car: seven kinds, each with its own weight, engine and grip.
 - Guns, grenades and remote charges, and an M249 on the roll bar. Police, money and garages. A gun shop, Matriarkka, one walks into.
 - 438 real places: stores, petrol stations, cafés and bars, and landmarks from Turku Castle to village churches. A night club to go to.
+- A home, a pack to carry things in square by square, and five saves of your own.
+- Three sides that remember what you do: the gang Conmando, the Valkyries for hire, and Turkusoft, the local military. Jobs of the other kind, and things that happen on the road by themselves.
+- Traffic lights and traffic that keeps the rules. Cars use fuel, and the petrol stations are where they are in reality.
 - A navigator with a voice, and new versions as small updates in the game.
 - Multiplayer: up to 16 players in the same world, Mac, Windows and Linux together. Ride in a friend's car or stand at the gun on their roll bar.
 - A career that starts with an old small car, and a Ford Ranger to earn. Or free drive with everything open.
@@ -28,6 +31,7 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 |---|---|
 | ![A street in Turku](docs/img/city.jpg) | ![Spruces by the river Aura](docs/img/river.jpg) |
 | ![Turku Cathedral](docs/img/cathedral.jpg) | ![The night club Revontuli](docs/img/club.jpg) |
+| ![The pack and the store at home](docs/img/pack.jpg) | ![At the pumps](docs/img/fuel.jpg) |
 | ![The Ranger and its driver](docs/img/ranger.jpg) | ![An explosion](docs/img/explosion.jpg) |
 | ![Box trailer on a forest trail](docs/img/box-trailer.jpg) | ![Log trailer](docs/img/log-trailer.jpg) |
 | ![Logs from a forest road, a job](docs/img/jobs.jpg) | ![Two players in one Ranger](docs/img/together.jpg) |
@@ -94,13 +98,13 @@ If it does not start, the reason is in `uusitalo4x4-error.txt` in your user fold
 | Radio on or off, next, back | O, N, J | LB, RB (automatic shifting) |
 | Tyre pressure | , and . | |
 | Back on the wheels | R | press the right stick |
-| Repair on the spot, 1000 € (a garage does it for 250 €) | K | |
+| Repair on the spot, 1000 € (a garage does it for 250 €), or help with an empty tank | K | |
 | Camera, map, lights | C, M, L | tap Y, Back, D-pad right |
 | Get in or out | Enter | hold Y in the car, Y on foot |
 | On foot: walk, run, jump and climb, crouch | W A S D, Shift, Space, X | left stick, press it, A, press right stick |
 | On foot: shoot, aim, reload | mouse left, right, R | RT, LT, X |
 | On foot: choose a gun, set off charges | 1 to 5, G | LB and RB, D-pad right |
-| On foot: torch | L | |
+| On foot: torch, pack, first aid | L, I, H | |
 | Shop, or the M249 behind the truck | E on foot, F in the car | X |
 | Way to a place on the big map | Shift + click | |
 | Join a race one is invited to | J | D-pad left |
