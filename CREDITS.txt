@@ -2,6 +2,10 @@ Contains data from the National Land Survey of Finland: elevation model 2 m, top
 data, orthophotos. Licence CC BY 4.0, https://www.maanmittauslaitos.fi/en/opendata-licence-cc40
 Contains data from the Finnish Forest Centre (Metsäkeskus): canopy height model and forest grid data. Licence CC BY 4.0.
 Changed: trails, small bumps, mud, stones, road paint, lamps, cars and people were added; tree kinds are estimates.
+Places of stores, petrol stations and landmarks: © OpenStreetMap contributors, Open Database License (ODbL),
+https://www.openstreetmap.org/copyright. Names of stores were changed.
+Matriarkka: the name of ARM - Airsoft Rental Matriarkka, used with permission. What is sold in the game is not what the real shop sells.
+The navigator's voice was made with eSpeak NG. The club's music was made for this game.
 Scanned trees, stumps, stones and ground textures: Poly Haven, CC0. Sounds: recordings from freesound.org, CC0.
 People: bodies, clothes, hair and skins from the MakeHuman project, CC0. Pistol: Poly Haven, CC0. Sounds of guns, steps and the
 siren were made for this game.

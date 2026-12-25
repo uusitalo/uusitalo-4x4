@@ -1,5 +1,30 @@
 # Uusitalo 4x4, changes
 
+## 2.7.0 (25 December 2026)
+Updates and servers
+- Small updates: the main menu shows when a new version is out, and Update fetches only what has changed, not the whole game. Settings > New versions. This is the last version that has to be downloaded whole, unless the map changes.
+- Multiplayer lists servers on the internet. The owner puts a server on the list from its control page.
+- The game also finds servers in the home network that run in Docker or Unraid.
+- Server: a control page in the browser (port 27480) shows who is playing and changes the name, password, weather, season, time and more. The server updates itself when nobody is playing.
+- Everyone in the same game needs 2.7.0, the server too.
+
+Places
+- The night club Revontuli in Turku, Salo, Uusikaupunki and Rauma: dance floor, moving lights, own music, a bar and a card table. Open from eight in the evening to five in the morning.
+- Matriarkka, a gun shop one walks into, in eleven towns. Pump shotgun, hunting rifle with a telescope, submachine gun and an airsoft rifle, cartridges by the box, silencers, bigger magazines, laser sights, vests and gloves. The machine gun, grenades and charges come from the men at the corner table of a bar.
+- 438 real places with buildings of their own: food stores, hardware stores, petrol stations, drive-ins, cafés, bars, clothes, pharmacies and flea markets. They have signs, windows with goods behind them, car parks and lights, and each sells something useful. The names are invented, except Matriarkka.
+- Landmarks: Turku Castle and Cathedral, the market square and hall, the Orthodox church, the observatory, the windmill at Samppalinna, the art museum, the theatre, the railway station, Föri, a museum ship, Naantali church and the churches of twenty other places.
+
+Navigator
+- Next turn, distance, kilometres and time left on the screen, and a voice. Esc > Navi has a list of places to go to.
+
+Also
+- The car radio is heard outside the car too, quieter and duller as you walk away.
+- The arms and the gun no longer go through the body when a long gun is carried.
+- Esc opens the menu every time. On a Mac it could open and close at once.
+- No more flickering faces on the backs of cars.
+- A low sun no longer washes the picture out.
+- Keys on foot: 6 shotgun, 7 hunting rifle, 8 submachine gun, 9 airsoft rifle.
+
 ## 2.6.0 (25 December 2026)
 Graphics
 - New spruces and pines with real needles, in place of the big brush-stroke branches. The lighter models farther away are fuller too.

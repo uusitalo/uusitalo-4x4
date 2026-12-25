@@ -6,15 +6,18 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/uusitalo/uusitalo-4x4/issues</Support>
   <Project>https://uusitalo.github.io/uusitalo-4x4/</Project>
-  <Overview>Server for playing Uusitalo 4x4 together, up to 32 players on Mac, Windows and Linux. Needs no graphics card and about 5 MB of memory. Players need the same version of the game as the server.</Overview>
+  <Overview>Server for playing Uusitalo 4x4 together, up to 32 players on Mac, Windows and Linux. Needs no graphics card and about 5 MB of memory. Has a control page (WebUI) and updates itself when nobody is playing.</Overview>
   <Category>GameServers:</Category>
-  <WebUI/>
+  <WebUI>http://[IP]:[PORT:27480]/</WebUI>
   <Icon>https://uusitalo.github.io/uusitalo-4x4/img/icon.png</Icon>
   <ExtraParams>--restart=unless-stopped</ExtraParams>
   <Config Name="Port" Target="27444" Default="27444" Mode="udp" Description="Open this UDP port in the router for players from the internet." Type="Port" Display="always" Required="true" Mask="false">27444</Config>
+  <Config Name="Control page" Target="27480" Default="27480" Mode="tcp" Description="For your home network. Do not open this one in the router." Type="Port" Display="always" Required="false" Mask="false">27480</Config>
+  <Config Name="Settings folder" Target="/config" Default="/mnt/user/appdata/uusitalo4x4-server" Mode="rw" Description="Keeps the settings made on the control page and the newest version." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/uusitalo4x4-server</Config>
+  <Config Name="Update by itself" Target="AUTO_UPDATE" Default="yes|no" Description="Looks at the project's page every 6 hours. The new version starts when nobody is playing." Type="Variable" Display="always" Required="false" Mask="false">yes</Config>
   <Config Name="Server name" Target="SERVER_NAME" Default="Uusitalo 4x4" Description="Shown to the players." Type="Variable" Display="always" Required="false" Mask="false">Uusitalo 4x4</Config>
   <Config Name="Password" Target="PASSWORD" Default="" Description="Empty: anyone who knows the address can join." Type="Variable" Display="always" Required="false" Mask="true"></Config>
-  <Config Name="Admin password" Target="ADMIN_PASSWORD" Default="" Description="Who joins with this password can change the time, season and weather from the game's menu." Type="Variable" Display="always" Required="false" Mask="true"></Config>
+  <Config Name="Admin password" Target="ADMIN_PASSWORD" Default="" Description="Opens the control page. Who joins the game with it can change the time, season and weather. Empty: the server makes a password for the control page and writes it in its log." Type="Variable" Display="always" Required="false" Mask="true"></Config>
   <Config Name="Players at most" Target="MAX_PLAYERS" Default="16" Description="1 to 32" Type="Variable" Display="always" Required="false" Mask="false">16</Config>
   <Config Name="Season" Target="SEASON" Default="summer|autumn|winter" Description="" Type="Variable" Display="always" Required="false" Mask="false">summer</Config>
   <Config Name="Weather" Target="WEATHER" Default="changing|clear|cloudy|rain|fog" Description="changing: a new weather every 15 to 40 minutes. rain is snow in winter." Type="Variable" Display="always" Required="false" Mask="false">changing</Config>

@@ -63,6 +63,9 @@ footer.in{padding:46px 24px 60px;color:var(--dim);font-size:16px}
 <li>Jobs with the way shown on the map: deliveries, taxi, towing broken cars and timber from the forest.</li>
 <li>People who talk back: ask for work or the way, or start an argument. Evenings bring out the town.</li>
 <li>Bullets hit what is there: tyres, engine, tank, glass or the driver. People and cars fall and roll by real physics.</li>
+<li>438 real places: stores, petrol stations, cafés and bars, and landmarks from Turku Castle to village churches. A night club, and a gun shop one walks into.</li>
+<li>A navigator with a voice.</li>
+<li>New versions come as small updates in the game itself.</li>
 <li>960 hidden things to find: money, guns and equipment.</li>
 <li>Races on eight street circuits and seven forest trails, against computer drivers and friends.</li>
 <li>Garages where any car can be tuned and painted, with room for eight of your own.</li>
@@ -76,6 +79,9 @@ footer.in{padding:46px 24px 60px;color:var(--dim);font-size:16px}
 </section>
 <section class="pics">
 <img src="img/city.jpg" alt="The Ranger on a street in Turku" loading="lazy">
+<img src="img/cathedral.jpg" alt="Turku Cathedral on its hill" loading="lazy">
+<img src="img/club.jpg" alt="The night club Revontuli with its dance floor and moving lights" loading="lazy">
+<img src="img/shop.jpg" alt="The gun shop Matriarkka with rifles on the wall and a counter" loading="lazy">
 <img src="img/river.jpg" alt="Spruces by the river Aura" loading="lazy">
 <img src="img/together.jpg" alt="Two players: one drives the Ranger, the other stands at the gun on its roll bar" loading="lazy">
 <img src="img/jobs.jpg" alt="The Ranger pulls a trailer of logs from a forest road, a timber job" loading="lazy">
@@ -107,7 +113,7 @@ footer.in{padding:46px 24px 60px;color:var(--dim);font-size:16px}
 <li>Open it. macOS stops it, because the app is not signed with an Apple certificate. Press <b>Done</b>, not Move to Bin.</li>
 <li>Go to <b>System Settings &gt; Privacy &amp; Security</b>, scroll down to Security and press <b>Open Anyway</b>. Give your Mac password and press <b>Open Anyway</b> once more.</li>
 </ol>
-<p>After that it opens normally. Do step 3 again for each new version.</p>
+<p>After that it opens normally. Later versions come as small updates in the game itself, and need no step 3.</p>
 <h3>No Open Anyway button, or “the app is damaged”</h3>
 <p>Open Terminal and run this, then open the app again:</p>
 <pre>xattr -dr com.apple.quarantine "/Applications/Uusitalo 4x4.app"</pre>
@@ -138,13 +144,16 @@ cd "Uusitalo 4x4"
 <p>Everyone needs the same version. Press <b>Multiplayer</b> in the menu.</p>
 <ul>
 <li><b>Same network:</b> one player presses <b>Open the game</b>. The others see it in the list.</li>
+<li><b>Servers on the internet</b> are in the list too, when their owners have put them there. <a href="#list">Add yours</a>.</li>
 <li><b>Over the internet:</b> the one who opens the game opens UDP port 27444 in the router and gives the public address. The others write it under <b>By address</b> and press <b>Join</b>.</li>
 </ul>
 <p>If Windows or macOS asks whether the game may use the network, allow it.</p>
 </div>
 <div class="box" id="server">
 <h2>Server for Docker and Unraid</h2>
-<p>A server that runs all the time. It is version 2.6.0, and the players need the same one. It needs no graphics card and about 1 MB of memory.</p>
+<p>A server that runs all the time. It needs no graphics card and about 5 MB of memory. It looks for a new version every six hours and starts it when nobody is playing.</p>
+<p><b>Control page:</b> <code>http://address-of-the-server:27480</code> in a browser at home. It shows who is playing, sends messages, removes players, and changes the name, password, weather, season and time. It opens with <code>ADMIN_PASSWORD</code>. Without one the server makes a password and writes it in its log. Do not open port 27480 in the router.</p>
+<p class="dim">Servers older than 2.7.0 cannot update themselves. Install this one over them once.</p>
 <h3>Unraid</h3>
 <p>Open the terminal and run these two lines:</p>
 <pre>curl -L https://uusitalo.github.io/uusitalo-4x4/server/uusitalo4x4-server.tar | docker load
@@ -153,19 +162,25 @@ curl -Lo /boot/config/plugins/dockerMan/templates-user/my-Uusitalo4x4-Server.xml
 <h3>Any other Docker</h3>
 <pre>curl -L https://uusitalo.github.io/uusitalo-4x4/server/uusitalo4x4-server.tar | docker load
 docker run -d --name uusitalo4x4 --restart unless-stopped -p 27444:27444/udp \
-  -e SERVER_NAME="My game" -e PASSWORD=secret uusitalo4x4-server</pre>
-<p>Players write the server's address under <b>Multiplayer &gt; By address</b>. For players from the internet, open UDP port 27444 in the router.</p>
+  -p 27480:27480 -v uusitalo4x4:/config \
+  -e SERVER_NAME="My game" -e PASSWORD=secret -e ADMIN_PASSWORD=other uusitalo4x4-server</pre>
+<p class="dim">With a folder of your own in place of the volume, user 99 must be able to write in it.</p>
+<p>The game finds a server in the same network by itself. For players from the internet, open UDP port 27444 in the router.</p>
+<h3 id="list">Put your server on the list</h3>
+<p>The game shows servers under <b>Multiplayer &gt; Servers on the internet</b>. Press <b>Write the post</b> on the control page, or <a href="https://github.com/uusitalo/uusitalo-4x4/issues/new?title=Server:%20address:27444">write it here</a>. The title is <code>Server: address:port</code>. The game asks the server itself for its name and players, and lists only those that answer. The post makes the address public. Close it to take the server off the list.</p>
 <table>
 <tr><th>Setting</th><th>Without it</th><th></th></tr>
 <tr><td><code>SERVER_NAME</code></td><td>Uusitalo 4x4</td><td>shown to the players</td></tr>
 <tr><td><code>PASSWORD</code></td><td>none</td><td>needed to join</td></tr>
-<tr><td><code>ADMIN_PASSWORD</code></td><td>none</td><td>who joins with this one can change the time, season and weather from the menu</td></tr>
+<tr><td><code>ADMIN_PASSWORD</code></td><td>none</td><td>opens the control page, and who joins the game with it can change the time, season and weather</td></tr>
 <tr><td><code>MAX_PLAYERS</code></td><td>16</td><td>1 to 32</td></tr>
 <tr><td><code>SEASON</code></td><td>summer</td><td>summer, autumn, winter</td></tr>
 <tr><td><code>WEATHER</code></td><td>changing</td><td>changing, clear, cloudy, rain, fog</td></tr>
 <tr><td><code>TIME</code></td><td>12:00</td><td>time of day at the start</td></tr>
 <tr><td><code>CLOCK</code></td><td>fast</td><td>fast (a day in 48 minutes), real, still</td></tr>
 <tr><td><code>PLAYERS_CAN_HURT</code></td><td>yes</td><td>yes, no</td></tr>
+<tr><td><code>AUTO_UPDATE</code></td><td>yes</td><td>yes, no</td></tr>
+<tr><td><code>WEB_PORT</code></td><td>27480</td><td>the control page, 0 turns it off</td></tr>
 </table>
 </div>
 </section>

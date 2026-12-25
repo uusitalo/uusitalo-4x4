@@ -9,7 +9,9 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 - Real physics: engine torque, gearbox, low range, diff lock, springs and shock absorbers, tyre grip and pressure, weight, trailers.
 - The ground, roads, bridges, houses and trees come from survey data and laser scans.
 - Get out and walk, run, climb and swim. Get into any other car: seven kinds, each with its own weight, engine and grip.
-- Guns, grenades and remote charges, and an M249 on the roll bar. Police, money, shops and garages.
+- Guns, grenades and remote charges, and an M249 on the roll bar. Police, money and garages. A gun shop, Matriarkka, one walks into.
+- 438 real places: stores, petrol stations, cafés and bars, and landmarks from Turku Castle to village churches. A night club to go to.
+- A navigator with a voice, and new versions as small updates in the game.
 - Multiplayer: up to 16 players in the same world, Mac, Windows and Linux together. Ride in a friend's car or stand at the gun on their roll bar.
 - A career that starts with an old small car, and a Ford Ranger to earn. Or free drive with everything open.
 - People who talk back, nightlife in the evening, and 960 hidden things to find.
@@ -25,6 +27,7 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 | | |
 |---|---|
 | ![A street in Turku](docs/img/city.jpg) | ![Spruces by the river Aura](docs/img/river.jpg) |
+| ![Turku Cathedral](docs/img/cathedral.jpg) | ![The night club Revontuli](docs/img/club.jpg) |
 | ![The Ranger and its driver](docs/img/ranger.jpg) | ![An explosion](docs/img/explosion.jpg) |
 | ![Box trailer on a forest trail](docs/img/box-trailer.jpg) | ![Log trailer](docs/img/log-trailer.jpg) |
 | ![Logs from a forest road, a job](docs/img/jobs.jpg) | ![Two players in one Ranger](docs/img/together.jpg) |
@@ -45,7 +48,7 @@ Needs an Apple silicon Mac (M1 or newer) and macOS 13 or newer.
 2. Open it. macOS stops it, because the app is not signed with an Apple certificate. Press **Done**, not Move to Bin.
 3. Go to **System Settings > Privacy & Security**, scroll down to Security and press **Open Anyway** next to Uusitalo 4x4. Give your Mac password and press **Open Anyway** once more.
 
-After that it opens normally. Step 3 has to be done again for each new version.
+After that it opens normally. Later versions come as small updates in the game itself, and need no step 3.
 
 **No Open Anyway button, or macOS says the app is damaged?** Open Terminal and run this, then open the app again:
 
@@ -119,7 +122,9 @@ Everyone needs the same version. Menu > **Multiplayer**.
 
 ## Server for Docker and Unraid
 
-A server that runs all the time. It needs no graphics card and about 1 MB of memory. The image is half a megabyte.
+A server that runs all the time. It needs no graphics card and about 5 MB of memory. It updates itself when nobody is playing.
+
+Its control page, `http://address-of-the-server:27480`, shows who is playing and changes the settings. It opens with `ADMIN_PASSWORD`. Do not open port 27480 in the router. To show the server to everyone in the game, press **Write the post** there, or open an issue here with the title `Server: address:port`.
 
 **Unraid:** open the terminal and run these two lines:
 
@@ -135,7 +140,8 @@ Then **Docker > Add Container**, choose **Uusitalo4x4-Server** as the template, 
 ```
 curl -L https://uusitalo.github.io/uusitalo-4x4/server/uusitalo4x4-server.tar | docker load
 docker run -d --name uusitalo4x4 --restart unless-stopped -p 27444:27444/udp \
-  -e SERVER_NAME="My game" -e PASSWORD=secret uusitalo4x4-server
+  -p 27480:27480 -v uusitalo4x4:/config \
+  -e SERVER_NAME="My game" -e PASSWORD=secret -e ADMIN_PASSWORD=other uusitalo4x4-server
 ```
 
 Players write the server's address under **Multiplayer > By address**. For players from the internet, open UDP port 27444 in the router. To update, stop the container, run the first line again and start it as new: the players' game and the server need the same version.
