@@ -1,6 +1,6 @@
 # Uusitalo 4x4
 
-A realistic four-wheel drive simulation with a Ford Ranger, on the real ground of Turku, the archipelago and the road to Reposaari in Finland: 2548 square kilometres. It has its own engine, written in Rust. Runs on Mac, Windows and Linux.
+A realistic four-wheel drive simulation with a Ford Ranger, on the real ground of Southwest Finland: Turku, the archipelago and the road to Reposaari, 6690 square kilometres. It has its own engine, written in Rust. Runs on Mac, Windows and Linux.
 
 ![The Ranger in the forest](docs/img/title.jpg)
 
@@ -11,6 +11,9 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 - Get out and walk, run, climb and swim. Get into any other car: seven kinds, each with its own weight, engine and grip.
 - Guns, grenades and remote charges, and an M249 on the roll bar. Police, money, shops and garages.
 - Multiplayer: up to 16 players in the same world, Mac, Windows and Linux together. Ride in a friend's car or stand at the gun on their roll bar.
+- A career that starts with an old small car, and a Ford Ranger to earn. Or free drive with everything open.
+- People who talk back, nightlife in the evening, and 960 hidden things to find.
+- Bullets hit what is there: tyres, engine, tank, glass or the driver. People and cars fall and roll by real physics.
 - Jobs with the way shown on the map: deliveries, taxi, towing and timber. Races on eight street circuits and seven forest trails, against computer drivers and friends.
 - Tune and paint any car, and keep up to eight in your garage.
 - Highway 8 from Turku to Reposaari, 168 km, and the islands with their ferries.
@@ -21,11 +24,18 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 
 | | |
 |---|---|
+| ![A street in Turku](docs/img/city.jpg) | ![Spruces by the river Aura](docs/img/river.jpg) |
 | ![The Ranger and its driver](docs/img/ranger.jpg) | ![An explosion](docs/img/explosion.jpg) |
 | ![Box trailer on a forest trail](docs/img/box-trailer.jpg) | ![Log trailer](docs/img/log-trailer.jpg) |
 | ![Logs from a forest road, a job](docs/img/jobs.jpg) | ![Two players in one Ranger](docs/img/together.jpg) |
 | ![Ferry pier on an island](docs/img/island.jpg) | ![Reposaari](docs/img/reposaari.jpg) |
 | ![The map](docs/img/map.jpg) | ![At night](docs/img/night.jpg) |
+
+## The story
+
+**Now, the beginning:** you have an old hatchback, 150 € and a pile of unpaid bills. Your uncle Reino locked his garage in Häämäki three weeks ago and has not been seen since. The bank has sold his Ford Ranger, and it stands at the car dealer's for 9500 €. You drive parcels, people and anything that pays until it is yours.
+
+**Coming:** what happened to Reino. Missions, people with their own reasons, cutscenes made in the game itself, choices, and more than one ending. Friends can play it together. We tell no more here.
 
 ## Install on a Mac
 
@@ -59,7 +69,7 @@ If it does not start, the reason is in `uusitalo4x4-error.txt` in your home fold
 
 ## Install on Windows
 
-Needs 64-bit Windows 10 or 11 and a graphics card with up-to-date drivers. This version is new: it runs in our tests, but has not been tried on many computers yet.
+Needs 64-bit Windows 10 or 11 and a graphics card with up-to-date drivers. The Windows version runs in our tests, but has not been tried on many computers yet.
 
 1. Download `Uusitalo4x4-windows-….zip` and unzip the whole folder. The game does not run from inside the zip.
 2. Run `uusitalo4x4.exe`.
@@ -91,6 +101,7 @@ If it does not start, the reason is in `uusitalo4x4-error.txt` in your user fold
 | Shop, or the M249 behind the truck | E on foot, F in the car | X |
 | Way to a place on the big map | Shift + click | |
 | Join a race one is invited to | J | D-pad left |
+| Talk to a person: choose, end | E on foot, 1 to 5, Esc | X |
 | Write to other players, who is here | Z, Tab | |
 | Menu, all keys | Esc, F1 | Start |
 

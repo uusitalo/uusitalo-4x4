@@ -1,5 +1,65 @@
 # Uusitalo 4x4, changes
 
+## 2.6.0 (25 December 2026)
+Graphics
+- New spruces and pines with real needles, in place of the big brush-stroke branches. The lighter models farther away are fuller too.
+- Streets in towns have kerb stones and pavements. New asphalt with fine stones, cracks, sand along the edge and manhole covers. Edges of roads, yards and car parks are clean lines.
+- Windows are set into the walls and have rooms, curtains and blinds behind them. The street is mirrored in the glass. Blocks of flats have balconies, canopies over the doors and drain pipes.
+- Soft shadows in corners and under things, small shadows where things touch the ground.
+- Sharper clouds, a brighter and clearer picture, deeper car paint, and grass that blends into the ground.
+- Settings > Graphics > Low leaves the soft shadows out.
+
+Career
+- A new career opens with a short story, and Free drive opens when you own the Ranger. If you played Free drive before, it stays open and the Ranger is still yours.
+- Start with an old small car and 150 €. Earn money with deliveries, taxi rides and races, and buy the Ford Ranger for 9500 € from a car dealer. Towing, timber and the forest trails need the Ranger.
+- Career and Free drive keep their own money, cars and place. Free drive is the game as it was, with everything open.
+- In the career a click on the map shows the way instead of taking you there.
+- Car dealers sell other cars too.
+
+Bigger map: 6690 km², before 2550
+- All of Masku, Nousiainen, Mynämäki, Lieto, Aura and Paimio, and the roads round Uusikaupunki, Laitila, Vehmaa, Taivassalo, Kustavi, Sauvo, Marttila, Salo and Kemiönsaari.
+- Ten new forest trails and four long drives: Turku to Salo, Kustavi to Uusikaupunki and Laitila, Kemiönsaari, and Lieto, Aura and Marttila.
+
+Things to do on the map
+- Jobs and races are on both maps, and rings of light show them on the road. Stop in one and press F (X on a gamepad).
+- A star shows the main task.
+- The blue line leads to the next job by itself when the last one is done, and in the career to the car dealer when you have the money. Your own mark comes first. Settings > Way to the next job turns it off.
+- Deliveries and taxi rides start with any car. Once the goods are in, the game tells you if you are in the wrong one.
+- 960 hidden things: money, guns, vests, equipment for the Ranger and engine parts. A "?" shows on the small map when one is near.
+
+People
+- Walk up to people and press E: ask for work, ask the way, greet or argue. Some offer jobs, some get angry or scared.
+- Groups stand and talk, and in the evening people are out in evening clothes. Four new women with their own faces, hair and outfits.
+- People move with real recorded movement. New running, aiming, recoil and reloading for you too.
+- Ragdoll: people who are shot, hit by a car or thrown by an explosion tumble for real. Those who live get up again.
+
+Shooting at cars
+- A bullet hits what is there. Tyres go flat one at a time, the engine and radiator suffer, the tank leaks and may burn, lamps and windows break, and the holes stay.
+- Shoot the driver and the car rolls on with nobody in control. Shoot a tyre and the driver brakes and runs. Other shots make the driver speed away.
+
+Police and money
+- When you die or are caught, the police take your guns, ammunition, explosives and vest.
+- The car dealer buys only one kind of car at a time, tells which, and it has to be whole.
+
+Menus
+- A new main menu with the game world behind it. The world is loaded while you are in it, so driving starts at once.
+- All pages are tabs along the top. Q and E, LB and RB, or the mouse change the page.
+- Races, trails and jobs show their course on a map before you start.
+- The camera goes round your car on the Truck page and in a garage, and a new colour is on the car before you pay for it.
+
+Driving
+- Roads are even at high speed: no more jumps from humps, crossings and the ends of bridges.
+- Headlights no longer burn near things white.
+- More street lights, and their light reaches wider.
+- Birds sing mostly in the morning and by day near trees, with pauses, and not at night, in rain or in the middle of town.
+- Multiplayer: everybody and the server need 2.6.0.
+- With the menu or the map open in a multiplayer game the car no longer creeps away.
+- The ferry menu opens without holding the brake.
+
+## 2.5.1 (25 December 2026)
+- Fixed: jobs did not start at the pickup place unless the hand brake was held. Now it is enough to slow down inside the ring and let go of the gas: the car stops by itself and the loading starts. "Stop here" shows when you are in the right place. The ring is a little bigger too.
+- Forest floor and roadsides have more grip and are not as soft.
+
 ## 2.5.0 (24 December 2026)
 Jobs (Esc > Jobs)
 - Deliveries against the clock, taxi rides where a smooth ride gives a tip, broken cars to the garage on your trailer, and timber from forest roads.

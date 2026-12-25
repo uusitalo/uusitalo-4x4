@@ -48,7 +48,7 @@ footer.in{padding:46px 24px 60px;color:var(--dim);font-size:16px}
 <body>
 <header class="hero"><div class="in">
 <h1>Uusitalo 4x4</h1>
-<p>A realistic four-wheel drive simulation with a Ford Ranger, on the real ground of Turku, the islands and the road to Reposaari in Finland.</p>
+<p>A realistic four-wheel drive simulation with a Ford Ranger, on 6690 square kilometres of real ground in Southwest Finland: Turku, the islands and the road to Reposaari.</p>
 <div class="btns"><a class="btn" href="https://github.com/uusitalo/uusitalo-4x4/releases">Download for Mac, Windows or Linux</a><a class="btn b" href="#mac">How to open it on a Mac</a></div>
 </div></header>
 <main class="in">
@@ -59,7 +59,11 @@ footer.in{padding:46px 24px 60px;color:var(--dim);font-size:16px}
 <li>Get out and walk, run, climb and swim. Get into any other car: seven kinds, each with its own weight, engine and grip.</li>
 <li>Guns, grenades and remote charges, and an M249 on the roll bar. Police, money, shops and garages.</li>
 <li>Multiplayer: up to 16 players in the same world, on Mac, Windows and Linux together. Ride in a friend's car or stand at the gun on their roll bar.</li>
+<li>A career that starts with an old small car, and a Ford Ranger to earn. Or free drive with everything open.</li>
 <li>Jobs with the way shown on the map: deliveries, taxi, towing broken cars and timber from the forest.</li>
+<li>People who talk back: ask for work or the way, or start an argument. Evenings bring out the town.</li>
+<li>Bullets hit what is there: tyres, engine, tank, glass or the driver. People and cars fall and roll by real physics.</li>
+<li>960 hidden things to find: money, guns and equipment.</li>
 <li>Races on eight street circuits and seven forest trails, against computer drivers and friends.</li>
 <li>Garages where any car can be tuned and painted, with room for eight of your own.</li>
 <li>Highway 8 from Turku to Reposaari, 168 km, and the islands with their ferries.</li>
@@ -71,6 +75,8 @@ footer.in{padding:46px 24px 60px;color:var(--dim);font-size:16px}
 </ul>
 </section>
 <section class="pics">
+<img src="img/city.jpg" alt="The Ranger on a street in Turku" loading="lazy">
+<img src="img/river.jpg" alt="Spruces by the river Aura" loading="lazy">
 <img src="img/together.jpg" alt="Two players: one drives the Ranger, the other stands at the gun on its roll bar" loading="lazy">
 <img src="img/jobs.jpg" alt="The Ranger pulls a trailer of logs from a forest road, a timber job" loading="lazy">
 <img src="img/ranger.jpg" alt="The Ranger with its driver and the M249 on the roll bar" loading="lazy">
@@ -81,8 +87,16 @@ footer.in{padding:46px 24px 60px;color:var(--dim);font-size:16px}
 <img src="img/island.jpg" alt="The truck at a ferry pier on an island" loading="lazy">
 <img src="img/reposaari.jpg" alt="A street in Reposaari" loading="lazy">
 <img src="img/map.jpg" alt="The map of the archipelago with the drivable area lit" loading="lazy">
-<img src="img/city.jpg" alt="A street in Turku" loading="lazy">
 <img src="img/night.jpg" alt="A street at night with lit windows and headlights" loading="lazy">
+</section>
+<section>
+<h2>The story</h2>
+<div class="box">
+<h3 style="margin-top:0">Now: the beginning</h3>
+<p>You have an old hatchback, 150 € and a pile of unpaid bills. Your uncle Reino locked his garage in Häämäki three weeks ago and has not been seen since. The bank has sold his Ford Ranger, and it stands at the car dealer's for 9500 €. You drive parcels, people and anything that pays until it is yours.</p>
+<h3>Coming</h3>
+<p>What happened to Reino: missions, people with their own reasons, cutscenes made in the game itself, choices, and more than one ending. Friends can play it together. We tell no more here.</p>
+</div>
 </section>
 <section>
 <div class="box" id="mac">
@@ -115,7 +129,7 @@ cd "Uusitalo 4x4"
 <li>Run <b>uusitalo4x4.exe</b>.</li>
 <li>If a blue “Windows protected your PC” box comes up, press <b>More info</b> and <b>Run anyway</b>. It comes because the program is not signed.</li>
 </ol>
-<p>This version is new and has not been tried on many computers yet. If it does not start, the reason is in <code>uusitalo4x4-error.txt</code> in your user folder.</p>
+<p>The Windows version has not been tried on many computers yet. If it does not start, the reason is in <code>uusitalo4x4-error.txt</code> in your user folder.</p>
 </div>
 </section>
 <section id="together">
@@ -130,7 +144,7 @@ cd "Uusitalo 4x4"
 </div>
 <div class="box" id="server">
 <h2>Server for Docker and Unraid</h2>
-<p>A server that runs all the time. It is version 2.5.0, and the players need the same one. It needs no graphics card and about 1 MB of memory.</p>
+<p>A server that runs all the time. It is version 2.6.0, and the players need the same one. It needs no graphics card and about 1 MB of memory.</p>
 <h3>Unraid</h3>
 <p>Open the terminal and run these two lines:</p>
 <pre>curl -L https://uusitalo.github.io/uusitalo-4x4/server/uusitalo4x4-server.tar | docker load
@@ -176,6 +190,7 @@ docker run -d --name uusitalo4x4 --restart unless-stopped -p 27444:27444/udp \
 <tr><td>On foot: choose a gun, set off charges</td><td>1 to 5, G</td><td>LB and RB, D-pad right</td></tr>
 <tr><td>On foot: torch</td><td>L</td><td></td></tr>
 <tr><td>Shop, or the M249 behind the truck</td><td>E on foot, F in the car</td><td>X</td></tr>
+<tr><td>Talk to a person: choose, end</td><td>E on foot, 1 to 5, Esc</td><td>X</td></tr>
 <tr><td>Write to other players, who is here</td><td>Z, Tab</td><td></td></tr>
 <tr><td>Menu, all keys</td><td>Esc, F1</td><td>Start</td></tr>
 </table>
