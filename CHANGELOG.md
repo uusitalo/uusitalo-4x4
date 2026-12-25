@@ -1,5 +1,15 @@
 # Uusitalo 4x4, changes
 
+## 2.8.4 (25 December 2026)
+- New equipment for the Ranger: a power commander (Eco, Sport, Race), black wheels, big off-road wheels that lift the truck, a steel front bumper with a winch, a steel rear bumper with a tow ball, and side steps. The steel bumpers take part of a crash. Under Truck in the menu, and at the car parts shop.
+- A short film about the Ranger and its history when you buy it.
+- The story goes on from there: look over your truck, and follow what you find.
+- The films can be seen again from the Truck menu and the story page. If you bought the Ranger earlier, sit still in it for a moment.
+- Fixed: the wheels of a car standing still no longer creep round.
+- After Update the game starts again by itself, if you stay on that screen. (The update to 2.8.4 itself still needs the "Start the new version" button.)
+- Server: it can announce itself on the game's list and keep the address up to date (off unless you turn it on; needs a GitHub token, variable GITHUB_TOKEN).
+- Linux: the game adds itself to the app menu with its icon, and the taskbar shows the icon.
+
 ## 2.8.3 (25 December 2026)
 - The big map says what is what: a key with the colour, letter and name of every kind of place, and how far the nearest is. Point at a row to light them all up, click it to be guided to the nearest. Pointing at a mark shows its name.
 - The navigator shows the turn on the road: a green arrow on the street and a sign above the crossing. It also no longer jumps to the next turn before this one is passed.

@@ -23,6 +23,8 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 - Bullets hit what is there: tyres, engine, tank, glass or the driver. People and cars fall and roll by real physics.
 - Jobs with the way shown on the map: deliveries, taxi, towing and timber. Races on eight street circuits and seven forest trails, against computer drivers and friends.
 - Tune and paint any car, and keep up to eight in your garage.
+- Equipment for the Ranger: a power commander, black or big off-road wheels, steel bumpers with a winch and a tow ball, side steps.
+- The Ranger has a history of its own, told in short films.
 - Highway 8 from Turku to Reposaari, 168 km, and the islands with their ferries.
 - Mud, snow, rain, fog, day and night. Traffic and people in town.
 - A car radio with live Finnish stations and your own music.
@@ -130,7 +132,9 @@ Everyone needs the same version. Menu > **Multiplayer**.
 
 A server that runs all the time. It needs no graphics card and about 5 MB of memory. It updates itself when nobody is playing.
 
-Its control page, `http://address-of-the-server:27480`, shows who is playing and changes the settings. It opens with `ADMIN_PASSWORD`. Do not open port 27480 in the router. To show the server to everyone in the game, press **Write the post** there, or open an issue here with the title `Server: address:port`.
+Its control page, `http://address-of-the-server:27480`, shows who is playing and changes the settings. It opens with `ADMIN_PASSWORD`. Do not open port 27480 in the router. To show the server to everyone in the game, turn on **Announce itself** there (below), press **Write the post**, or open an issue here with the title `Server: address:port`.
+
+**Announce itself** keeps your address on the list by itself, also when your internet address changes. It is off unless you turn it on, it makes your address public, and it needs a GitHub token of your own that may write issues on `uusitalo/uusitalo-4x4` (GitHub > Settings > Developer settings > Fine-grained tokens: only this repository, permission Issues read and write). Give it to the container as the variable `GITHUB_TOKEN`. In Unraid: edit the container, **Add another Path, Port, Variable**, type Variable, key `GITHUB_TOKEN`.
 
 **Unraid:** open the terminal and run these two lines:
 
@@ -154,6 +158,9 @@ Players write the server's address under **Multiplayer > By address**. For playe
 
 | Setting | Without it | |
 |---|---|---|
+| `PUBLISH` | no | yes: announce itself on the game's list |
+| `GITHUB_TOKEN` | | only for announcing |
+| `PUBLIC_ADDRESS` | | only for announcing, if it should not work the address out itself |
 | `SERVER_NAME` | Uusitalo 4x4 | shown to the players |
 | `PASSWORD` | none | needed to join |
 | `ADMIN_PASSWORD` | none | who joins with this one can change the time, season and weather from the menu |
