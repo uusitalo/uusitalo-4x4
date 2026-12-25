@@ -1,5 +1,12 @@
 # Uusitalo 4x4, changes
 
+## 2.8.2 (25 December 2026)
+- Experiments, a new choice in the main menu: the new graphics beside the old, at the river in Turku in the evening. F2 (or the key left of 1) changes between them, Esc has a switch for each part, and the frame rate is on screen. The rest of the game looks as before.
+- Engine temperature is in the gauges.
+- When the car breaks, the nearest garage flashes on both maps, and the list of faults says where the repair set or the radiator gum is sold.
+- Fuel goes by the road driven. Before, holding the gas key emptied the tank many times too fast.
+- "Repair everything" and "Repair on the spot" are greyed when there is nothing to repair.
+
 ## 2.8.1 (25 December 2026)
 - A new beginning: who you are, who the others are and why it matters. Esc > The story so far tells it again, and shows how each side sees you.
 - A new career starts in the yard of the house in Häämäki, and the game always starts beside the road, not on it.
