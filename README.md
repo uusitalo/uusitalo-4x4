@@ -14,6 +14,7 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 - A home, a pack to carry things in square by square, and five saves of your own.
 - Three sides that remember what you do: the gang Conmando, the Valkyries for hire, and Turkusoft, the local military. Jobs of the other kind, and things that happen on the road by themselves.
 - Traffic lights and traffic that keeps the rules. Cars use fuel, and the petrol stations are where they are in reality. A broken car is shown the way to the nearest garage.
+- A map key that says what every mark is, and a green arrow on the street where you turn.
 - Experiments, in the main menu: new graphics to compare with the old, still on trial.
 - A navigator with a voice, and new versions as small updates in the game.
 - Multiplayer: up to 16 players in the same world, Mac, Windows and Linux together. Ride in a friend's car or stand at the gun on their roll bar.

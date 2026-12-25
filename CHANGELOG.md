@@ -1,5 +1,12 @@
 # Uusitalo 4x4, changes
 
+## 2.8.3 (25 December 2026)
+- The big map says what is what: a key with the colour, letter and name of every kind of place, and how far the nearest is. Point at a row to light them all up, click it to be guided to the nearest. Pointing at a mark shows its name.
+- The navigator shows the turn on the road: a green arrow on the street and a sign above the crossing. It also no longer jumps to the next turn before this one is passed.
+- Headlight glows and beams sit on each car's own lamps. On passenger cars they floated beside and ahead of them.
+- Before you have bought the Ranger, Conmando leaves you alone, unless you shoot at them or take a job against them.
+- The story goes on: after Conmando has come after you the first time, you hear who they are and what they had with your uncle.
+
 ## 2.8.2 (25 December 2026)
 - Experiments, a new choice in the main menu: the new graphics beside the old, at the river in Turku in the evening. F2 (or the key left of 1) changes between them, Esc has a switch for each part, and the frame rate is on screen. The rest of the game looks as before.
 - Engine temperature is in the gauges.
