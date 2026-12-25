@@ -1,5 +1,19 @@
 # Uusitalo 4x4, changes
 
+## 2.8.1 (25 December 2026)
+- A new beginning: who you are, who the others are and why it matters. Esc > The story so far tells it again, and shows how each side sees you.
+- A new career starts in the yard of the house in Häämäki, and the game always starts beside the road, not on it.
+- Other cars go round a car that stands in their lane, when nobody comes the other way. Before, they queued behind it and ran into each other.
+- A full tank lasts about 600 km of ordinary driving.
+- A car left standing does not roll away, unless Driving help is off.
+- Cars: no more gap under the windows and at the edge of the bonnet, rounder corners, and rear lamps that go round the corner.
+- The main tasks of the story are listed in the Esc menu: what is done, what comes next, and the way there.
+- MacGyver syyläripurkka, 9 € at petrol stations: shuts a leaking radiator, fills the coolant and sets like stone, so that the radiator takes hard knocks. K uses it.
+- Big houses no longer disappear when one turns the head. A house that stood over the edge of its map square went away with the square.
+- The map opens where you are, nearer than before, and Space (Y on a gamepad) brings it back to you.
+- The big and the small map show what goes on round you: breakdowns, thieves, shootings, police checks, and Conmando, the Valkyries and Turkusoft in colours of their own.
+- The camera of the main menu no longer shakes when something pushes the car.
+
 ## 2.8.0 (25 December 2026)
 Work of the other kind
 - Four new jobs from people in the street and in bars: take a man in hiding to a ship, drive boxes past police checks, take a car from Conmando's yard, and a contract. Others want the same things: they block the road and shoot.
