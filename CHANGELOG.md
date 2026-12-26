@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.27.0 (26 December 2026)
+- Saved games now say where you are in the story, beside the money, the place and how long ago you saved. The Continue line on the first page says it too.
+- Aiming on foot: the shotgun, hunting rifle, submachine gun and carbine now come up to the shoulder. They were held like a hand grenade.
+- Winter: snow gathers on your Ranger and on other cars while it snows, blows off when you drive fast and melts in summer.
+- Winter roads show two narrow wheel tracks in each lane, not broad dark stripes.
+
 ## 2.26.0 (26 December 2026)
 - New country to drive to: Ahlainen by Pori, with the village, the roads there and the islands off it. It is on the map.
 - The islands are thick forest, with summer houses, saunas, jetties, plank paths, reeds and motorboats. At a jetty press E to take a boat, steer with W A S D, and press E again to step ashore.
