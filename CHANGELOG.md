@@ -1,5 +1,14 @@
 # Uusitalo 4x4, changes
 
+## 2.26.0 (26 December 2026)
+- New country to drive to: Ahlainen by Pori, with the village, the roads there and the islands off it. It is on the map.
+- The islands are thick forest, with summer houses, saunas, jetties, plank paths, reeds and motorboats. At a jetty press E to take a boat, steer with W A S D, and press E again to step ashore.
+- One of the summer houses can be walked into: a living room with a fire burning, a plaid sofa and a window on the trees.
+- On summer evenings a midsummer bonfire burns on a shore of the islands.
+- Road markings: where ramps join and lanes merge, lines are no longer painted across each other.
+- The torch no longer turns water milky white at night.
+- Street names and house numbers in Ahlainen too.
+
 ## 2.25.0 (26 December 2026)
 - Street names now come with the house number, while driving and on foot, from real address data. It covers the area around Turku best; the northern parts of the map have no numbers yet.
 - Jaska looks more like a real man: skin with stubble and colour, hair and beard of single strands, round glasses in a thin metal frame, a finer shirt, darker jeans and leather boots.
