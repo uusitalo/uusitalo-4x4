@@ -1,5 +1,12 @@
 # Uusitalo 4x4, changes
 
+## 2.13.0 (26 December 2026)
+- Road signs: gantries over the road before junctions and exits, saying where each way goes, with road numbers, in blue, green and white. They come from the real map, and the one on Nesteentie in Raisio is made from a photo.
+- Arrows painted on the lanes before junctions, and lines between the lanes.
+- People no longer walk through cars. They go round yours, parked ones and the traffic.
+- Point at anything on the big map to see what is there: the shop or job, what you can do there, the street and how far it is.
+- The hardware store says more clearly what you can buy before the Ranger is yours.
+
 ## 2.12.0 (26 December 2026)
 - A new mystery at the Raisio worksite, "Night Pour": who is doing business there, and why.
 - A new film when you buy the Ranger, "Reino and me". The film about the car itself is still in the Truck menu. If you already have the Ranger, watch the new one from the story page.

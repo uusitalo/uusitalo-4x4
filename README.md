@@ -34,6 +34,8 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 - The tunnel works on the E18 at Raisio, going on: a trench to drive down into, machines and people at work, traffic on the detour.
 - A mystery at the worksite, "Night Pour".
 - What you drop from the bag stays on the ground; settings you seldom change are under "Advanced settings".
+- Road signs over the road before junctions, with directions and road numbers from the real map, and arrows on the lanes.
+- Point at anything on the big map to see what is there.
 - Mud, snow, rain, fog, day and night. Traffic and people in town.
 - A car radio with live Finnish stations and your own music.
 - Crash damage that also breaks the truck: radiator, steering, tyres, lights.
