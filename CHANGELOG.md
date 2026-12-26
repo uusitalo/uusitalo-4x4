@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.21.0 (26 December 2026)
+- Tab opens your pack, on foot and in the car. I still works on foot. In a game with others, F3 now shows who is here.
+- A place you choose on the map stays where the navigator leads until you change it or get there. The story, a job, the night job or a street race no longer write their own place over it.
+- Less work for the graphics card at speed: wheel tracks far apart no longer make everything between them be painted again.
+
 ## 2.20.0 (26 December 2026)
 - Fixed: a standing car could sway from side to side for ever, behind the main menu and when stopped.
 - A first Ranger now comes plain: road tyres, no roll bar, no extra lights, no gun. What you already own stays yours.
