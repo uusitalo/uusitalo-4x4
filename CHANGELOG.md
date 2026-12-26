@@ -1,5 +1,8 @@
 # Uusitalo 4x4, changes
 
+## 2.16.0 (26 December 2026)
+- The download is much smaller: the map is now a file of its own, which the game fetches by itself the first time it is started. If you update, you have the map already and nothing is fetched again.
+
 ## 2.15.0 (26 December 2026)
 - New: Ultra textures, an extra download of 158 MB (Settings, Advanced settings, Textures): sharper people, clothes and faces. Without it the game looks as before.
 - People have eyelashes, and they blink with the eyelids.
