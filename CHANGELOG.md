@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.24.0 (26 December 2026)
+- The Matriarkka at Kaarina is at its real place, Mallimestarinkatu. A story scene plays when you first get there, with Tauno who looks after the shop.
+- Behind the counter there is now a back room. Something your uncle left is waiting in it, and the boss hangs on the wall.
+- New in the pause menu: "Films you have seen". Every cutscene you have watched can be watched again. Nothing in the story, your money or your car changes.
+
 ## 2.23.0 (26 December 2026)
 - Posankka, the pig-duck of Turku, sits on its stones at its real place by the student village. It shows on the big map when you look close.
 - The box truck is a real lorry now: cab with windscreen, doors, mirrors and bumper, a box with rear doors, and a chassis.
