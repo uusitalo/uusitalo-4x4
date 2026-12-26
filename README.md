@@ -35,7 +35,7 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 - A mystery at the worksite, "Night Pour".
 - What you drop from the bag stays on the ground; settings you seldom change are under "Advanced settings".
 - Road signs over the road before junctions, with directions and road numbers from the real map, and arrows on the lanes.
-- Ultra textures for people, an extra download you choose in Settings.
+- Ultra textures for people, rooms, stones and stumps, an extra download you choose in Settings.
 - A small download: the map (1.8 GB) is fetched by the game itself at its first start.
 - Speed limit, give way and crossing signs along the roads, and traffic lights at city junctions; the big map shows your home and where you left your car.
 - Point at anything on the big map to see what is there.

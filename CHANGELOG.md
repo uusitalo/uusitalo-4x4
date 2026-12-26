@@ -1,5 +1,8 @@
 # Uusitalo 4x4, changes
 
+## 2.17.0 (26 December 2026)
+- Ultra textures now cover more: the insides of rooms, and the scanned stones, stumps, dead wood and ferns. If you have Ultra on already, the game fetches the new part (135 MB) by itself; the change shows from the next start.
+
 ## 2.16.0 (26 December 2026)
 - The download is much smaller: the map is now a file of its own, which the game fetches by itself the first time it is started. If you update, you have the map already and nothing is fetched again.
 
