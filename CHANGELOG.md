@@ -1,5 +1,13 @@
 # Uusitalo 4x4, changes
 
+## 2.20.0 (26 December 2026)
+- Fixed: a standing car could sway from side to side for ever, behind the main menu and when stopped.
+- A first Ranger now comes plain: road tyres, no roll bar, no extra lights, no gun. What you already own stays yours.
+- The radiator is much harder to break. A bull bar or a steel front bumper now protects it, and both together more.
+- Fixed: a lowered gun stayed still in the air while the body moved. It now moves with the hands, and the head no longer bows when seen from the front.
+- Lines on the roads nearly everywhere: centre lines on smaller streets, edge lines on country roads and main streets, give-way teeth where a small road meets a bigger one. Lines no longer run across junctions.
+- A new game now begins at a parking place. A career opens as before, and after the opening film you are there. The old start is still there: Settings, "New game begins at".
+
 ## 2.19.0 (26 December 2026)
 - Shade is warmer and less blue: sunlit walls and ground throw their light back.
 - Lawns and fields have dry and lush patches and, in summer, small flowers. Country roads have gravel shoulders.
