@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.9.2 (26 December 2026)
+- Traffic keeps to the right side: roundabouts and one-way streets now go the right way round. The navigator no longer sends you the wrong way up a one-way if there is another way.
+- Faster: in tests each picture takes the graphics card about a third less time. New setting "Edge smoothing": Fast (now the choice) or Fine, as before.
+- People stand more naturally: arms hang loose, fingers together.
+
 ## 2.9.1 (26 December 2026)
 - The story goes on in a second part, "Seven Tapes": new films and missions, tapes that play while you drive, choices that matter and four endings. Start it from where the first part ends.
 - Every line of the story is spoken.
