@@ -1,5 +1,36 @@
 # Uusitalo 4x4, changes
 
+## 2.14.0 (26 December 2026)
+- Traffic lights at nearly every junction in city centres, and at the main crossroads of smaller centres.
+- A place you mark on the map during a job is now a stop on the way: the job stays, and the navigator takes you back to it.
+- Traffic signs along the roads: speed limits, give way and pedestrian crossings. The limits are the real ones from OpenStreetMap, and the other drivers keep to them.
+- The big map shows your home, and your car when you have left it. When they are off the map they stand at its edge with the distance.
+- The big map is sharp all over, also far from where you are.
+- The Raisio detour now goes like the real one: the junction at Raisiontie, Soliniuksenkatu to the library, the yellow signs and the limit of 40 and 30.
+- Days are longer: a day now takes two hours, or four if you like (Settings, Time). Servers too.
+- Fixed: black parts of cars and other things looked dark red (since 2.11.0).
+- Fixed: the middle of the Raisio detour had no asphalt, with houses standing on it.
+- Fixed: some power poles stood in the middle of the road.
+- Fixed: your car's headlights stayed on when you got out. They come on again when you get in.
+- Fixed: "Sirens ahead" when the cars were behind you. It now says which way.
+- A woman you play speaks with a woman's voice.
+- After the films about the Ranger you are sitting in it, not in the car you came with.
+- Until you own the Ranger, nobody else drives one: the Valkyries come in another car.
+- No radio while a film plays.
+- Fixed: the road under your car stayed sharp at speed, a box that did not match the rest.
+- Fixed: the car dealer could not be entered on foot.
+- Other drivers keep the rules better: they give way at junctions (bigger road first, from the right on equal ones, straight on before turning left), stay on their own side coming out of a turn and slow down before a lower limit.
+- A car you stop stays stopped.
+- Reino sounds like a strong old man.
+- Matriarkka sells a real 5.56 carbine where the airsoft rifle was. If you had the airsoft rifle, it is now the carbine.
+- Fixed: your car could end up inside a house, for one taken out of a garage. It is now put down in a free place, and if it is shut in anyway it goes back to the road by itself.
+- Fixed: shops, garages and hidden things behind a wall or inside a house are moved to where one can get to them.
+- Fixed: people walked halfway into house walls.
+- Fixed: the automatic 4x4 took you from 4H back to 2H. It now only puts 4H in.
+- Fixed: memory could fill up while the game window was hidden.
+- Fixed: a car standing in 4H could slowly creep.
+- Fixed: you sometimes stood with both knees bent, and your head could turn much too far to follow the camera.
+
 ## 2.13.0 (26 December 2026)
 - Road signs: gantries over the road before junctions and exits, saying where each way goes, with road numbers, in blue, green and white. They come from the real map, and the one on Nesteentie in Raisio is made from a photo.
 - Arrows painted on the lanes before junctions, and lines between the lanes.
