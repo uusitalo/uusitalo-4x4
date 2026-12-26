@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.31.0 (27 December 2026)
+- A new chapter in the story, "Second Set": Jarkko plays punk, is a friend of Jaska's and of yours, and has a past he does not talk about. It starts after the first tape, at a bar in the evening, and ends with your choice.
+- The chapter's scenes can be seen again from the films page, and its steps are on the story page with a button to show the way.
+
 ## 2.30.0 (26 December 2026)
 - You have a phone, a Mokia: press F4, or choose it in the pause menu. Road service brings your car or repairs it where it stands, a taxi takes you home, to your car, to a garage or to a petrol station, and the people you have met in the story answer too: ask them for work, a lift or advice.
 - The police on foot come round you from different sides and no longer run into one another. If you stay stopped in the car, with up to three stars, one comes to your door, orders you out and pulls you out.
