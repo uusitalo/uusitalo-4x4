@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.9.3 (26 December 2026)
+- Pavements have real raised kerb stones of granite.
+- Walls show more: the grain of the plaster, weathered patches, ledges over windows. The asphalt has square-cut repairs.
+
 ## 2.9.2 (26 December 2026)
 - Traffic keeps to the right side: roundabouts and one-way streets now go the right way round. The navigator no longer sends you the wrong way up a one-way if there is another way.
 - Faster: in tests each picture takes the graphics card about a third less time. New setting "Edge smoothing": Fast (now the choice) or Fine, as before.

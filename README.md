@@ -28,6 +28,7 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 - A story in two parts, with films made in the game, spoken lines, choices and four endings.
 - A Film camera that directs the drive by itself, sun shafts, cloud shadows, puddles, northern lights and thunder.
 - Traffic keeps to the right, with real roundabouts and one-way streets (direction data © OpenStreetMap contributors).
+- Pavements with raised granite kerbs, and walls and asphalt with more to see.
 - Highway 8 from Turku to Reposaari, 168 km, and the islands with their ferries.
 - Mud, snow, rain, fog, day and night. Traffic and people in town.
 - A car radio with live Finnish stations and your own music.
