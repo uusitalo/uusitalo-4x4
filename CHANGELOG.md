@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.19.0 (26 December 2026)
+- Shade is warmer and less blue: sunlit walls and ground throw their light back.
+- Lawns and fields have dry and lush patches and, in summer, small flowers. Country roads have gravel shoulders.
+- The old look is still there: Settings, Advanced settings, Shade and ground, As before. None of this makes the game slower.
+
 ## 2.18.0 (26 December 2026)
 - Buildings look more real: wooden boards have grain, bricks, plaster, sheet metal and roof tiles come from photographs, and every house keeps its own colour. The old look is still there: Settings, Advanced settings, Buildings, Plain.
 
