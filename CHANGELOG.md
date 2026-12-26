@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.30.0 (26 December 2026)
+- You have a phone, a Mokia: press F4, or choose it in the pause menu. Road service brings your car or repairs it where it stands, a taxi takes you home, to your car, to a garage or to a petrol station, and the people you have met in the story answer too: ask them for work, a lift or advice.
+- The police on foot come round you from different sides and no longer run into one another. If you stay stopped in the car, with up to three stars, one comes to your door, orders you out and pulls you out.
+- Police lights and headlamps seen as glows are round and soft. The police siren could show as a large white square.
+
 ## 2.29.0 (26 December 2026)
 - Two of the motorboats are now open aluminium boats with two consoles, a windscreen and a wheel you steer from, with a rounded motor, seats and a stern bench. The others keep their tillers.
 - In a boat the key help now shows the boat's keys, and no longer lies over the speed panel.
