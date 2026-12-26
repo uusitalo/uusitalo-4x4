@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.15.0 (26 December 2026)
+- New: Ultra textures, an extra download of 158 MB (Settings, Advanced settings, Textures): sharper people, clothes and faces. Without it the game looks as before.
+- People have eyelashes, and they blink with the eyelids.
+- Fixed: skin looked pitted, like craters, close up.
+- Fixed: the blue haze of the film look. It smeared blue over hair and other dark things by day; now it only shows faintly on lamps after dark.
+
 ## 2.14.0 (26 December 2026)
 - Traffic lights at nearly every junction in city centres, and at the main crossroads of smaller centres.
 - A place you mark on the map during a job is now a stop on the way: the job stays, and the navigator takes you back to it.
