@@ -1,5 +1,13 @@
 # Uusitalo 4x4, changes
 
+## 2.23.0 (26 December 2026)
+- Posankka, the pig-duck of Turku, sits on its stones at its real place by the student village. It shows on the big map when you look close.
+- The box truck is a real lorry now: cab with windscreen, doors, mirrors and bumper, a box with rear doors, and a chassis.
+- Fully equipped Ranger: side steps sit under the factory tube, the steel rear bumper meets the body, and the roll bar stays inside the canopy.
+- Conmando no longer comes after you on their own before the story reaches the yard at Pansio.
+- Nobody fights during a film: whoever of the gangs was near is gone when it starts.
+- Hospitals stand where they really are: Turku (two), Raisio, Salo, Uusikaupunki, Rauma, Pori and Helsinki's Meilahti. The old made-up spots stay as first aid posts.
+
 ## 2.22.0 (26 December 2026)
 - After the first cassette an orders screen comes up: what to do now, and where to drive (Sirkka, Jaska, home or a place on the big map). It waits until the car stands still. Story page, "Your orders", shows it again.
 - Jaska can be visited on foot when the Ranger is parked close by. Where the Ranger is needed and missing, at Jaska's or another story place, the screen now says so.
