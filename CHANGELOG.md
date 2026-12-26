@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.22.0 (26 December 2026)
+- After the first cassette an orders screen comes up: what to do now, and where to drive (Sirkka, Jaska, home or a place on the big map). It waits until the car stands still. Story page, "Your orders", shows it again.
+- Jaska can be visited on foot when the Ranger is parked close by. Where the Ranger is needed and missing, at Jaska's or another story place, the screen now says so.
+
 ## 2.21.0 (26 December 2026)
 - Tab opens your pack, on foot and in the car. I still works on foot. In a game with others, F3 now shows who is here.
 - A place you choose on the map stays where the navigator leads until you change it or get there. The story, a job, the night job or a street race no longer write their own place over it.
