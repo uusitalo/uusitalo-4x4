@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.33.0 (27 December 2026)
+- Jaska has a new look, made from his photos: skin, hair and a long beard that are much closer to him, and a brighter flowered shirt.
+- In summer you may come across him out on the islands, in a green cap worn backwards with a perch through it.
+
 ## 2.32.0 (27 December 2026)
 - Jaska has more to say: stop at his place with the Ranger as the story moves on and you hear how he met Reino, why he helps, and what comes after.
 - The Mylly shopping centre in Raisio has its name on the wall and eight shop doors you can go in. The shops in it are invented.
