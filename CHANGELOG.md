@@ -1,5 +1,14 @@
 # Uusitalo 4x4, changes
 
+## 2.10.0 (26 December 2026)
+- You can drive to Helsinki: the motorway from Salo, about 100 km, and Helsinki's centre with its streets, houses and sea shore. It is 170 km from Turku to Senate Square.
+- Shops, burger bars and petrol stations on the way and in Helsinki.
+- After updating, the game fetches the Helsinki squares by itself (97 MB) while you play.
+- The map screen reaches to Helsinki.
+- Buildings stand on the ground as it is: no more windows half under the street or the hillside. On a slope there is a stone footing with cellar windows, and the doors are where one can walk in.
+- The name of the street or road you drive on is shown low in the middle of the screen.
+- The navigator's arrow on the road is see-through: you see the road and your car through it.
+
 ## 2.9.3 (26 December 2026)
 - Pavements have real raised kerb stones of granite.
 - Walls show more: the grain of the plaster, weathered patches, ledges over windows. The asphalt has square-cut repairs.

@@ -1,6 +1,6 @@
 # Uusitalo 4x4
 
-A realistic four-wheel drive simulation with a Ford Ranger, on the real ground of Southwest Finland: Turku, the archipelago and the road to Reposaari, 6690 square kilometres. It has its own engine, written in Rust. Runs on Mac, Windows and Linux.
+A realistic four-wheel drive simulation with a Ford Ranger, on the real ground of Southwest Finland: Turku, the archipelago, the road to Reposaari and the road to Helsinki, 6970 square kilometres. It has its own engine, written in Rust. Runs on Mac, Windows and Linux.
 
 ![The Ranger in the forest](docs/img/title.jpg)
 
@@ -30,6 +30,7 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 - Traffic keeps to the right, with real roundabouts and one-way streets (direction data © OpenStreetMap contributors).
 - Pavements with raised granite kerbs, and walls and asphalt with more to see.
 - Highway 8 from Turku to Reposaari, 168 km, and the islands with their ferries.
+- The motorway to Helsinki, 170 km from Turku to Senate Square, with the city centre, its shops and petrol stations.
 - Mud, snow, rain, fog, day and night. Traffic and people in town.
 - A car radio with live Finnish stations and your own music.
 - Crash damage that also breaks the truck: radiator, steering, tyres, lights.
