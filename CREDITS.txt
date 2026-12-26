@@ -7,7 +7,7 @@ Places of stores, petrol stations and landmarks, which way traffic goes on each 
 https://www.openstreetmap.org/copyright. Names of stores were changed.
 Matriarkka: the name of ARM - Airsoft Rental Matriarkka, used with permission. What is sold in the game is not what the real shop sells.
 The navigator's voice was made with Kokoro-82M, Apache License 2.0. The club's music was made for this game.
-Scanned trees, stumps, stones and ground textures: Poly Haven, CC0. Sounds: recordings from freesound.org, CC0.
+Scanned trees, stumps, stones, ground and building textures: Poly Haven, CC0. Sounds: recordings from freesound.org, CC0.
 People: bodies, clothes, hair and skins from the MakeHuman project, CC0. Pistol: Poly Haven, CC0. Sounds of guns, steps and the
 siren were made for this game.
 Movement of people: the data used in this project was obtained from mocap.cs.cmu.edu.

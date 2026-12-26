@@ -1,5 +1,8 @@
 # Uusitalo 4x4, changes
 
+## 2.18.0 (26 December 2026)
+- Buildings look more real: wooden boards have grain, bricks, plaster, sheet metal and roof tiles come from photographs, and every house keeps its own colour. The old look is still there: Settings, Advanced settings, Buildings, Plain.
+
 ## 2.17.0 (26 December 2026)
 - Ultra textures now cover more: the insides of rooms, and the scanned stones, stumps, dead wood and ferns. If you have Ultra on already, the game fetches the new part (135 MB) by itself; the change shows from the next start.
 
