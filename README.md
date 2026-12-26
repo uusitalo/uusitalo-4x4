@@ -31,6 +31,7 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 - Pavements with raised granite kerbs, and walls and asphalt with more to see.
 - Highway 8 from Turku to Reposaari, 168 km, and the islands with their ferries.
 - The motorway to Helsinki, 170 km from Turku to Senate Square, with the city centre, its shops and petrol stations.
+- The tunnel works on the E18 at Raisio, going on: a trench to drive down into, machines and people at work, traffic on the detour.
 - Mud, snow, rain, fog, day and night. Traffic and people in town.
 - A car radio with live Finnish stations and your own music.
 - Crash damage that also breaks the truck: radiator, steering, tyres, lights.

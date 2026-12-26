@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.11.0 (26 December 2026)
+- Raisio: the tunnel works on the E18 are in the game, going on. Traffic and the navigator use the detour.
+- The site: a trench you can drive down into, concrete walls, sheet piling, a stretch of the roof already cast, formwork and steel, a tower crane, excavators digging, dumpers driving.
+- People at work in vests and hard hats: shovelling, tying steel, hammering, swinging sledgehammers, signalling the machines, surveying, welding, pushing barrows, carrying timber, and drivers in the cabs.
+- Work lights at night, and the noise of a site. Now and then they blast.
+
 ## 2.10.0 (26 December 2026)
 - You can drive to Helsinki: the motorway from Salo, about 100 km, and Helsinki's centre with its streets, houses and sea shore. It is 170 km from Turku to Senate Square.
 - Shops, burger bars and petrol stations on the way and in Helsinki.
