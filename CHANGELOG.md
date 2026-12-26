@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.29.0 (26 December 2026)
+- Two of the motorboats are now open aluminium boats with two consoles, a windscreen and a wheel you steer from, with a rounded motor, seats and a stern bench. The others keep their tillers.
+- In a boat the key help now shows the boat's keys, and no longer lies over the speed panel.
+
 ## 2.28.0 (26 December 2026)
 - Motorboats are much faster, up to about 90 km/h, and behave like planing boats: the bow lifts as the hull climbs onto the plane, they lean into turns and slide, and drop off the plane when you let go of the throttle.
 - Motor trim: Shift raises the outboard, Ctrl lowers it (on a gamepad, the cross up and down). Tucked in gets away quicker, a little out is fastest, too far out and the boat starts to bounce. The motor is seen to turn and tilt.
