@@ -1,5 +1,14 @@
 # Uusitalo 4x4, changes
 
+## 2.28.0 (26 December 2026)
+- Motorboats are much faster, up to about 90 km/h, and behave like planing boats: the bow lifts as the hull climbs onto the plane, they lean into turns and slide, and drop off the plane when you let go of the throttle.
+- Motor trim: Shift raises the outboard, Ctrl lowers it (on a gamepad, the cross up and down). Tucked in gets away quicker, a little out is fastest, too far out and the boat starts to bounce. The motor is seen to turn and tilt.
+- Waves and jumps: boats hop off wave crests at speed, fly over their own wake, and slam harder if they come down nose first.
+- Wind: it follows the weather. In rain it raises bigger waves with white crests, pushes the boat off its course and turns a slow bow away. In the shelter of a shore the water stays calmer. The speed, trim and wind are shown on screen.
+- The outboard has its own sound, and the boat leaves spray and a wake.
+- A game saved from a boat no longer begins with you in the water.
+- Boats now sit at the true water level, not too deep.
+
 ## 2.27.0 (26 December 2026)
 - Saved games now say where you are in the story, beside the money, the place and how long ago you saved. The Continue line on the first page says it too.
 - Aiming on foot: the shotgun, hunting rifle, submachine gun and carbine now come up to the shoulder. They were held like a hand grenade.
