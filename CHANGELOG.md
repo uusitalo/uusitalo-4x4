@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.25.0 (26 December 2026)
+- Street names now come with the house number, while driving and on foot, from real address data. It covers the area around Turku best; the northern parts of the map have no numbers yet.
+- Jaska looks more like a real man: skin with stubble and colour, hair and beard of single strands, round glasses in a thin metal frame, a finer shirt, darker jeans and leather boots.
+
 ## 2.24.0 (26 December 2026)
 - The Matriarkka at Kaarina is at its real place, Mallimestarinkatu. A story scene plays when you first get there, with Tauno who looks after the shop.
 - Behind the counter there is now a back room. Something your uncle left is waiting in it, and the boss hangs on the wall.
