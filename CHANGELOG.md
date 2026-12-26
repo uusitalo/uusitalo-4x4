@@ -1,5 +1,14 @@
 # Uusitalo 4x4, changes
 
+## 2.9.1 (26 December 2026)
+- The story goes on in a second part, "Seven Tapes": new films and missions, tapes that play while you drive, choices that matter and four endings. Start it from where the first part ends.
+- Every line of the story is spoken.
+- Films look like films: wide picture, focus, hand-held camera, their own light at night, titles.
+- A new camera, "Film" (C while driving): it directs your drive by itself.
+- Next generation picture (Settings, on by default): sun shafts, cloud shadows, puddles and rain rings, northern lights, thunder and lightning. "Cinematic look while driving" has its own switch.
+- People: sixteen new ones with their own faces, bodies, skin, hair, beards and glasses, and clothes that hang and move like clothes. Eyebrows and eyes done properly. Those standing about no longer drift off their spot.
+- Cars: windows that look like glass, paint without glitter, and real number plates.
+
 ## 2.8.4 (25 December 2026)
 - New equipment for the Ranger: a power commander (Eco, Sport, Race), black wheels, big off-road wheels that lift the truck, a steel front bumper with a winch, a steel rear bumper with a tow ball, and side steps. The steel bumpers take part of a crash. Under Truck in the menu, and at the car parts shop.
 - A short film about the Ranger and its history when you buy it.

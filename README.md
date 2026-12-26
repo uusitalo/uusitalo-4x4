@@ -25,6 +25,8 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 - Tune and paint any car, and keep up to eight in your garage.
 - Equipment for the Ranger: a power commander, black or big off-road wheels, steel bumpers with a winch and a tow ball, side steps.
 - The Ranger has a history of its own, told in short films.
+- A story in two parts, with films made in the game, spoken lines, choices and four endings.
+- A Film camera that directs the drive by itself, sun shafts, cloud shadows, puddles, northern lights and thunder.
 - Highway 8 from Turku to Reposaari, 168 km, and the islands with their ferries.
 - Mud, snow, rain, fog, day and night. Traffic and people in town.
 - A car radio with live Finnish stations and your own music.
@@ -46,7 +48,7 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 
 **Now, the beginning:** you have an old hatchback, 150 € and a pile of unpaid bills. Your uncle Reino locked his garage in Häämäki three weeks ago and has not been seen since. The bank has sold his Ford Ranger, and it stands at the car dealer's for 9500 €. You drive parcels, people and anything that pays until it is yours.
 
-**Coming:** what happened to Reino. Missions, people with their own reasons, cutscenes made in the game itself, choices, and more than one ending. Friends can play it together. We tell no more here.
+**And then:** what happened to Reino. Missions, people with their own reasons, films made in the game itself, choices, and four endings. It is all in the game now. We tell no more here.
 
 ## Install on a Mac
 
