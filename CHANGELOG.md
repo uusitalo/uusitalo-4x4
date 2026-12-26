@@ -1,5 +1,14 @@
 # Uusitalo 4x4, changes
 
+## 2.12.0 (26 December 2026)
+- A new mystery at the Raisio worksite, "Night Pour": who is doing business there, and why.
+- A new film when you buy the Ranger, "Reino and me". The film about the car itself is still in the Truck menu. If you already have the Ranger, watch the new one from the story page.
+- What you throw away from the bag now stays on the ground. Walk up to it and press E to take it back.
+- Settings fit the screen. The choices changed less often are under "Advanced settings".
+- Fixed: you could walk into some shops and houses through the wall.
+- Fixed: a place clicked far away on the map could show a straight line instead of the road.
+- Fixed: skipping a film with Esc also opened the menu.
+
 ## 2.11.0 (26 December 2026)
 - Raisio: the tunnel works on the E18 are in the game, going on. Traffic and the navigator use the detour.
 - The site: a trench you can drive down into, concrete walls, sheet piling, a stretch of the roof already cast, formwork and steel, a tower crane, excavators digging, dumpers driving.
