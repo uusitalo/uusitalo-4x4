@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.32.0 (27 December 2026)
+- Jaska has more to say: stop at his place with the Ranger as the story moves on and you hear how he met Reino, why he helps, and what comes after.
+- The Mylly shopping centre in Raisio has its name on the wall and eight shop doors you can go in. The shops in it are invented.
+- The tunnel works at Raisio move on with the story: more of the lid is cast and more wall finished, twice over.
+
 ## 2.31.0 (27 December 2026)
 - A new chapter in the story, "Second Set": Jarkko plays punk, is a friend of Jaska's and of yours, and has a past he does not talk about. It starts after the first tape, at a bar in the evening, and ends with your choice.
 - The chapter's scenes can be seen again from the films page, and its steps are on the story page with a button to show the way.
