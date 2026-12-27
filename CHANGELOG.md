@@ -1,5 +1,14 @@
 # Uusitalo 4x4, changes
 
+## 2.42.0 (27 December 2026)
+
+- Z opens a writing line when playing alone too (it was only there with others).
+- Plants and grass no longer flicker between sun and shade when driving.
+- Softer shadows and stronger beams of light; wheel dust no longer has square corners.
+- The village in India is rougher: ruined houses, broken walls, rubble, worn plaster and much more litter.
+- Its roads are broken, with holes that are felt, and there is sand on them and dust in the air.
+- Dust and litter fly up behind the Ranger and the moped.
+
 ## 2.41.0 (27 December 2026)
 - A long way to drive can be skipped: Backspace (or the menu) asks, and sets you down shortly before the end. Fuel, the
   clock and a job's time go as if you had driven.
