@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.39.0 (27 December 2026)
+- The rest of Pori: the whole city and Ulvila, with their streets, names, house numbers, bridges and some 28,000 buildings.
+- The edge of the built world: a closed-road barrier stands where a road leaves the map, and the truck, the boat and you on foot are slowed to a stop before the edge.
+- The wall of far-off forest that stood at the edge of the map is gone.
+- Local news: a text file, news.txt, changes the game without an update: radio messages, weather, wind, closed roads, road works, fuel price, crowds and one-off jobs. See README. The phone has a Local news page.
+
 ## 2.38.0 (27 December 2026)
 - Sauna: walk to a sauna's door and press E. E throws water on the stones, Enter steps out.
 - Swim from the pier to cool off and go back in. A warm sauna and a swim give your health back and clear your head.
