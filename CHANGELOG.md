@@ -1,5 +1,18 @@
 # Uusitalo 4x4, changes
 
+## 2.46.0 (27 December 2026)
+
+Spring
+- A fifth choice under Season in Settings: Spring. The leaf trees are just budding, last year's grass is straw with
+  new blades coming through, old snow still lies in patches, yellow spring flowers grow on the bare ground, and the
+  April evenings are long.
+- Birds sing loudest in spring, and people talk about it.
+- Servers can be set to spring too.
+
+Saving
+- The automatic save can no longer be lost to a crash or power cut in the middle of writing: the last good one is kept
+  as a backup and used if the file is damaged.
+
 ## 2.45.0 (27 December 2026)
 
 People
