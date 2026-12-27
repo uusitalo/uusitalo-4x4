@@ -1,5 +1,18 @@
 # Uusitalo 4x4, changes
 
+## 2.56.0 (28 December 2026)
+
+Turku market square
+- Yliopistonkatu beside the square is now a walking street: stone paving, lantern lamps with flower baskets and
+  banners, benches, planters, two café terraces, an ice cream kiosk, bicycles, a poster pillar, a clock and a
+  fountain. Posts at both ends keep cars out.
+- People walk there and sit on the benches and at the café tables. There are fewer at night, and the tables are empty
+  in rain and winter. A shot sends them running.
+- Type "lets go to the market" to go there.
+
+Menus
+- The maps on the Trails, Races and Jobs pages are sharp.
+
 ## 2.55.0 (28 December 2026)
 
 Turku airport is in use
