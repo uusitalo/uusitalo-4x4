@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.38.0 (27 December 2026)
+- Sauna: walk to a sauna's door and press E. E throws water on the stones, Enter steps out.
+- Swim from the pier to cool off and go back in. A warm sauna and a swim give your health back and clear your head.
+- Bathers are never shown bare: squares cover a man, a white wrap a woman. Enter at the door dresses you again.
+
 ## 2.37.0 (27 December 2026)
 - After tea, Simran can take you to her home village in Punjab. Walk up to her at home and press E.
 - A new place: bright flat-roofed houses, a temple on a duck pond, mango trees, poles and wires. It is summer there.
