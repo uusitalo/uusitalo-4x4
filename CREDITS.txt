@@ -19,3 +19,6 @@ The story's voices were made with Kokoro-82M (Apache License 2.0) and espeak-ng.
 Posankka in the game is our own model, after the statue by Alvar Gullichsen in Turku.
 
 The neighbour's figure: "Casual Female Character in Streetwear Outfit" by FERUL, from CGTrader, Royalty Free License.
+
+Local news (only when turned on): Yle's public RSS feeds, https://yle.fi. Used to pick subjects; the sentences in the
+game are the game's own.

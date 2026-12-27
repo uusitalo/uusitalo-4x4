@@ -1,5 +1,13 @@
 # Uusitalo 4x4, changes
 
+## 2.41.0 (27 December 2026)
+- A long way to drive can be skipped: Backspace (or the menu) asks, and sets you down shortly before the end. Fuel, the
+  clock and a job's time go as if you had driven.
+- Local news from Yle, off until you turn it on (the News page of the Mokia, or Settings): snow, rain, fog, storm, road
+  works, closed streets and fuel prices can follow the real ones. Accidents and crime are left out.
+- Litter along the lanes of the village in India, and a rubbish heap here and there.
+- Feet no longer flip upside down when people run.
+
 ## 2.40.0 (27 December 2026)
 - Winter roads: the wavy black stripes are gone. The wheel tracks are straight, two in each lane, and follow the road like the lane lines do.
 - Snow piles up on the roads while it snows: it buries the tracks and lines, and banks grow along the road edges, higher in the country than by pavements. They settle again when it stops.
