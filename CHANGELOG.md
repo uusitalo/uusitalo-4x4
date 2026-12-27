@@ -1,5 +1,22 @@
 # Uusitalo 4x4, changes
 
+## 2.47.0 (27 December 2026)
+
+Winter
+- The orange car: some minutes after Jarkko's "Second Set" is over, while you drive your own Ranger, winter comes and
+  the phone rings. Fetch Jarkko's stolen car from Mylly on the trailer and take it home to him in Nummi. To try it
+  straight away, sit in your own Ranger, press Z, write "lets get jarkkos car" and press Enter.
+- Lakes, rivers and the sea freeze over: you can drive out on the ice. It is slippery.
+
+India wedding
+- The men's long shirts now move with their legs.
+- You can no longer walk through the chairs.
+- Fireworks cast shadows: people, trees and posts throw them away from the burst.
+
+Boats
+- The console boat has its motor back (a piece of the Yyteri boardwalk had taken its place), and a bigger one: about
+  115 km/h.
+
 ## 2.46.1 (27 December 2026)
 
 - Getting out of a car or off a bike at night no longer takes a beam of light with you. The hand torch now stays off until you press L, shines as a round beam, and no longer fills the air with haze.
