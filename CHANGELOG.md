@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.46.1 (27 December 2026)
+
+- Getting out of a car or off a bike at night no longer takes a beam of light with you. The hand torch now stays off until you press L, shines as a round beam, and no longer fills the air with haze.
+- Wedding dancers in India: the skirts sit at the waist and legs no longer come through them; the men's long shirts hang better.
+
 ## 2.46.0 (27 December 2026)
 
 Spring
