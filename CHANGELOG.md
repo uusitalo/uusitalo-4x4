@@ -1,5 +1,16 @@
 # Uusitalo 4x4, changes
 
+## 2.53.0 (27 December 2026)
+
+A small download
+- Beside the whole downloads there is now a small one: about 10 MB. The game fetches its data file (530 MB) at the first
+  start, then the map (1.8 GB) as before. A broken-off fetch goes on from where it stopped. Later versions come with the
+  Update button as always.
+
+Trying out: voxel trees
+- Main menu > Experiments > "Voxel far trees": the far forest is built of small blocks with depth, not flat pictures.
+  It costs about 0.2 ms a picture on a Radeon 7800 XT and is off unless you turn it on.
+
 ## 2.52.0 (27 December 2026)
 
 Voices while you drive

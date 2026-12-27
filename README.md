@@ -6,6 +6,8 @@ A realistic four-wheel drive simulation with a Ford Ranger, on the real ground o
 
 **[Download the latest version](https://github.com/uusitalo/uusitalo-4x4/releases)** · [Changes](CHANGELOG.md) · [Page](https://uusitalo.github.io/uusitalo-4x4/)
 
+Or the [small download](https://github.com/uusitalo/uusitalo-4x4/releases/tag/small-1) (about 10 MB): the game fetches the rest at its first start.
+
 - Real physics: engine torque, gearbox, low range, diff lock, springs and shock absorbers, tyre grip and pressure, weight, trailers.
 - The ground, roads, bridges, houses and trees come from survey data and laser scans.
 - Get out and walk, run, climb and swim. Get into any other car: seven kinds, each with its own weight, engine and grip.
