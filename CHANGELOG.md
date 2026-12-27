@@ -1,5 +1,18 @@
 # Uusitalo 4x4, changes
 
+## 2.54.0 (27 December 2026)
+
+Lofoten, a test area
+- Type "lets go to lofoten" while playing: you are at Reine in Norway, with your own car. "lets go home" brings you back.
+- The road from Å through Reine to Hamnøy with its bridges, the mountains at their real height, the fjords, birches
+  on the slopes, and red, white and ochre houses. No traffic or people there yet, and the long tunnels are open cuttings.
+
+Mr Jalonen
+- He has more to tell at his door, and there is something to find in Reine.
+
+By boat to Yyteri
+- The sea route to Yyteri beach is built: about 13 km of water. Go round by the openings in the road embankments.
+
 ## 2.53.0 (27 December 2026)
 
 A small download

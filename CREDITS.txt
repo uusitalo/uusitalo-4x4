@@ -26,3 +26,6 @@ G. Samaniego, free for non-commercial use. Names and colours are the game's own.
 
 Local news (only when turned on): Yle's public RSS feeds, https://yle.fi. Used to pick subjects; the sentences in the
 game are the game's own.
+
+Lofoten: heights from the digital terrain model of the Norwegian Mapping Authority (Kartverket, geonorge.no), CC BY 4.0;
+roads, houses, shorelines and place names © OpenStreetMap contributors, Open Database License (ODbL).
