@@ -1,5 +1,34 @@
 # Uusitalo 4x4, changes
 
+## 2.50.0 (27 December 2026)
+
+Traction control
+- Switch it on and off while driving with key 4, like 2H, 4H and 4L on 1, 2 and 3. A TC lamp on the dashboard shows
+  it, and the key can be moved under Controls. Not on the gamepad.
+- The words HIGH BEAM and LIGHTS moved above the rev bar, so they no longer print over the lamps.
+
+Sirens behind you
+- When you hear of the sirens, the chase now comes to you: a Conmando car comes past from behind with the police on
+  its tail, is stopped ahead, and there is a gunfight. When their man is down, their bag lies by their car: money,
+  a gun or ammunition, often a plate carrier, and the car itself is yours to take.
+
+In the street
+- Two men fighting by the road: step in and break it up (one of them may turn on you).
+- A robbery at a bus: catch the man with the takings before he is gone.
+- A lorry that has lost its load: gather the sacks and be paid for it.
+
+Winter
+- Drive wildly on snow and the police pull you over: a fine, and studded tyres fitted if you have none.
+- At the first snow you are reminded about the tyres.
+
+Story mode
+- The Truck page is no longer in the menu in story mode: you work on your car at a garage. Gearbox, ABS and traction
+  control are under Settings too. Studded tyres are bought once, at a garage. Free roaming is as before.
+- Something new to be found among Reino's things, at home.
+
+To try them at once, write in the game: "lets chase conmando", "lets see a fight", "lets see a robbery",
+"lets see a spill".
+
 ## 2.49.0 (27 December 2026)
 
 On the road
