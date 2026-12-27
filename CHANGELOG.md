@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.35.0 (27 December 2026)
+- Reposaari: the churchyard, the memorial and the old anchor by the church, and the fort park in the woods with its trenches, dugouts and lookout tower.
+- A grocery, a grill and two bars in the village.
+- A new piece of the story, for those who walk in the churchyard.
+
 ## 2.34.0 (27 December 2026)
 - Yyteri beach is on the map: three kilometres of sand by Pori, with the sea beside it.
 - Plank walkways over the dunes, a rope fence, long benches, beach grass, a lookout tower, a kiosk and changing screens.
