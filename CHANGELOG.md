@@ -1,5 +1,15 @@
 # Uusitalo 4x4, changes
 
+## 2.44.0 (27 December 2026)
+
+- India has vehicles to ride and drive: four motorcycles, an auto rickshaw, a small hatchback, an old saloon, a pickup
+  and the old moped. Some also go round the village lanes on their own, on the left.
+- Motorcycles lean into their bends, change gear by themselves, stop hard, lift a wheel, and a hard crash throws you off.
+  Cars lean on their springs and slide with the handbrake.
+- Their engines are not recordings: the game works the sound out as it goes, each engine its own, with turbo whine and
+  blow-off on the old saloon and the pickup. H sounds the horn.
+- Haystacks in the village are solid.
+
 ## 2.43.0 (27 December 2026)
 
 - The village in India has temples: a gurdwara, small temples and wayside shrines (all invented), and new houses: brick

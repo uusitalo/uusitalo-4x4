@@ -20,5 +20,8 @@ Posankka in the game is our own model, after the statue by Alvar Gullichsen in T
 
 The neighbour's figure: "Casual Female Character in Streetwear Outfit" by FERUL, from CGTrader, Royalty Free License.
 
+The motorcycles, rickshaw and cars in India were made from downloaded 3D models, among them a motorcycle model by
+G. Samaniego, free for non-commercial use. Names and colours are the game's own. Their engine sounds are made by the game.
+
 Local news (only when turned on): Yle's public RSS feeds, https://yle.fi. Used to pick subjects; the sentences in the
 game are the game's own.
