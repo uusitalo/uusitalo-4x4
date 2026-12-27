@@ -1,5 +1,15 @@
 # Uusitalo 4x4, changes
 
+## 2.51.0 (27 December 2026)
+
+Motorcycles in Finland
+- A motorcycle now waits where cars stand to be taken, with the same riding as in the village in India: it leans, the back wheel
+  slides on the hand brake, the dirt bike lifts its front wheel, the springs work.
+- The car dealer sells them, from a moped to a 1932 machine. Your own stays where you leave it, and the dealer can
+  bring it to you.
+- You ride with a helmet on. Cars, walls and people are in the way. In winter only the dirt bike is out.
+- Not in a shared game yet.
+
 ## 2.50.0 (27 December 2026)
 
 Traction control
