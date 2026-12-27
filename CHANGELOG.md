@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.36.0 (27 December 2026)
+- A neighbour: Simran, outside her door next to yours from morning to evening. Walk up to her.
+- A new figure for her, far more detailed than the other people in the game.
+
 ## 2.35.0 (27 December 2026)
 - Reposaari: the churchyard, the memorial and the old anchor by the church, and the fort park in the woods with its trenches, dugouts and lookout tower.
 - A grocery, a grill and two bars in the village.

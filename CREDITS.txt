@@ -17,3 +17,5 @@ The game program is written for this game in Rust. The free libraries it uses ar
 The story's voices were made with Kokoro-82M (Apache License 2.0) and espeak-ng. Face and body shapes: MakeHuman project, CC0.
 
 Posankka in the game is our own model, after the statue by Alvar Gullichsen in Turku.
+
+The neighbour's figure: "Casual Female Character in Streetwear Outfit" by FERUL, from CGTrader, Royalty Free License.
