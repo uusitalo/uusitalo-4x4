@@ -1,5 +1,14 @@
 # Uusitalo 4x4, changes
 
+## 2.55.0 (28 December 2026)
+
+Turku airport is in use
+- Passenger planes come in from the east, land, taxi to a stand, wait, are pushed back, taxi out and take off to the
+  west. Their wheels smoke as they touch, and you hear them.
+- The runway is painted, has grass beside it and yellow lines where the planes taxi. After dark it is outlined in white,
+  green and red, the taxiways in blue, and the planes blink.
+- Type "lets go to the airport" to be taken there to watch. Drive onto the runway and the tower has something to say.
+
 ## 2.54.0 (27 December 2026)
 
 Lofoten, a test area
