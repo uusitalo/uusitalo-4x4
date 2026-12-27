@@ -1,5 +1,35 @@
 # Uusitalo 4x4, changes
 
+## 2.45.0 (27 December 2026)
+
+People
+- The story has a new main character, with three sets of clothes; they can also be picked as your look.
+- Jarkko has a new face, and Jaska is bigger, their true size.
+- Hems, shirts, Jaska's beard and the long kurta swing and hang as people move.
+- Conmando's men wear balaclavas with their own badge.
+
+Cars and light
+- Every car and bike near by now has a shadow under it, also at night, in cloud and on Low graphics. The big white
+  balls over the Ranger's headlights are gone.
+- Car windows stay see-through much further off.
+- Vehicles in India break: dents, lost wheels, smoke, fire. Space is the handbrake there too, bikes slide, the dirt
+  bike lifts its front wheel, and bikes have springs.
+- Turbo whine only from engines that have a turbo.
+
+Fire and celebrations
+- Fire looks like fire again. When something burns, the fire engine, an ambulance and the police come.
+- Lamps and blue lights light up smoke and dust.
+- Weddings in the village: a big tent, guests, a band, and fireworks that light the sky at night.
+
+Weather and buildings
+- A new season, late autumn, and a new weather, drizzle: grey sky, wet roads, bare trees.
+- Walls of Finnish buildings have depth: grooves, boards, brick and element joints (with Photo materials).
+
+India
+- Shops with signs in Punjabi, a motor repair shop, a house being built, a white tower, a painted lorry, lamps,
+  flower pots, great old trees, rows of tall trees, green and gold rice fields, clearer air and evening skies.
+- Some houses have an outside stair: walk up onto the roof.
+
 ## 2.44.0 (27 December 2026)
 
 - India has vehicles to ride and drive: four motorcycles, an auto rickshaw, a small hatchback, an old saloon, a pickup
