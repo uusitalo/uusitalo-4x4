@@ -1,5 +1,19 @@
 # Uusitalo 4x4, changes
 
+## 2.57.0 (28 December 2026)
+
+A moose in town
+- Now and then a moose strays onto the road, or the news tells of one. It makes off from a car, a walker or a shot.
+  Drive it gently out among the trees for 120 €. Do not run into it.
+- The line "moose Turku" in news.txt puts one there, and so can Yle's local news when it is turned on.
+- Type "lets find a moose" to have one just ahead.
+
+Police on foot
+- Officers find their way round a steep bank or a wall. Before, they could stand at the bottom of one for good.
+
+Winter
+- The wheel tracks on snowy roads fade in and out along the way, not ruled straight from end to end.
+
 ## 2.56.0 (28 December 2026)
 
 Turku market square
