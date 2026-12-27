@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.37.0 (27 December 2026)
+- After tea, Simran can take you to her home village in Punjab. Walk up to her at home and press E.
+- A new place: bright flat-roofed houses, a temple on a duck pond, mango trees, poles and wires. It is summer there.
+- Her father's little red moped is yours to ride. Your Ranger waits at home; go back by pressing E next to her.
+
 ## 2.36.0 (27 December 2026)
 - A neighbour: Simran, outside her door next to yours from morning to evening. Walk up to her.
 - A new figure for her, far more detailed than the other people in the game.
