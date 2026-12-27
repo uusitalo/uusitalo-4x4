@@ -1,5 +1,22 @@
 # Uusitalo 4x4, changes
 
+## 2.52.0 (27 December 2026)
+
+Voices while you drive
+- The audiobook's narrator speaks now and then on the road, as the story moves on.
+- People ring you: you hear them, and their words are on the screen. Nothing speaks over a film, a tape or a chase.
+- When you ring somebody from your Mokia, they answer out loud.
+
+Mr Jalonen
+- He lives somewhere in Naantali. Ask about on foot, and his door comes on your map.
+- How he became what he is: a part at each visit, as far as you have come yourself.
+- His shop: silencers, rare guns, ammunition, a radio scanner that tells where the patrols are, and smoke (B on foot).
+- The last chapters of the story, four tasks, once Reino's tapes, the band and the orange car are behind you.
+- To try his door without the way there, type "lets find jalonen".
+
+And
+- Conmando's cars carry their mark on the front doors.
+
 ## 2.51.0 (27 December 2026)
 
 Motorcycles in Finland
