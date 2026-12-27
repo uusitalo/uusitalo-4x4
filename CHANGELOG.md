@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.40.0 (27 December 2026)
+- Winter roads: the wavy black stripes are gone. The wheel tracks are straight, two in each lane, and follow the road like the lane lines do.
+- Snow piles up on the roads while it snows: it buries the tracks and lines, and banks grow along the road edges, higher in the country than by pavements. They settle again when it stops.
+
 ## 2.39.0 (27 December 2026)
 - The rest of Pori: the whole city and Ulvila, with their streets, names, house numbers, bridges and some 28,000 buildings.
 - The edge of the built world: a closed-road barrier stands where a road leaves the map, and the truck, the boat and you on foot are slowed to a stop before the edge.
