@@ -1,5 +1,13 @@
 # Uusitalo 4x4, changes
 
+## 2.48.0 (27 December 2026)
+
+Light
+- Each place now gets light by how much sky it can see. Narrow streets, the foot of walls and the ground under trees
+  and porches are darker than open ground, and a little warm light comes back from sunlit walls (not off snow).
+- A new switch for it, "Sky light", under Experiments beside the other parts of the new look. It is on; the old look is
+  as it was.
+
 ## 2.47.0 (27 December 2026)
 
 Winter
