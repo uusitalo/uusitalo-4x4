@@ -1,5 +1,15 @@
 # Uusitalo 4x4, changes
 
+## 2.43.0 (27 December 2026)
+
+- The village in India has temples: a gurdwara, small temples and wayside shrines (all invented), and new houses: brick
+  arches, painted bay windows, and a tall house with a statue on top.
+- Its walls show brick, plaster and concrete close up, with rain streaks and road dirt.
+- With three stars or more the police are much harder to lose: get well away from where they last saw you, or stay
+  hidden for several minutes.
+- People who are shot drop instead of flying, their legs no longer fold up to their heads, and there is blood.
+- Explosions throw people less high.
+
 ## 2.42.0 (27 December 2026)
 
 - Z opens a writing line when playing alone too (it was only there with others).
