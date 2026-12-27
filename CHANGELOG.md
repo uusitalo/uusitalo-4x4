@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.34.0 (27 December 2026)
+- Yyteri beach is on the map: three kilometres of sand by Pori, with the sea beside it.
+- Plank walkways over the dunes, a rope fence, long benches, beach grass, a lookout tower, a kiosk and changing screens.
+- Sand drives like sand: use 4H, in two-wheel drive the Ranger bogs down.
+
 ## 2.33.0 (27 December 2026)
 - Jaska has a new look, made from his photos: skin, hair and a long beard that are much closer to him, and a brighter flowered shirt.
 - In summer you may come across him out on the islands, in a green cap worn backwards with a perch through it.
