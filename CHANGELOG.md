@@ -1,5 +1,31 @@
 # Uusitalo 4x4, changes
 
+## 2.49.0 (27 December 2026)
+
+On the road
+- The hand brake now locks the rear wheels, in 2H and 4H, so the back end steps out.
+- Tyres leave marks: black rubber from the hand brake, slides and wheelspin, and wheel tracks on gravel roads and
+  in the snow.
+- Water on the camera: in rain, drops land on the lens and creep down; driving through deep water washes over it and
+  clears in a few seconds; fog leaves a light haze. A new switch for it, "Water on the camera", under Experiments.
+- Somebody broken down by the road no longer always has a loose cable: a flat battery, an empty tank, a blown fuse,
+  a split hose and more. Some faults cannot be mended there, and the driver asks for a ride to town, paid like a taxi.
+- The cars use about 30 % more fuel: a full tank now takes you about 460 km.
+- Trees turn from the near model into the far picture over a longer stretch, so they snap less at speed.
+
+On you
+- What you buy is now seen on you: the work vest with helmet and gloves, the black vest, the sand plate carrier, the
+  Covert gloves and the three backpacks. The vest shows as long as it still protects.
+
+Keys
+- You can move any key: menu, Controls, "Your own keys". Choose a line and press the new key.
+
+Fixes
+- The main character's glasses sit on the nose again instead of out in front of the face.
+- Linux: the program file has its own icon in the file manager (GNOME).
+- Long texts in the phone and in shop lists no longer print over each other.
+- When a repair costs more than you have, the phone says where a cheaper one is.
+
 ## 2.48.0 (27 December 2026)
 
 Light
