@@ -1,5 +1,28 @@
 # Uusitalo 4x4, changes
 
+## 2.67.0 (28 December 2026)
+
+- Finnish: the game can be read and heard in Finnish. Settings, "Language · Kieli". The speech can also be kept in English. All voices are computer made.
+- Engines: the motors of the cars are worked out as you drive, the Ranger a deep turbodiesel with a faint turbo. The recorded sound is still there: Settings, Engine sound.
+- Mac, full screen: the menu bar and the Dock no longer slide in over the game, and the mouse is caught again after another window.
+- Uses about a gigabyte less memory: a spoken line is opened when it is spoken.
+- Names and chat in multiplayer, and song titles, are shown as they are written.
+- The navigator's turn arrows are painted on the road, see-through: your car, poles and houses hide them.
+- Norway: more to do there than watch, and new films.
+- The main character has a new figure.
+- Far-off trees are drawn as small blocks by default, and there are more of them.
+- Switches for the parts of the new picture are in the advanced settings. Trails moved to the Races page.
+- A film is skipped only with Esc, Enter or the pad, not by any key.
+- The radio plays local stations abroad.
+- You can drive through under the shopping centre's car park deck.
+- A lowered pistol is held in one hand and no longer goes through the body.
+- After a film the view no longer glides through a wall.
+- Faster on Low: soft shadows, bounced light and reflections now stay off there.
+- A picture size chosen in Settings (Resolution) takes hold at once, also in the menu. The frames-per-second line shows the size in use.
+- In fog, lamps and traffic lights glow through it.
+- Smoother driving: the road markings are repainted a little at a time, which used to make a small hitch every few dozen metres.
+- Shadows: only the houses that can cast one into view are drawn for it, far fewer triangles in town.
+
 ## 2.66.0 (28 December 2026)
 
 - A new loading screen: the Ranger in the evening sun, and a pair of plaid slippers.
