@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.70.0 (28 December 2026)
+
+- India: a whole river town is now there, about eleven kilometres up the road from the village. A big dam with its gates, green iron bridges over the canal, the bus station, market streets with shops and signs, fruit sellers, vegetable carts, a park and a railway.
+- Traffic the way it is there: everyone keeps left, painted lorries, buses, tractors, auto-rickshaws, motorbikes and scooters, overtaking and horns all the time. Six different horns.
+- People in the streets in bright clothes, cows on the verges and lying in the road, speed bumps, heaps of rubbish, litter and houses in strong colours.
+
 ## 2.69.0 (28 December 2026)
 
 - Dirt tracks: worn wheel ruts, grass down the middle, loose stones and torn edges. In rain the ruts fill with water that mirrors the sky.
