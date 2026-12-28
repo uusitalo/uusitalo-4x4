@@ -1,5 +1,16 @@
 # Uusitalo 4x4, changes
 
+## 2.61.0 (28 December 2026)
+
+Bigger scenes
+- The films have music now, and a heavy stroke when a title comes up. A low sun throws rings and a streak across the lens.
+- The harbour fire opens with an explosion.
+- A new big scene late in the story: a night chase across the airfield, a police helicopter with its light, and a take-off.
+
+Two new chapters
+- "Cedar and Salt" and "The Man from Lofoten": Jaska rings once you have earned your first money and do not yet own the Ranger. Stop at Jaska's place, and you are driven to the sauna by the sea, where the two of you talk. Spoken, in three scenes.
+- Already further in your story? Type: sauna with jaska
+
 ## 2.60.0 (28 December 2026)
 
 The airport
