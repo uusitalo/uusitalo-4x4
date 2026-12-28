@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.71.0 (28 December 2026)
+
+- Six new, more lifelike people: a police officer with POLIISI on the back (every other officer), a road worker at the Raisio tunnel, two pilots at the airport, and a man and two women among those walking in the streets.
+- Fixed: police cars arriving in a hurry hit their own officers and you were blamed for it, which gave you a fourth star and nobody came to the car door to arrest you.
+
 ## 2.70.0 (28 December 2026)
 
 - India: a whole river town is now there, about eleven kilometres up the road from the village. A big dam with its gates, green iron bridges over the canal, the bus station, market streets with shops and signs, fruit sellers, vegetable carts, a park and a railway.

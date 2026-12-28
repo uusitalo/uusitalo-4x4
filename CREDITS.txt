@@ -34,5 +34,6 @@ Buildings of Turku and Kaarina (how many floors, what kind): the cities' open da
 CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 City bus lines and stops: open data of Turku region public transport (Föli), CC BY 4.0.
 The railway, level crossings, stations and pedestrian crossings: © OpenStreetMap contributors, Open Database License (ODbL).
+People figures: police officer, construction worker, airline pilot, realistic male and female and businesswoman characters from mint.gg, CC0 1.0.
 The river town in India, its roads, railway, river and canal, and the road to it: © OpenStreetMap contributors, Open Database License (ODbL).
 The Finnish voices: Supertonic 3 by Supertone, a model under the BigScience OpenRAIL-M licence. All voices in the game are computer made.
