@@ -1,5 +1,25 @@
 # Uusitalo 4x4, changes
 
+## 2.60.0 (28 December 2026)
+
+The airport
+- It looks like an airport now: a paved apron with painted gates, a terminal pier with jet bridges, a control tower, floodlights, a windsock and the carts and trucks of the apron.
+
+Story tasks
+- The game now shows where to stop and what to do, and the doors stay shut while a task needs you in the car.
+- Every task can be finished and plays its scene. Two that could get stuck are fixed.
+- Coming home with the stolen car is now a longer scene with moving cameras.
+
+Sound and sparks
+- Sparks and crashing sounds when a car hits something, a scraping sound when metal drags, and a ring when a bullet hits metal.
+
+Fixed
+- The banners on the walking street flickered.
+- The trailer tips, lands and settles like a trailer should, also upside down.
+- Walking on a snow pile you now stand on it, not in it.
+- The moose code puts the moose in front of you where you can see it.
+- A loading screen shows while the game starts.
+
 ## 2.59.0 (28 December 2026)
 
 Statistics
