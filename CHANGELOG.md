@@ -1,5 +1,13 @@
 # Uusitalo 4x4, changes
 
+## 2.66.0 (28 December 2026)
+
+- A new loading screen: the Ranger in the evening sun, and a pair of plaid slippers.
+- The later story now has two journeys you make yourself, one south and one north, with new films and things to do at each stop.
+- Chapters that had no film of their own now have one.
+- A pair of plaid slippers waits on a mat by home: put them on with E, and take them off there or in the Tab pack.
+- Legs: a knee no longer sticks out sideways while somebody stands and shifts their weight.
+
 ## 2.65.0 (28 December 2026)
 
 - Story films are cut like films: the picture freezes as a main person's name lands, shots change with fades, wipes and quick swings, and memories have faded colours and grain. Reino's cassettes hiss like old tape.
