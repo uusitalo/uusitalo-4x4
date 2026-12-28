@@ -1,5 +1,13 @@
 # Uusitalo 4x4, changes
 
+## 2.73.0 (29 December 2026)
+
+- Shooting: it matters where you hit. The head is deadly, the body takes the full shot, arms and legs less. A man hit in the leg limps and cannot run, one hit in the arm shoots slower, and the wounded leave drops behind.
+- The same goes for you: a hit in the leg leaves you limping and a hit in the arm shakes your aim, until first aid or about a minute. The vest protects the body only.
+- Shots lose strength with distance, and at long range a bullet drops a little below the sights.
+- A rifle bullet goes through a car, with less than half its strength left; a pistol bullet stops in it.
+- Fixed: there was a gap at door height in every car, so bullets flew straight through the doors and engine bays.
+
 ## 2.72.0 (28 December 2026)
 
 - Cars: each now has an engine of its own with its real kind of figures (kW and Nm), gearing and tyre grip, so petrols rev and diesels pull. The ordinary cars have each rear wheel on its own spring.
