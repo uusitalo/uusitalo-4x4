@@ -1,5 +1,12 @@
 # Uusitalo 4x4, changes
 
+## 2.72.0 (28 December 2026)
+
+- Cars: each now has an engine of its own with its real kind of figures (kW and Nm), gearing and tyre grip, so petrols rev and diesels pull. The ordinary cars have each rear wheel on its own spring.
+- The saloon now goes from 0 to 100 km/h in about 8 seconds and reaches 225 km/h; the diesel estate and the SUV reach about 200. All of them hold bends better. Your Ranger drives as before.
+- Cars no longer change up too early when the front wheels spin at the start.
+- Power, torque and weight are shown on the car page, and power where cars are sold.
+
 ## 2.71.0 (28 December 2026)
 
 - Six new, more lifelike people: a police officer with POLIISI on the back (every other officer), a road worker at the Raisio tunnel, two pilots at the airport, and a man and two women among those walking in the streets.
