@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.59.0 (28 December 2026)
+
+Statistics
+- A new Statistics page in the pause menu: how far you have driven, walked, run and gone by boat, your top speed, fuel burnt, shots fired and hits, police trouble, money in and out, and more.
+- It is counted from this version on, Career and Free drive together. Loading a saved game takes nothing back.
+
 ## 2.58.0 (28 December 2026)
 
 Shooting
