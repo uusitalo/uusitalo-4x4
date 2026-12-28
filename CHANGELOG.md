@@ -1,5 +1,12 @@
 # Uusitalo 4x4, changes
 
+## 2.69.0 (28 December 2026)
+
+- Dirt tracks: worn wheel ruts, grass down the middle, loose stones and torn edges. In rain the ruts fill with water that mirrors the sky.
+- Asphalt: stones in the surface, wheel ruts in every lane that hold water in the rain, frost cracks filled with tar, ragged edges outside town.
+- Exhaust: smoke follows the revs on every engine, and the diesels smoke black while they pull. A few bangs with a tiny flame at the pipe when you lift off after pulling hard or change gear fast.
+- Tyre smoke from wheelspin is grey, nearly white.
+
 ## 2.68.0 (28 December 2026)
 
 - Speed test: Settings, "Speed test". It times the picture where you stand, leaving out one part at a time, and saves the result in Pictures, folder "Uusitalo 4x4", file speed-test.txt. Under a minute; keep your hands off the keys.
