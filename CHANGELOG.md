@@ -1,5 +1,14 @@
 # Uusitalo 4x4, changes
 
+## 2.63.0 (28 December 2026)
+
+Like a film
+- Each main person now gets an entrance when they first come into the story: the camera rises to them, their name lands large on the screen, and you tell what you know of them. Spoken.
+- While you play: a title when a new task begins; black bars, a wider picture and drums when somebody is after you; a slow moment with the camera swung round when you hit something hard; and a large "Busted". Turn it off in Settings, Advanced, "Film look in play".
+
+People
+- A new "Info" tab in the menu: the people you know, what you know of each so far, their scenes to watch again, the story so far and your films.
+
 ## 2.62.0 (28 December 2026)
 
 A more real city
