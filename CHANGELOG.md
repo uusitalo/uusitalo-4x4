@@ -1,5 +1,12 @@
 # Uusitalo 4x4, changes
 
+## 2.58.0 (28 December 2026)
+
+Shooting
+- A shot that goes by close cracks past your ear, and you flinch.
+- Aiming, the sights wander with your breathing: more after running and when hurt, less crouched.
+- The pump shotgun is loaded shell by shell, and you can stop loading to fire what is in.
+
 ## 2.57.0 (28 December 2026)
 
 A moose in town
