@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.64.0 (28 December 2026)
+
+- Slow motion now also when somebody of the other side goes down in a gunfight, when something explodes close by, and when the car or the boat jumps. It belongs to "Film look in play" and is never on in multiplayer.
+- While a story film plays, cars and buses stay away: nothing drives through the picture or bumps your parked car.
+
 ## 2.63.0 (28 December 2026)
 
 Like a film
