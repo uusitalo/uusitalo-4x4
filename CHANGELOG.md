@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.68.0 (28 December 2026)
+
+- Speed test: Settings, "Speed test". It times the picture where you stand, leaving out one part at a time, and saves the result in Pictures, folder "Uusitalo 4x4", file speed-test.txt. Under a minute; keep your hands off the keys.
+
 ## 2.67.0 (28 December 2026)
 
 - Finnish: the game can be read and heard in Finnish. Settings, "Language · Kieli". The speech can also be kept in English. All voices are computer made.
