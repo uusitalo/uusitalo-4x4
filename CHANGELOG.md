@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.65.0 (28 December 2026)
+
+- Story films are cut like films: the picture freezes as a main person's name lands, shots change with fades, wipes and quick swings, and memories have faded colours and grain. Reino's cassettes hiss like old tape.
+- Phone calls show both faces on the screen.
+- It all belongs to "Film look in play" and is never on in multiplayer.
+
 ## 2.64.0 (28 December 2026)
 
 - Slow motion now also when somebody of the other side goes down in a gunfight, when something explodes close by, and when the car or the boat jumps. It belongs to "Film look in play" and is never on in multiplayer.
