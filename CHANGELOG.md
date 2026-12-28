@@ -1,5 +1,23 @@
 # Uusitalo 4x4, changes
 
+## 2.62.0 (28 December 2026)
+
+A more real city
+- Town houses in Turku and Kaarina have their real number of floors and kinds of front, and shopping centre Mylly looks like the real one.
+- City buses drive the real Föli lines, with their numbers, stops and stop names.
+- Trains run on the real railway: level crossings with booms and lights, and halts at stations. Do not stand on the track.
+- Zebra crossings are where the real ones are, with the stop lines of the lights behind them.
+- Posts with reflectors along the roads, road signs that shine in your lamps, turn signals on cars, reflectors on people.
+- People out and about are not all alike any more: cyclists, joggers, dogs on leads, prams, walking frames and sticks, bags and backpacks, umbrellas in the rain, and pairs walking together.
+
+Playing the story
+- What to do now is always on the screen.
+- At a story place the game can park for you, and the camera glides into the scene. Both can be turned off in Settings.
+
+Fixed
+- Dark squares on wide stretches of asphalt.
+- Road paint was missing along straight lines here and there across the map.
+
 ## 2.61.0 (28 December 2026)
 
 Bigger scenes
