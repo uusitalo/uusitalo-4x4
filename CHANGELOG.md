@@ -1,5 +1,22 @@
 # Uusitalo 4x4, changes
 
+## 2.76.0 (29 December 2026)
+
+- Every sound that has a place is now quieter and duller the farther it is, and comes from the side it is on.
+- Guns are real recordings, and a far shot sounds far. Sirens were made anew and change as they pass you.
+- Bullets sound different in glass, sheet metal, a tyre, a lamp, a wall, wood, soil, water and flesh.
+- Crashes sound different by what is hit: a tree, a pole, a wall, another car. Several takes of each.
+- Fixed: a parked car kept banging. Other cars' crashes were played as your own, and police cars drove into a car standing still; now they brake and stop short.
+- Fixed: springs knocked over small bumps. A knock now comes from a jump or a real blow.
+- Other vehicles hum as they pass.
+- New page "Sound levels" in the settings: music, engines, effects, traffic and sirens, weather and nature, voices. The music is much louder.
+- Hidden from the police, the wanted stars now go out one at a time.
+- A white reverse light.
+- Fixed: power lines cast a dark strip across the land. It was forest drawn where the line's open corridor is.
+- Fixed: the map in India went black when zoomed out.
+- Much less power used on a Mac: a frame limit of 60, changeable under Settings, and 30 while the window is not in front.
+- New: "Find the best settings" tries the graphics choices and sets what suits your computer. It also runs on a first start.
+
 ## 2.75.0 (29 December 2026)
 
 - Car horns sound like real ones: two notes together with a brassy edge.
