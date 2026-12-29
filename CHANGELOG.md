@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.91.0
+- The sixth figure in "Your looks" has a fuller figure, and the T-shirt falls over it like cloth.
+- Shirts no longer cut into jeans in a ragged line at the waist (your own figure and two of the women).
+
 ## 2.90.0
 - Newer photographs on the ground and the walls: asphalt with real grain and mottling, grass, mud, paving slabs, and a second brick, plaster, concrete, sheet metal and roof tile so that neighbouring houses differ. Settings, "Ground and wall photos": The first or Newer.
 - Resolution: 720p, 1080p, 1440p and 4K can be chosen beside the percentages.
