@@ -1,5 +1,14 @@
 # Uusitalo 4x4, changes
 
+## 2.75.0 (29 December 2026)
+
+- Car horns sound like real ones: two notes together with a brassy edge.
+- Feel of speed: under throttle the view widens a little and the car draws ahead, braking brings the camera closer, and at speed the edges of the picture go soft. Settings, "Feel of speed", turns it off.
+- Fixed: walls and shop fronts in India flickered where two paints lay in exactly the same place.
+- Night driving: the headlights no longer fill the view with a wall of light. Clear air shows the beams only faintly, mist, rain and fog show them as real beams.
+- Headlights have the shape of real ones: a wide flat fan. High beam has a bright middle that reaches far; low beam is flat on top, reaches farther than before and lifts a little toward the right verge. A light bar spreads wider.
+- Footsteps are recordings of real steps (hard ground, soft ground, gravel), a different one each time, heavier when running.
+
 ## 2.74.0 (29 December 2026)
 
 - Updates are fetched much faster: eight pieces at a time, not one after another, and a lost piece is asked for again. This counts from the update after this one.
