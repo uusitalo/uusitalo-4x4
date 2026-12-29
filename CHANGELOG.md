@@ -1,5 +1,13 @@
 # Uusitalo 4x4, changes
 
+## 2.86.0
+- Linux: the game runs much more evenly. A steady 120 pictures a second where it gave an uneven 70 to 80 (measured in the city on one PC).
+- Buildings now hide what is behind them: about half as much is drawn in the city.
+- With vertical sync off and "Screen's own" the game no longer draws more pictures than the screen can show, which saves power.
+- The feeling of speed is stronger.
+- New in the pause menu of the story: "Playing: Main story / Side quests". With the story, jobs and races are not offered; they stand on the map. Main story is chosen to begin with.
+- Shoulders of people no longer stick out under a hanging arm.
+
 ## 2.85.0
 - Hair and beards look softer: the strands run into one another, and a soft shine lies across them.
 - Jaska is slimmer round the middle.
