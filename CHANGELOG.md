@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.79.0
+
+- Flashing lamps of police cars, ambulances and fire engines flare in the lens: a glow, a long blue streak and a faint echo of it. Not through walls.
+- 3D sound for headphones: you hear whether something is left, right or behind. On from the start; turn it off under Settings, Sound levels.
+- Rain makes posts, benches, bins, stone, wood and house walls wet and shiny too, not only the road.
+
 ## 2.78.0
 
 - In the story, Reino's tapes are now earned on foot: you go in, sneak or fight, and search for them.
