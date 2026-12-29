@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.77.1
+
+- 2.77.0 called itself 2.76.0 and went on offering the same update. It has its right number now.
+
 ## 2.77.0
 
 - New names: the security firm is Rautakari Security, the raven gang Louhi's Ravens (Louhen korpit).
