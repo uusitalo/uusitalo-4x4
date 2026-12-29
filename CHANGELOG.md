@@ -1,5 +1,27 @@
 # Uusitalo 4x4, changes
 
+## 2.77.0
+
+- New names: the security firm is Rautakari Security, the raven gang Louhi's Ravens (Louhen korpit).
+- New logos on their cars' doors, the vests and Jaska's patches. The door logos are bigger and in the middle of the door.
+- The door logos are now painted into the car: they shine, mirror and get dirty like the door itself.
+- English voices say "Jaska's", "Reino's" and the like right (they said "Jaska ess"). Jarkko, Jalonen and other
+  Finnish names are now said the Finnish way.
+- Hannu is on the People page.
+- Jarkko's eyebrows are fixed, and the story describes him as he looks.
+- A supercar of our own, the Revontuli 800: 800 kW, all four wheels, 0-100 in about 3.5 s, 377 km/h. The car dealers
+  sell it, or type "lets drive the supercar" to sit in it at once.
+- Its engine is a new sound from the game's sound generator. Outboard motors and cars that go by now come from the
+  generator too, each with its own kind of motor (the old recorded sounds are still there if you choose them).
+- Boats sound like boats: the outboard's exhaust is under water, the hull laps and slaps, splashes are heard, and
+  the wind rises with your speed.
+- India works like home: your own car comes along, you can take and drive lorries, buses, tractors, rickshaws,
+  motorbikes and scooters, there are jobs and parked vehicles, and it has its own garage, fuel station, clinic,
+  police and shops.
+- Your own car's engine is heard again: since 2.67.0 it was silent unless you had chosen the old recorded sound.
+- The story's gaps are filled and the ages now add up, in English and Finnish. When you were thirteen, Reino first
+  let you drive, in an old red pickup.
+
 ## 2.76.0 (29 December 2026)
 
 - Every sound that has a place is now quieter and duller the farther it is, and comes from the side it is on.
@@ -584,7 +606,7 @@ India
 - Fixed: "Sirens ahead" when the cars were behind you. It now says which way.
 - A woman you play speaks with a woman's voice.
 - After the films about the Ranger you are sitting in it, not in the car you came with.
-- Until you own the Ranger, nobody else drives one: the Valkyries come in another car.
+- Until you own the Ranger, nobody else drives one: Louhi's Ravens come in another car.
 - No radio while a film plays.
 - Fixed: the road under your car stayed sharp at speed, a box that did not match the rest.
 - Fixed: the car dealer could not be entered on foot.
@@ -684,13 +706,13 @@ India
 - MacGyver syyläripurkka, 9 € at petrol stations: shuts a leaking radiator, fills the coolant and sets like stone, so that the radiator takes hard knocks. K uses it.
 - Big houses no longer disappear when one turns the head. A house that stood over the edge of its map square went away with the square.
 - The map opens where you are, nearer than before, and Space (Y on a gamepad) brings it back to you.
-- The big and the small map show what goes on round you: breakdowns, thieves, shootings, police checks, and Conmando, the Valkyries and Turkusoft in colours of their own.
+- The big and the small map show what goes on round you: breakdowns, thieves, shootings, police checks, and Conmando, the Ravens and Rautakari in colours of their own.
 - The camera of the main menu no longer shakes when something pushes the car.
 
 ## 2.8.0 (25 December 2026)
 Work of the other kind
 - Four new jobs from people in the street and in bars: take a man in hiding to a ship, drive boxes past police checks, take a car from Conmando's yard, and a contract. Others want the same things: they block the road and shoot.
-- Conmando, the Valkyries and Turkusoft. The Valkyries are hired men in green 4x4s with a winged shield; make enemies and there is a contract on you. Turkusoft is the local military, and helps the police from four stars up. Each side has camouflage of its own, and when the Valkyries and Turkusoft meet, they fight.
+- Conmando, the Ravens and Rautakari. The Ravens are hired men in green 4x4s with a raven shield; make enemies and there is a contract on you. Rautakari is the local military, and helps the police from four stars up. Each side has camouflage of its own, and when the Ravens and Rautakari meet, they fight.
 - How each side sees you is kept, and it matters.
 - Things happen by themselves: a broken-down car, a bag on the road, a thief, a shooting, a driver who wants to race. Settings > Things that happen by themselves.
 
