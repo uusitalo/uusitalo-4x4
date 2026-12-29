@@ -1,5 +1,12 @@
 # Uusitalo 4x4, changes
 
+## 2.74.0 (29 December 2026)
+
+- Updates are fetched much faster: eight pieces at a time, not one after another, and a lost piece is asked for again. This counts from the update after this one.
+- Town streets have things beside the pavements now: shrubs and hedges, waste bins, benches, bollards, flower boxes, post boxes, street cabinets and bicycle stands. They stand behind the pavement, and one cannot walk or drive through the solid ones.
+- The bang from the exhaust pipe is much quieter.
+- The navigator's green arrows float a little higher, clear of the road and its paint.
+
 ## 2.73.0 (29 December 2026)
 
 - Shooting: it matters where you hit. The head is deadly, the body takes the full shot, arms and legs less. A man hit in the leg limps and cannot run, one hit in the arm shoots slower, and the wounded leave drops behind.
