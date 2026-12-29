@@ -1,5 +1,13 @@
 # Uusitalo 4x4, changes
 
+## 2.78.0
+
+- In the story, Reino's tapes are now earned on foot: you go in, sneak or fight, and search for them.
+- Guards see only what is ahead of them and close by. Ctrl to crouch and they notice you much later. Walls, containers and parked cars hide you. From behind you can take a guard down without a sound.
+- A line at the top says what to do and how nearly you have been seen.
+- Shipping containers to search and to hide behind, and a cassette you find and pick up.
+- If you go down, you start again at the edge of the place: no hospital bill and no drive back.
+
 ## 2.77.1
 
 - 2.77.0 called itself 2.76.0 and went on offering the same update. It has its right number now.
