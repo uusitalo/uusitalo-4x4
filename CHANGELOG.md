@@ -1,5 +1,24 @@
 # Uusitalo 4x4, changes
 
+## 2.82.0
+- Bridges over roads that sagged in the middle run level again, with their approach roads (the two on Pernontie at Inkoinen, and others like them).
+- The motorway bridge over the ring road near Urusvuori is higher and straight.
+- Streets that were drawn as grassy dirt tracks, though they are asphalt, are now asphalt (116 km, Sihjanpiha among them).
+- Trains stay on their track at railway bridges (a carriage could drop towards the road below).
+- People talking on the phone hold it to their ear (the arm was twisted up beside the head).
+- Every car now crumples, not only the Ranger: the car you drive shows its dents, broken glass and broken headlights.
+- Feet of people sitting in low cars stay above the floor.
+- "The story so far" can be scrolled, with the arrows, the wheel or the pad.
+- New button there and under the films: watch it all as one film, with sound. Enter goes to the next picture, Esc stops.
+- The film about you and Reino now shows the forest road and the night by the sea at Reposaari where they happened.
+- Your own headlights now throw shadows at night: posts, fences, bushes, trees, cars and people in the beam.
+- India: new zebu cattle and water buffalo, and food stalls on the market street.
+- Elbows, shoulders and knees of people pinch less when they bend and turn.
+- Norway: there are cars and people on the roads in Lofoten now.
+- Traffic: three new car shapes, popular ones in Finland: two family saloons and a small hatchback. Drive one if you take it.
+- Roads and the railway that run into a tunnel under a house no longer hit its wall: there is a passage through, with lamps (the Helsinginkatu tunnel at Itäharju, and others).
+- The car writes down hard knocks in hits.txt beside the save, to find things one cannot see.
+
 ## 2.81.0
 
 - Grass now goes about twice as far in open fields, where it ended in smooth flat green before.
