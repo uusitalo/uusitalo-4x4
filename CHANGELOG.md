@@ -1,5 +1,28 @@
 # Uusitalo 4x4, changes
 
+## 2.81.0
+
+- Grass now goes about twice as far in open fields, where it ended in smooth flat green before.
+- Traffic signs, bus stop posts and roadside sticks can be driven into: they tip over, and hold a car that only creeps into them.
+- Thin trees snap when the car hits them, also with its side or a corner.
+- Other cars keep their full detail much farther away, and their windows stay clear longer.
+- Car paint and windows no longer draw a dotted, flickering reflection.
+- Running into a standing car on foot no longer costs health or vest.
+- The engine no longer overheats so easily. The supercar could boil in a few seconds of full throttle.
+- The Ranger now climbs grass slopes. Traction control braked every slipping wheel at once and stopped the truck; it now brakes only the wheel that spins more than the others and eases the throttle. Low range crawls with more bite, the brakes hold on while the clutch comes in uphill, and the automatic no longer changes up while sliding back.
+- Lofoten: ponds and lakes no longer stand higher than the land beside them, houses on the shore stand on stone quays instead of in the water, and bridges show on the small map.
+- New keys: E gets in and out of the car, F goes into places and works the winch, Enter writes in chat. Gear up moved to Z.
+- The navigator's voice has its own volume slider.
+- Cars turning at a junction stay in their own lane.
+- A race no longer takes over the navigator in the middle of a story task, and the navigator goes back to the main task by itself.
+- Side tasks say where and when. Story places show on the maps.
+- In story mode the Truck page shows only what belongs there.
+- A guard who is down gives his pistol to someone who has none. The container job is easier without a gun, has no police, and is at night in the rain.
+- Films show the Ranger as it was then: stock and clean, whatever yours looks like now.
+- Vans and trucks no longer flicker light and dark on the move.
+- The frame rate shows on the Settings pages too.
+- The garage distance on the small map no longer runs over the clock.
+
 ## 2.80.0
 
 - New health and vest display with numbers and bars, and a new ammunition card: the rounds in the gun drawn one by one, the spare ones beside them, and the reload as it goes.
