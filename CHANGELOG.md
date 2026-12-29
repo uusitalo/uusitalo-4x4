@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.80.0
+
+- New health and vest display with numbers and bars, and a new ammunition card: the rounds in the gun drawn one by one, the spare ones beside them, and the reload as it goes.
+- The aiming mark turns red on a person or a vehicle, shows a flash when a shot hits, and in the car seen from behind it sits above the roof, where the shot really goes.
+- Tyres hiss on a wet road.
+
 ## 2.79.0
 
 - Flashing lamps of police cars, ambulances and fire engines flare in the lens: a glow, a long blue streak and a faint echo of it. Not through walls.
