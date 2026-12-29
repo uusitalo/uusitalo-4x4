@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.85.0
+- Hair and beards look softer: the strands run into one another, and a soft shine lies across them.
+- Jaska is slimmer round the middle.
+- Jaska stands much taller, and the main character a little shorter.
+
 ## 2.84.0
 - The main character looks new: a MetaHuman head and body with real skin, eyes and hair, a short Mohawk, a black T-shirt and blue jeans.
 - The earlier figures are still there: change at the clothes shop.
