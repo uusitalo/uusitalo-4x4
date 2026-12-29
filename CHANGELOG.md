@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.83.0
+- The four tyres now look different: road tyres have smooth ribs, all-terrain have blocks, mud tyres great lugs, studded winter tyres their studs.
+- They show on the Ranger, and on another car you have bought tyres for.
+- The sea no longer flickers with flat pale-blue patches.
+
 ## 2.82.0
 - Bridges over roads that sagged in the middle run level again, with their approach roads (the two on Pernontie at Inkoinen, and others like them).
 - The motorway bridge over the ring road near Urusvuori is higher and straight.
