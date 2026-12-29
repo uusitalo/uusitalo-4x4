@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.90.0
+- Newer photographs on the ground and the walls: asphalt with real grain and mottling, grass, mud, paving slabs, and a second brick, plaster, concrete, sheet metal and roof tile so that neighbouring houses differ. Settings, "Ground and wall photos": The first or Newer.
+- Resolution: 720p, 1080p, 1440p and 4K can be chosen beside the percentages.
+- Through a telescope, or any narrow view, whole trees are drawn farther out.
+- The finder of the best settings now measures looking at one of the hardest places on the map, not where one happens to stand. The game stands still meanwhile and goes on where it was. (With others in the game it measures where one is.)
+
 ## 2.89.0
 - New pictures in the pack: everything one carries now looks like the thing itself, lit and twice as sharp. The sniper rifle, the revolver, the double-barrel and their rounds have pictures of their own.
 - New backpacks, all three sizes: a lid with buckled straps, a zipped pocket, side pouches, padded shoulder straps that lie on the body, and a bedroll on the big one.
