@@ -1,5 +1,12 @@
 # Uusitalo 4x4, changes
 
+## 2.87.0
+- Shooting looks better: side-on stance, long guns sit in the shoulder, the pistol is held at eye level.
+- A bigger muzzle flash with flames that lights what is round it, smoke from the muzzle, a barrel that goes on smoking, and cases that fly out and bounce on the ground.
+- When aiming, the camera is over the shoulder. Left Alt or the middle mouse button changes to the other shoulder.
+- Mouse smoothing: Off, Light (chosen to begin with) or Strong, in the menu.
+- Blood like in the films: a spray along the shot, a splash on the wall behind that runs down, and when you are hit, blood on the screen from the side it came. In the menu "Blood": Full, Less or Off.
+
 ## 2.86.0
 - Linux: the game runs much more evenly. A steady 120 pictures a second where it gave an uneven 70 to 80 (measured in the city on one PC).
 - Buildings now hide what is behind them: about half as much is drawn in the city.
