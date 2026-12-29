@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.89.0
+- New pictures in the pack: everything one carries now looks like the thing itself, lit and twice as sharp. The sniper rifle, the revolver, the double-barrel and their rounds have pictures of their own.
+- New backpacks, all three sizes: a lid with buckled straps, a zipped pocket, side pouches, padded shoulder straps that lie on the body, and a bedroll on the big one.
+- Guns: the stocks of the shotguns and the hunting rifle are one piece of wood, the curved magazines no longer look like a staircase, and the revolver's grip joins its frame.
+
 ## 2.88.0
 - Kill camera: drop one of the other side with a shot to the head, from far off or now and then through the body, and time all but stops while an x-ray shows where the bullet went. In the menu "Kill camera": On or Off; the fire button skips it. Never for police or passers-by, and not in multiplayer.
 - Petrol burns: a leaking tank leaves a trail on the ground. Shots, blasts and fires can light it, and the flames run along the trail to the car, which catches fire and blows up.
