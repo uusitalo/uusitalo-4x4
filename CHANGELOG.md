@@ -1,5 +1,12 @@
 # Uusitalo 4x4, changes
 
+## 2.88.0
+- Kill camera: drop one of the other side with a shot to the head, from far off or now and then through the body, and time all but stops while an x-ray shows where the bullet went. In the menu "Kill camera": On or Off; the fire button skips it. Never for police or passers-by, and not in multiplayer.
+- Petrol burns: a leaking tank leaves a trail on the ground. Shots, blasts and fires can light it, and the flames run along the trail to the car, which catches fire and blows up.
+- Three more guns at the gun shop: a sniper rifle with a long telescope (it shows the range, and Shift holds your breath), a .357 revolver and a double-barrel shotgun. Press the number of the pistol, shotgun or hunting rifle again to take up the other one.
+- Aiming through a telescope now looks from your own eyes, so it also works with the view from behind.
+- A car that is set alight now burns and blows up even if it was hardly damaged.
+
 ## 2.87.0
 - Shooting looks better: side-on stance, long guns sit in the shoulder, the pistol is held at eye level.
 - A bigger muzzle flash with flames that lights what is round it, smoke from the muzzle, a barrel that goes on smoking, and cases that fly out and bounce on the ground.
