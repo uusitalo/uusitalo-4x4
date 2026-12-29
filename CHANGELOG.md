@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.84.0
+- The main character looks new: a MetaHuman head and body with real skin, eyes and hair, a short Mohawk, a black T-shirt and blue jeans.
+- The earlier figures are still there: change at the clothes shop.
+
 ## 2.83.0
 - The four tyres now look different: road tyres have smooth ribs, all-terrain have blocks, mud tyres great lugs, studded winter tyres their studs.
 - They show on the Ranger, and on another car you have bought tyres for.
