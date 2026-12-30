@@ -1,5 +1,29 @@
 # Uusitalo 4x4, changes
 
+## 2.99.3
+- Police try to stop you for speeding and red lights: a patrol comes after you. Stop and it is a fine; drive on and it is a chase.
+- Night: a hint shows the torch key, the torch is stronger, and car lights you leave on stay on when you step out.
+- A task with armed men says so as soon as you are given it, and in the task box.
+- Starting such a task no longer jumps the clock to evening.
+- The person you are to reach is marked on the small map.
+- Story mode no longer shows the season, weather, time and clock settings. Free roaming still has them.
+- Car extras all do something now, and the shop says what. Rear window guard, roll bar and side steps protect; the spare wheel changes a flat; the roof rack carries fuel; the canopy pays on deliveries; marker lights, light bar and spots each light the road.
+- Big off-road wheels grip better on grass, forest floor and mud.
+- With the steel rear bumper the number plate moves to the tailgate.
+- Ranger: turn signals now blink in the lamps. Their glow used to hang in the air beside the bumper.
+- Invisible barriers fixed. No kerb across bridge lanes. Lane markings and arrows at forks fixed.
+- Shop signs and fuel pumps no longer stand in the street.
+- A new fuel station and shop on Talolankatu.
+- Sirkka mends your car for free, and only that. Road service costs more.
+- M249 costs 50 000 euros.
+- Weather no longer changes all at once at the container; the containers stay after you take the tape.
+- You are told why you cannot run, warned before armed places, and can retry a chase from where it began.
+- The prisoner job is harder to shake off.
+- The damage list says which way bent steering pulls.
+- Street lamps stay on until the sun is up. Race start shows a flag.
+- A broken body in the gun shop fixed.
+- Faster picture with cinematic look and far trees.
+
 ## 2.99.2
 - A short new scene with Jaska, at the point where he says you will talk.
 - Films: shots with two people in them sit higher when one of them is tall.
