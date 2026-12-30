@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.99.8
+- At five stars the police come hard: more cars, faster, ramming, rifles, shots at one who drives off.
+- At five stars a police helicopter comes. It searches with a lamp at night, and while it sees you they all know where you are. Indoors, under a bridge or under thick trees it cannot.
+- At four and five stars roads ahead of you get blocked with police cars.
+- The chase with Conmando is faster, the gunfight is longer and what they carry is worth more. Now and then they get clean away.
+
 ## 2.99.7
 - The police know only what their own eyes see or what somebody telephones in. Something done with nobody about stays unknown.
 - A passer-by or a driver takes out a telephone and you hear them report you. Stop them in time and the call never gets through.
