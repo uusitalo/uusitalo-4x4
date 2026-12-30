@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.99.1
+- The page asking where to drive after the first tape now says which place comes first, and offers only that order.
+- Films: a tall person's head is no longer cut off at the top of the picture.
+- Mac: after an update the game opens again like any app, so the system no longer reports it as running in the background.
+
 ## 2.99.0
 Story and playing
 - A film watched again is played where it happened, in the right car, and afterwards you are back where you were, in your own car.
