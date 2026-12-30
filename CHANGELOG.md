@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.99.14
+- Finnish: about 35 texts that still showed in English or came out garbled are now in Finnish: prompts in story tasks,
+  "home" and "my car" with their distance, shop kinds, the update and multiplayer screens, a few vehicle names.
+
 ## 2.99.13
 - India: the village is fuller, with a second row of houses behind the first along its lanes, and lines of trees
   along the roads and field edges far out.
