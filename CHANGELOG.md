@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.93.0
+- New heads for Jarkko, Mr Jalonen and Hannu, with real hair, in the story and in the phone pictures. Jaska looks as before.
+- Settings, "Friends' faces": the new ones, all four new (Jaska too), or all as before.
+- Your own figure: the shirt goes neatly into the jeans (the jeans no longer stand out like a hoop, a fault since 2.91.0).
+
 ## 2.92.0
 - The market streets of the river town in India are fuller: wires tangled over the street from pole to pole, shirts,
   snack packets, brooms, pots and hose hung out at the shops, signs sticking out from the walls, scooters parked in a row.
