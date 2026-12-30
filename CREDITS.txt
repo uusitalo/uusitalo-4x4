@@ -12,6 +12,8 @@ People: bodies, clothes, hair and skins from the MakeHuman project, CC0. Pistol:
 siren were made for this game.
 The main character's newer head, hair and body (from version 2.84.0): made with MetaHuman, Epic Games. His jeans:
 "male classic jeans" by punkduck, CC BY 4.0; his T-shirt by MRT, CC0; both from the MakeHuman community's packs.
+Hooded jacket by Elvaerwyn, CC BY 4.0; "male trousers" 1 and 2 by Mindfront, CC BY 4.0; fisherman sweater by MRT, CC0; all
+from the MakeHuman community's packs (recoloured and fitted to the game's people).
 Gunshots from version 2.76.0: The Free Firearm Sound Library by Ben Jaszczak, Brian Nelson, Kevin Heras and Matthew
 Nanney, CC0.
 Footsteps on hard ground, soft ground and gravel: recordings from OpenGameArt, CC0 ("Fantozzi's Footsteps"; "Different steps on

@@ -1,5 +1,13 @@
 # Uusitalo 4x4, changes
 
+## 2.94.0
+- Jarkko looks more like himself: a clear moustache and a short, narrow chin beard with bare cheeks, a narrower chin,
+  and darker hair swept back to the neck.
+- Real clothes for Mr Jalonen and Hannu: a zip hoodie over a T-shirt and worn trousers for Jalonen, a ribbed knit
+  sweater and dark trousers for Hannu, with the weave of real cloth.
+- The older grey sweaters (Settings, "Friends' faces", all as before): the lumps on shoulders and arms are gone.
+- Aiming with a big backpack: the camera moves a little further out, so the pack is less in the way.
+
 ## 2.93.0
 - New heads for Jarkko, Mr Jalonen and Hannu, with real hair, in the story and in the phone pictures. Jaska looks as before.
 - Settings, "Friends' faces": the new ones, all four new (Jaska too), or all as before.
