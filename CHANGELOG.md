@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.99.11
+- Turku, Raisio, Naantali and Kaarina have far more of their real places: about 600 more fuel stations, food shops,
+  kiosks, fast-food places, cafes, bars, pharmacies, clothes shops, flea markets and hardware shops, where the map
+  data has them. All names are invented. You can go in to each.
+- Shop names on the big map no longer print over one another.
+
 ## 2.99.10
 - The narrator has a deeper voice of their own, in Finnish and in English.
 - About thirty spoken lines that had no sound, mostly your own in conversations, now have one.
