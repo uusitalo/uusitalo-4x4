@@ -1,5 +1,13 @@
 # Uusitalo 4x4, changes
 
+## 2.95.0
+- Tunnels: where a road or a railway goes under a hill or under houses it now runs level through a real tunnel
+  with concrete walls, instead of humping over or into them. 19 tunnels, the longest 1.2 km. The hill and the
+  houses above stay, and can be walked on.
+- Dark inside the tunnels: daylight fades in at the mouths and the lamps in the ceiling light the rest.
+- The river town in India: pedal rickshaws in the streets, pots and milk cans by the doors.
+- The airport film: a wall no longer hides the first view.
+
 ## 2.94.0
 - Jarkko looks more like himself: a clear moustache and a short, narrow chin beard with bare cheeks, a narrower chin,
   and darker hair swept back to the neck.
