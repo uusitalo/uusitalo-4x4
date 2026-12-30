@@ -1,5 +1,14 @@
 # Uusitalo 4x4, changes
 
+## 2.96.0
+- Night: street lamps light the street more, with a warmer pool under each, and a town is no longer pitch black.
+- Daylight only goes where it can: darker under bridges, roofs and trees, between houses and in corners (next
+  generation graphics, "Sky light").
+- Like real eyes, the picture gets used to bright light faster than to the dark.
+- Linux: the game has its icon in the dock and the app menu (it could show a grey "!" instead).
+- No Ravens or Rautakari Security in Norway or India any more.
+- The picture was pale: fuller colour and contrast, and less haze on clear days, so far hills and mountains stay clear.
+
 ## 2.95.0
 - Tunnels: where a road or a railway goes under a hill or under houses it now runs level through a real tunnel
   with concrete walls, instead of humping over or into them. 19 tunnels, the longest 1.2 km. The hill and the
