@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.99.6
+- After a cutscene its time of day and weather stay, and the weather goes back bit by bit instead of switching at once.
+- Debug menu: Story chapters. Pick one: its cutscene plays at its own place and you stay there, with "Back to where I was" to return.
+
 ## 2.99.5
 - In the middle of town, where streets and yards were one sheet of asphalt, the streets have kerbs and paved pavements.
 - Buildings that stood across a street are opened, so the street goes through them. About ten that were too low to drive through are gone.
