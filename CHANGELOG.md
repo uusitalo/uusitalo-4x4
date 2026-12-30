@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.99.15
+- The loading screen has a sun that shows how far the loading is: it comes up from behind the Ranger, crosses the sky
+  and goes down behind it again, with the figure in percent.
+
 ## 2.99.14
 - Finnish: about 35 texts that still showed in English or came out garbled are now in Finnish: prompts in story tasks,
   "home" and "my car" with their distance, shop kinds, the update and multiplayer screens, a few vehicle names.
