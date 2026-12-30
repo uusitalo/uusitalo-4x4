@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.99.4
+- Debug menu, for trying things out: press Enter, write "debug menu" and press Enter again. It then stands in the Esc menu, only when playing alone.
+  - Police settings: stars, how many cars come, how far they see, how hard they are to lose, traffic stops, no arrest, no harm, and their figures on screen.
+  - Money and equipment: money, weapons, vest, food, repair, fuel and every Ranger extra, free.
+
 ## 2.99.3
 - Police try to stop you for speeding and red lights: a patrol comes after you. Stop and it is a fine; drive on and it is a chase.
 - Night: a hint shows the torch key, the torch is stronger, and car lights you leave on stay on when you step out.
