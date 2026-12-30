@@ -1,5 +1,20 @@
 # Uusitalo 4x4, changes
 
+## 2.98.0
+- Fixed: the game stopped by itself when you walked up to a rickshaw, motorbike or scooter in India.
+- Menu: the language of the menus, the subtitles and the speech can be chosen separately (English or Finnish).
+- A clearer way through the story: it says what to do next, also after the ending.
+- The navigator speaks for suggested places too (such as the next job), and is heard clearly inside the car.
+- No more parked cars on railway tracks or inside buildings.
+- India: real-sounding horns, quieter and much rarer. Turn signals are in their places on every vehicle.
+- The shadow under a vehicle is its own size (rickshaws and motorbikes had enormous ones).
+- Grass thins out gradually towards the distance.
+- Mountains: rock and birch woods, better rock textures with less repeating, more depth on walls and ground.
+- Norway and India have street names. Moskenes has a proper ferry quay, and the ferry runs to and from Turku.
+- A two litre engine sound for the small cars.
+- Graphics menu: a choice of colour curve (soft or film-like).
+- The key help box no longer covers the damage list.
+
 ## 2.97.0
 - India has new people: men and women in their own clothes, from a suit and a saree to a dhoti.
 - India has new vehicles: a better motorised rickshaw, a small 100 cc motorbike, and painted lorries.
