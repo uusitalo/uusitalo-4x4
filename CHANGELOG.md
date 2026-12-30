@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.99.13
+- India: the village is fuller, with a second row of houses behind the first along its lanes, and lines of trees
+  along the roads and field edges far out.
+- With very many things in view (over 4,000) some could be drawn tipped over or in the wrong shape. The limit is now
+  12,000.
+
 ## 2.99.12
 - India: the people walking about have their own clothes and faces again. Many had been drawn as plain orange
   shapes, or with the wrong pictures, since 2.93.0.
