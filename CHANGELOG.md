@@ -1,5 +1,12 @@
 # Uusitalo 4x4, changes
 
+## 2.99.7
+- The police know only what their own eyes see or what somebody telephones in. Something done with nobody about stays unknown.
+- A passer-by or a driver takes out a telephone and you hear them report you. Stop them in time and the call never gets through.
+- Police need a moment to make you out. At night they see only what is lit: your lights, their headlamps, a torch, a street lamp. Hills, trees and walls hide you, and crouching still in the dark hides you well. A bar shows when they are looking your way.
+- They come to where you were last seen and search around it.
+- The police radio can be heard during a chase, in Finnish or English, with the line in writing.
+
 ## 2.99.6
 - After a cutscene its time of day and weather stay, and the weather goes back bit by bit instead of switching at once.
 - Debug menu: Story chapters. Pick one: its cutscene plays at its own place and you stay there, with "Back to where I was" to return.
