@@ -1,5 +1,36 @@
 # Uusitalo 4x4, changes
 
+## 2.99.0
+Story and playing
+- A film watched again is played where it happened, in the right car, and afterwards you are back where you were, in your own car.
+- Buying the Ranger puts your old car into storage; take it out at a garage.
+- Advice as you play: where to find food and first aid when you are hurt, and what is worth buying (vest, clothes, repair set, parts).
+- The navigator and the marker call the story step by its name, such as "Go and see Jaska".
+- No jumping ahead on the map in the story; free roam keeps it. The early story films come only at home and on the lot.
+- A timed delivery is no longer cancelled while there is time left. Moving to another car takes the goods along, with a progress bar and a marker over the car that has them.
+- A race is no longer offered when you play the main story only, or are on your way to the Ranger.
+- Talking brings the camera closer; your mouth moves when you speak.
+- At the sauna nobody sits in their clothes, and there is a beer on the steps. The midsummer bonfire burns only around midsummer.
+- Fixed: after many steps of the story some could be forgotten when the game was loaded again.
+
+Driving and the streets
+- Traffic lights and stop lines at the junctions where they stand in real life.
+- Gravel streets look like gravel and have no painted lines.
+- Fixed: far-away land and town areas were read about 1.4 km out of place, since the map grew northwards.
+- Fixed: things that held the car unseen (the hill-start brake, bike stands), a railing across a junction, parking bays on driving lanes, a pit in a riverside path.
+- Cars you knock aside stop at house walls. Bicycles ride slower and calmer. Cars breathe a little exhaust smoke.
+- Other cars have their lights on by day in Finland.
+- Motorbikes: E gets on and off, C looks from the rider's eyes, and the rider sits on the saddle.
+- Settings: the driving camera can be Low, Normal or High, and the driving help has a new Low step.
+
+Police and services
+- A stolen car is reported by its owner after a while, and the police drive over instead of appearing beside you. A camera flashes when you are seen running a red light.
+- Repair shops can tow your car to them. Mokia Road service is pointed out when the car is broken, and they do not come during a police chase.
+
+Other
+- Written in the chat, "lets get rich" gives money to try the story with (alone only).
+- Written in the chat, "perf link" sends speed numbers to another computer on your home network, to find what makes a computer slow. Off unless you write it.
+
 ## 2.98.0
 - Fixed: the game stopped by itself when you walked up to a rickshaw, motorbike or scooter in India.
 - Menu: the language of the menus, the subtitles and the speech can be chosen separately (English or Finnish).
