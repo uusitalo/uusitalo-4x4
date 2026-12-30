@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.99.2
+- A short new scene with Jaska, at the point where he says you will talk.
+- Films: shots with two people in them sit higher when one of them is tall.
+
 ## 2.99.1
 - The page asking where to drive after the first tape now says which place comes first, and offers only that order.
 - Films: a tall person's head is no longer cut off at the top of the picture.
