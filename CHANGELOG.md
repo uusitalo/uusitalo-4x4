@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.99.5
+- In the middle of town, where streets and yards were one sheet of asphalt, the streets have kerbs and paved pavements.
+- Buildings that stood across a street are opened, so the street goes through them. About ten that were too low to drive through are gone.
+- In the story the weather changes bit by bit: clouds gather, the sun fades, then drizzle and rain; the road gets wet and dries slowly. It also turns by itself now and then. Snow settles and melts over a couple of minutes.
+- Debug menu: choose the weather and the season.
+
 ## 2.99.4
 - Debug menu, for trying things out: press Enter, write "debug menu" and press Enter again. It then stands in the Esc menu, only when playing alone.
   - Police settings: stars, how many cars come, how far they see, how hard they are to lose, traffic stops, no arrest, no harm, and their figures on screen.
