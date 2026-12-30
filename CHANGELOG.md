@@ -1,5 +1,12 @@
 # Uusitalo 4x4, changes
 
+## 2.97.0
+- India has new people: men and women in their own clothes, from a suit and a saree to a dhoti.
+- India has new vehicles: a better motorised rickshaw, a small 100 cc motorbike, and painted lorries.
+- In the villages: veranda houses, pani puri carts and charpai cots.
+- Grass is drawn much farther and no longer ends at a hard line ahead of you.
+- Steep hills and mountain sides show rock and scrub instead of a smooth pale surface.
+
 ## 2.96.0
 - Night: street lamps light the street more, with a warmer pool under each, and a town is no longer pitch black.
 - Daylight only goes where it can: darker under bridges, roofs and trees, between houses and in corners (next
