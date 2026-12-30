@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.92.0
+- The market streets of the river town in India are fuller: wires tangled over the street from pole to pole, shirts,
+  snack packets, brooms, pots and hose hung out at the shops, signs sticking out from the walls, scooters parked in a row.
+- 2.91.0 carried an unfinished piece of this, with some poles standing in the road. That is put right.
+
 ## 2.91.0
 - The sixth figure in "Your looks" has a fuller figure, and the T-shirt falls over it like cloth.
 - Shirts no longer cut into jeans in a ragged line at the waist (your own figure and two of the women).
