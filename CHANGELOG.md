@@ -1,5 +1,13 @@
 # Uusitalo 4x4, changes
 
+## 2.99.12
+- India: the people walking about have their own clothes and faces again. Many had been drawn as plain orange
+  shapes, or with the wrong pictures, since 2.93.0.
+- India: the dam in the river town has a tall blue gantry with arched openings, pink lamp posts with white globes,
+  white gate pillars and a restaurant with red steps beside it.
+- India: piers of the dam that stuck into the second road are gone.
+- India: a yellow school bus stands by the village road, and more of the rice in the fields is turning gold.
+
 ## 2.99.11
 - Turku, Raisio, Naantali and Kaarina have far more of their real places: about 600 more fuel stations, food shops,
   kiosks, fast-food places, cafes, bars, pharmacies, clothes shops, flea markets and hardware shops, where the map
