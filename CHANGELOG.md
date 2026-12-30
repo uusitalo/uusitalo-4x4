@@ -1,5 +1,12 @@
 # Uusitalo 4x4, changes
 
+## 2.99.10
+- The narrator has a deeper voice of their own, in Finnish and in English.
+- About thirty spoken lines that had no sound, mostly your own in conversations, now have one.
+- The sauna by the sea: the drive there is now told, at Jaska's place, before the sauna.
+- The rickshaw goes over if you hold it hard into a bend at speed. Walk up to it to pick it up.
+- The Ranger's idle is rounder and less like a moped.
+
 ## 2.99.9
 - Kaitsu and Constable Lehto have new, real-looking heads and new pictures on the telephone. The old figures are kept (Settings, the faces choice).
 - Bridges look like bridges: an edge beam, a girder under the middle, cross beams on the piers and a wall where the deck meets the ground.
