@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.99.9
+- Kaitsu and Constable Lehto have new, real-looking heads and new pictures on the telephone. The old figures are kept (Settings, the faces choice).
+- Bridges look like bridges: an edge beam, a girder under the middle, cross beams on the piers and a wall where the deck meets the ground.
+
 ## 2.99.8
 - At five stars the police come hard: more cars, faster, ramming, rifles, shots at one who drives off.
 - At five stars a police helicopter comes. It searches with a lamp at night, and while it sees you they all know where you are. Indoors, under a bridge or under thick trees it cannot.
