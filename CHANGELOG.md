@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.99.25
+- A little faster with the next generation picture, the picture unchanged: about half a millisecond a frame on Low
+  graphics (measured on a PC, not yet on a Mac).
+- The Speed test also times each part of the next generation picture by itself, to show what costs most.
+
 ## 2.99.24
 - Raisio worksite: the site barriers no longer run across the side streets and their junctions on the detour.
 
