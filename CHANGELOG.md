@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.99.19
+- In India the village houses have windows, a back door and a drain pipe on their back walls, which were blank, and
+  the straw stacks are layered and look like straw.
+
 ## 2.99.18
 - A moon in the night sky, with its grey patches and a soft ring of light; clouds pass in front of it. It stands a
   little lower than the old night light did, so night shadows are longer.
