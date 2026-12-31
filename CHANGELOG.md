@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.99.23
+- Lofoten: wooden piers in the harbours with fishing boats moored at them, and snow left in the high gullies of the
+  mountains in spring and summer. (Piers: © OpenStreetMap contributors.)
+- A jump to a place with nothing but open sea no longer stays on the loading screen for good.
+
 ## 2.99.22
 - Restaurants, barbers and car service shops stand where the real ones are around Turku, under invented names and
   with their own window: food at a restaurant, repairs at the car service, and at the barber a haircut that takes
