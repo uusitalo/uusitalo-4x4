@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.99.27
+- Speed, meant for the Mac: soft shadows do less work where it cannot be seen, and the cars are drawn in a way that
+  lets Apple's graphics chip skip their hidden parts. The picture looks the same. The gain on a Mac is not measured
+  yet; the Speed test has a new row, "Cars drawn the old way", to measure it.
+
 ## 2.99.26
 - Walls no longer turn brown from just under the roof down, with a sharp line: the shade for something overhead no
   longer counts a roof's eaves.
