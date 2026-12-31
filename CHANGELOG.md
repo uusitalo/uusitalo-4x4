@@ -1,5 +1,14 @@
 # Uusitalo 4x4, changes
 
+## 2.99.31
+- **Settings are easier**: five parts in a row (Graphics, Sound, Driving, Game, Language), with sliders and switches as
+  in most games. A short explanation stands beside the line you are on. The rarely used ones are under Effects and
+  Textures and looks. Nothing was removed.
+- **For a strong graphics card**: a new Max quality level, 150 % resolution (more dots than the screen has), 4.5 km
+  drawing distance and longer grass, or all at once with "Everything to the maximum".
+- New sliders for Brightness and Sharpness.
+- **Wires** over the streets of the river town throw no shadows any more. Their poles still do.
+
 ## 2.99.30
 - **Night picture**: the speckles on the road, the car and in the cab in headlight light are gone (Next generation
   picture). Your headlamps now throw shadows close in front of the car also when it stands nose up in a forest, and
