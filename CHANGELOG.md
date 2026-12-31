@@ -1,5 +1,16 @@
 # Uusitalo 4x4, changes
 
+## 2.99.35
+- **Houses have their details**: gutters and drain pipes, porches with steps and rails, corner boards, ladders, chimney
+  tops, aerials and wheelie bins.
+- **Yards have things in them**: flower pots, chairs, garden tables, benches by the doors of flats, mailboxes by the
+  street, flagpoles and plants.
+- **Gateways through houses** are built properly: a real opening in the wall with walls and a lit ceiling inside,
+  granite round the old ones, iron gates standing open. No window is cut in half beside them any more.
+- **Shade by day is no longer nearly black**: grass, walls and forest floor in the shade can be seen. Sunny places look
+  as before.
+- Rings, stripes and small dots on walls in the shade are gone.
+
 ## 2.99.34
 - **HDR screens**: Settings, "HDR screen". The sun, its sparkle on water, lamps and reflections are shown brighter
   than white; the rest of the picture looks as before. Off unless chosen. Switch HDR on in the system's display
