@@ -1,5 +1,8 @@
 # Uusitalo 4x4, changes
 
+## 2.99.24
+- Raisio worksite: the site barriers no longer run across the side streets and their junctions on the detour.
+
 ## 2.99.23
 - Lofoten: wooden piers in the harbours with fishing boats moored at them, and snow left in the high gullies of the
   mountains in spring and summer. (Piers: © OpenStreetMap contributors.)
