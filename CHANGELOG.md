@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.99.17
+- Taking a car with someone in it is now shown: the door opens, the driver is pulled out onto the road, gets up and
+  runs off, and you climb in. Press E again to skip it. Empty parked cars, rickshaws and bikes are as before.
+
 ## 2.99.16
 - Garages, gun shops, police stations and car dealers that were only a sign by the road now have a building: a repair
   hall, a hunting shop, a police station or a car showroom, at 425 places. Where a house already stands behind the
