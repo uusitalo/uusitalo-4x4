@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.99.18
+- A moon in the night sky, with its grey patches and a soft ring of light; clouds pass in front of it. It stands a
+  little lower than the old night light did, so night shadows are longer.
+- The logs on the trailer have pine bark, and rings on their cut ends.
+
 ## 2.99.17
 - Taking a car with someone in it is now shown: the door opens, the driver is pulled out onto the road, gets up and
   runs off, and you climb in. Press E again to skip it. Empty parked cars, rickshaws and bikes are as before.
