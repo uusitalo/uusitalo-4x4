@@ -1,5 +1,9 @@
 # Uusitalo 4x4, changes
 
+## 2.99.20
+- Forty-seven more garages, hunting shops, police stations and car dealers have a building of their own: a small
+  one-room one, where a big one would not fit.
+
 ## 2.99.19
 - In India the village houses have windows, a back door and a drain pipe on their back walls, which were blank, and
   the straw stacks are layered and look like straw.
