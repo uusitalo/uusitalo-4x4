@@ -1,5 +1,14 @@
 # Uusitalo 4x4, changes
 
+## 2.99.28
+- A new **Story** tab in the menu (career): what to do now, "Guide me to the story" with the distance, what goes on
+  beside it, and everything the story page already had.
+- "Stop guiding there" can now be taken back: "Guide me to the story" on the Story tab or in Navi.
+- On the maps, side stories have their own violet mark with a letter (J Jarkko, N Night Pour, O the orange car); the
+  main story stays the yellow "!". A click on either on the big map sets the navigator there.
+- Jarkko now rings to tell about his gig (English and Finnish, spoken).
+- The bar where Jarkko plays was meant to be in the middle of Turku and was picked in Rusko. It is in Turku now.
+
 ## 2.99.27
 - Speed, meant for the Mac: soft shadows do less work where it cannot be seen, and the cars are drawn in a way that
   lets Apple's graphics chip skip their hidden parts. The picture looks the same. The gain on a Mac is not measured
