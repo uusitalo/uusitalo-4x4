@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.99.34
+- **HDR screens**: Settings, "HDR screen". The sun, its sparkle on water, lamps and reflections are shown brighter
+  than white; the rest of the picture looks as before. Off unless chosen. Switch HDR on in the system's display
+  settings too. "HDR brightest" sets how far it goes (400 to 1500 nits).
+
 ## 2.99.33
 - **Max engine: ray tracing**, on graphics cards that can (PC with Vulkan): light comes round from walls and ground,
   lamps and the sun throw exact shadows, and windows, car paint and water show houses that are behind you.

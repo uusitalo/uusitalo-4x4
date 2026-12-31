@@ -84,7 +84,8 @@ This removes the "downloaded from the internet" mark from this one app. It does 
 ## Install on Linux
 
 Needs a 64-bit PC and a graphics card with Vulkan drivers. On a strong card that can trace rays (AMD RX 6000 and newer, NVIDIA RTX), **Max** quality also
-turns on ray-traced light and reflections.
+turns on ray-traced light and reflections. On an HDR screen, Settings, **HDR screen** shows the sun, lamps and
+reflections brighter than white.
 
 ```
 unzip Uusitalo4x4-linux-*.zip
