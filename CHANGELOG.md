@@ -1,5 +1,8 @@
 # Uusitalo 4x4, changes
 
+## 2.99.21
+- The Ranger no longer pulls to the left when you pull away hard in two-wheel drive.
+
 ## 2.99.20
 - Forty-seven more garages, hunting shops, police stations and car dealers have a building of their own: a small
   one-room one, where a big one would not fit.
