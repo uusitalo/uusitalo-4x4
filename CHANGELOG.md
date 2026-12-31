@@ -1,5 +1,13 @@
 # Uusitalo 4x4, changes
 
+## 2.99.33
+- **Max engine: ray tracing**, on graphics cards that can (PC with Vulkan): light comes round from walls and ground,
+  lamps and the sun throw exact shadows, and windows, car paint and water show houses that are behind you.
+- It is on by itself at **Max** quality; the choice is in Settings, "Ray-traced light". It costs speed, and a strong
+  card is needed. On a Mac it is off unless chosen (not tried there yet). Old looks stay as they were.
+- The sun's path on water sparkles.
+- If the game ever goes down while starting with rays, the next start leaves them off by itself.
+
 ## 2.99.32
 - **Better models in the river town**: palms along the roads and by the restaurant at the dam, potted plants by shop
   doors, café tables and chairs, benches and leafy hedges, in place of the flat green boxes and the simple palm.
