@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.99.22
+- Restaurants, barbers and car service shops stand where the real ones are around Turku, under invented names and
+  with their own window: food at a restaurant, repairs at the car service, and at the barber a haircut that takes
+  off one police star when you have one or two. (Places: © OpenStreetMap contributors.)
+
 ## 2.99.21
 - The Ranger no longer pulls to the left when you pull away hard in two-wheel drive.
 
