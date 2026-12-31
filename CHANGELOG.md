@@ -1,5 +1,16 @@
 # Uusitalo 4x4, changes
 
+## 2.99.36
+- **The game is lighter for the graphics card**, and the picture is the same. On the test PC (Medium quality) a picture
+  now takes about 40 % less of the card's time from the driver's seat and about 30 % less behind the car; at Max
+  quality 15 to 25 % less. Cars, houses, street lamps, shadows and the sky are all drawn with less wasted work.
+- With a picture size under 100 % the game also needs clearly less graphics memory (most of all on a Mac).
+- **Roads look better**: new asphalt made from photos, pavements and kerbs that follow the street also in the middle
+  of town, and no more squiggly cracks or stripes on wide roads.
+- **Police cars drive around** poles, walls and other cars that are in their way, back out when stuck, and drive home
+  along the road when the chase is over.
+- Looking down through your own eyes no longer shows a lump of skin (it was your own neck).
+
 ## 2.99.35
 - **Houses have their details**: gutters and drain pipes, porches with steps and rails, corner boards, ladders, chimney
   tops, aerials and wheelie bins.
