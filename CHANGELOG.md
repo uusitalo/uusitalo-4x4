@@ -1,5 +1,12 @@
 # Uusitalo 4x4, changes
 
+## 2.99.26
+- Walls no longer turn brown from just under the roof down, with a sharp line: the shade for something overhead no
+  longer counts a roof's eaves.
+- The pickup at idle has no knocking any more; the sound while driving is as before.
+- Speed test: the result now reaches the computer that listens over the home network, and the "Graphics on Low" row
+  is really measured on Low.
+
 ## 2.99.25
 - A little faster with the next generation picture, the picture unchanged: about half a millisecond a frame on Low
   graphics (measured on a PC, not yet on a Mac).
