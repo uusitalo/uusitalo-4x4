@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.99.32
+- **Better models in the river town**: palms along the roads and by the restaurant at the dam, potted plants by shop
+  doors, café tables and chairs, benches and leafy hedges, in place of the flat green boxes and the simple palm.
+- The restaurant has framed windows with iron grilles, sills and a balcony rail.
+
 ## 2.99.31
 - **Settings are easier**: five parts in a row (Graphics, Sound, Driving, Game, Language), with sliders and switches as
   in most games. A short explanation stands beside the line you are on. The rarely used ones are under Effects and

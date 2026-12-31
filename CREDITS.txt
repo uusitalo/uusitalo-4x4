@@ -63,3 +63,7 @@ Things in India: "TATA 2515" by danieljorge435 (https://sketchfab.com/danieljorg
 (https://sketchfab.com/nayanpachori19), all from Sketchfab, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (turned, thinned and
 resized; lamps added to the lorry and its number plate painted out).
 The train horn: "Train Horn #2" by Joseph SARDIN, BigSoundBank.com (https://bigsoundbank.com/train-horn-2-s2846.html), CC0.
+
+Plants, palms, pots, chairs, tables and benches in the river town
+  Models from Poly Haven (polyhaven.com) and Mint (mint.gg), CC0 (public domain), made smaller for the web in the
+  "real-3d-models" collection. The hedges are made in Blender from the leaves of one of them.
