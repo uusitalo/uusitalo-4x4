@@ -1,5 +1,23 @@
 # Uusitalo 4x4, changes
 
+## 2.99.30
+- **Night picture**: the speckles on the road, the car and in the cab in headlight light are gone (Next generation
+  picture). Your headlamps now throw shadows close in front of the car also when it stands nose up in a forest, and
+  people have a soft shadow at their feet. The torch no longer switches off the car's lights.
+- **Ford Ranger**: one steering wheel instead of two. More grip on grass, gravel, forest floor and mud.
+- **Police and fire**: police drive better past poles and over grass, and arrest you when you ram them. Firemen can be
+  hit. A police officer no longer gets stuck inside your car.
+- **Things break**: poles, posts, bollards, bins and electric cabinets give way. A broken cabinet puts out the lamps
+  and the buildings round it.
+- **Effects**: smoke no longer glitches, wet wheels throw water, a bare rim gives sparks, bullet holes look better,
+  grenades show where they will fly. The LED bar lights the ground.
+- The helicopter flies like one, with a real searchlight.
+- Winter birches are bare, and yards have hedges and bushes. Tunnels have a better road, and underpasses can be
+  driven through.
+- Also: the map shows Norway and India only when you are there, picked-up bags show on the small map, the roof gun
+  stays on the car, buying clothes no longer changes your face, your home is a real house, shop fronts stay off the
+  road, Ravens drive their own wagon, and old bunkers hide guns.
+
 ## 2.99.29
 - **Trains can be heard**: the rumble and rail joints as one passes, a real horn coming up to a level crossing, and
   the bell while the crossing is shut.
