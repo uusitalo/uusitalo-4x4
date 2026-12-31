@@ -1,5 +1,20 @@
 # Uusitalo 4x4, changes
 
+## 2.99.29
+- **Trains can be heard**: the rumble and rail joints as one passes, a real horn coming up to a level crossing, and
+  the bell while the crossing is shut.
+- **Films**: the sauna films now happen at the sauna, with its window, steam off the stones, towels, evening light,
+  a ship on the horizon and a better camera. The drive with Jaska has its beer crate and is shown on the road. The
+  night film at the container yard has its containers and shows the find. Lofoten is shown when it is talked about.
+  Also fixed: who is shown when Reino is named, the dark search of the truck, a man who stood inside a car, the
+  wheel clamp that could not be seen and the hands of the man with it. Fades between scenes are softer, lines stay
+  up longer and the clock stands still while a film plays.
+- **Voices**: the narrator and Jaska have new voices, in English and Finnish. Prices are read out correctly.
+- The navigator's voice is quieter, with its own level up to 200 % in the sound settings.
+- The police now follow the way you are going. Looking through Reino's things is a task with directions.
+- The sea in Norway is more turquoise and moves more like water.
+- India: litter no longer flies off the car, the same as in Finland.
+
 ## 2.99.28
 - A new **Story** tab in the menu (career): what to do now, "Guide me to the story" with the distance, what goes on
   beside it, and everything the story page already had.
