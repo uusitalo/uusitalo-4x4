@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.99.16
+- Garages, gun shops, police stations and car dealers that were only a sign by the road now have a building: a repair
+  hall, a hunting shop, a police station or a car showroom, at 425 places. Where a house already stands behind the
+  sign, or there is no room, it is as before.
+
 ## 2.99.15
 - The loading screen has a sun that shows how far the loading is: it comes up from behind the Ranger, crosses the sky
   and goes down behind it again, with the figure in percent.
