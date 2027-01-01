@@ -1,5 +1,18 @@
 # Uusitalo 4x4, changes
 
+## 2.99.46: businesses of your own, and a parachute of real cloth (1 January 2027)
+- **Buy a business.** A bar, a pizza place, a delivery company or a scrapyard: 17 places are for sale in Turku, Raisio, Naantali, Kaarina, Lieto, Pori, Sastamala and other towns, from 4 400 € to 18 000 €. Go to the door and choose "This place is for sale". In the story you need the Ranger first. The place gets your sign over the door.
+- **It earns while you drive.** The money gathers in the till, and you fetch it at the door. A place that is looked after earns well: bring the stock, take a pizza or a parcel round against the clock, hire a band for the bar. Left alone it still earns, but much less.
+- **The Business page in the menu.** A map shows every place as a dot: green does well, yellow needs something, red has trouble, and the ring round it fills as the till does. Beside it is a list with the neediest first and the reason. Choose a place and you are guided there.
+- **Managers for many places.** One costs 800 € and a fifth of the takings. The manager keeps up the stock, the door and the till, and the money goes to your safe at home.
+- **Trouble at the door.** Sometimes somebody makes trouble in a bar or a pizza place. F throws him out, and some of them fight back. If nobody comes, he leaves by himself after breaking the chairs.
+- **The shadier side.** A card table in the back room, cigarettes and spirits from the harbour, and a scrapyard that strips the car you came with. More money, and more interest from the police, who may come and close the place for half a day.
+- **The gangsters notice when business is good.** Conmando names its price. Pay, throw them out, or set a trap with the police. Do nothing and the place is wrecked. This comes only after the story has told who they are, and it never changes your destination or main task.
+- The keepers, the troublemaker, Conmando and Constable Lehto speak aloud in English and Finnish. You hear the talk of the bar, the kitchen and the till from real recordings.
+- Not in multiplayer.
+- **The parachute's canopy is real cloth.** It comes out of its bag in a bundle and fills from the middle outwards. Its cells swell between the lines, and the brakes pull the tail down when you steer or slow down. After landing it sinks to the ground and lies there in folds.
+- To try the businesses at once, write in the chat: `lets run a business`, `lets see trouble` or `lets meet the gangsters`.
+
 ## 2.99.45: a plane and a helicopter to fly (1 January 2027)
 - **A small plane to fly.** It stands at Turku airport, and E gets in. W and S are the throttle, and the plane flies where you look: with the mouse, or A and D to turn, Shift up and Ctrl down. It needs speed to stay up: pulled up too hard without throttle it stalls, and the nose has to go down again. The flaps come out by themselves when it is slow. S brakes on the ground.
 - **A helicopter to fly.** It stands beside the plane. W S A D fly it over the ground, Shift lifts, Ctrl sets it down, the mouse turns it. Let go of the keys and it hangs still.
