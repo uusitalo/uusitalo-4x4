@@ -1,5 +1,13 @@
 # Uusitalo 4x4, changes
 
+## 2.99.47: signs, lights and a rainbow (1 January 2027)
+- **Fuel stations have a tall price sign by the road.** The mark of the chain on top, and under it 95, 98 and diesel in red and green lamps. The figures are the real price at the pump, and they change when the news changes the price of fuel.
+- **Blue direction boards before the junctions of main roads.** At hundreds of junctions, from Turku to Pori, Sastamala and Helsinki. Each has a small map of the junction, the towns every way leads to, road numbers, and districts near by on white. The directions are worked out from the game's own roads, so they never send you wrong.
+- **Traffic islands in the middle of the streets,** where the real ones are: about 600 of them, with a kerb of stone, the round blue "pass on this side" sign and its striped post. A crossing goes through the island. You feel the kerb in the wheels, and the other cars keep off it.
+- **Big yards and parking places are lit.** Tall masts with floodlights stand where a large paved place had no lamps.
+- **A rainbow** when the sun comes out after rain: look away from the sun while it is low. Sometimes there is a second, fainter one above it.
+- The direction boards, the signs on the islands and the light masts break when you drive into them. The price sign does not.
+
 ## 2.99.46: businesses of your own, and a parachute of real cloth (1 January 2027)
 - **Buy a business.** A bar, a pizza place, a delivery company or a scrapyard: 17 places are for sale in Turku, Raisio, Naantali, Kaarina, Lieto, Pori, Sastamala and other towns, from 4 400 € to 18 000 €. Go to the door and choose "This place is for sale". In the story you need the Ranger first. The place gets your sign over the door.
 - **It earns while you drive.** The money gathers in the till, and you fetch it at the door. A place that is looked after earns well: bring the stock, take a pizza or a parcel round against the clock, hire a band for the bar. Left alone it still earns, but much less.

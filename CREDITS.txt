@@ -47,7 +47,7 @@ roads, houses, shorelines and place names © OpenStreetMap contributors, Open Da
 Buildings of Turku and Kaarina (how many floors, what kind): the cities' open data "Turun ja Kaarinan rakennukset",
 CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 City bus lines and stops: open data of Turku region public transport (Föli), CC BY 4.0.
-The railway, level crossings, stations and pedestrian crossings: © OpenStreetMap contributors, Open Database License (ODbL).
+The railway, level crossings, stations, pedestrian crossings, traffic islands and the road numbers on direction boards: © OpenStreetMap contributors, Open Database License (ODbL).
 Dogs: "German Shepherd Dog" and "Golden Retriever Dog" from the real-3d-models collection by Mint (mint.gg), CC0 1.0, made smaller, with coats of our own.
 People figures: police officer, construction worker, airline pilot, realistic male and female and businesswoman characters from mint.gg, CC0 1.0.
 The cattle and the food stall in India: "Zebu Bull" by Mily (https://sketchfab.com/MilySonaManohar), "Water Buffalo" by kenchoo (https://sketchfab.com/kenchoo)
