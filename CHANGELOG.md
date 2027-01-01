@@ -1,5 +1,27 @@
 # Uusitalo 4x4, changes
 
+## 2.99.37
+- **Things break the way they are built.** Bins, benches, bollards, flower boxes, flagpoles, lanterns, car park lamps,
+  bus shelters, market stalls, café chairs, bicycles, level crossing posts and more each have their own limit: a slow
+  push only leans them, a harder hit breaks them. Benches come apart into wooden bars, shelters sag, planters crumble.
+  Houses, rock and big trees still stand.
+- **Lamps can be shot out**: street lamps, traffic lights, lanterns and car park lamps go dark with electric sparks.
+- **Shops along the streets of the towns**: windows with goods behind them, a name over each, awnings, light in the
+  evening. House doors come in several kinds and colours, and blocks of flats have glazed doors with a lit stairway.
+- **Turku Market Square is rebuilt** after the real one: the pavilions, the pattern of the paving, stalls and lamps.
+- **Lights**: street lamps now light the road up to about a kilometre away; before only the nearest 40 metres. Better traffic lights, softer glow
+  round lamps, rings that shine, and no white blob in front of cars in fog.
+- **Puddles splash** when you walk or drive through them, and people have a shade where their feet meet the ground.
+- **A broken tyre comes off**: you drive on the bare rim, with sparks.
+- **Lorries and buses have a real recorded engine sound**, and lorries a real horn.
+- **Police and gangs**: they are angry only with the one who hurt them. Shooting between police and Conmando no longer
+  turns them on you. Police notice you in a dark car right beside them, and search with lights where they last saw you.
+- **Navigator arrows** are brighter, follow the car smoothly and fade one by one.
+- The dashboard shows which tyres are on. Looking back from the driver's seat shows the inside of the car, and the view
+  no longer turns back by itself when you look around.
+- The driver cannot shoot backwards; a passenger in multiplayer can.
+- The hint for the torch is at the bottom of the screen.
+
 ## 2.99.36
 - **The game is lighter for the graphics card**, and the picture is the same. On the test PC (Medium quality) a picture
   now takes about 40 % less of the card's time from the driver's seat and about 30 % less behind the car; at Max

@@ -63,6 +63,8 @@ Things in India: "TATA 2515" by danieljorge435 (https://sketchfab.com/danieljorg
 (https://sketchfab.com/nayanpachori19), all from Sketchfab, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (turned, thinned and
 resized; lamps added to the lorry and its number plate painted out).
 The train horn: "Train Horn #2" by Joseph SARDIN, BigSoundBank.com (https://bigsoundbank.com/train-horn-2-s2846.html), CC0.
+The motor and horn of lorries and buses: "Truck Engine" (s1443), "Truck, maneuvering and unloading" (s1449), "Garbage truck" (s3577, s3578) and
+"Truck Horn" (s2721) by Joseph SARDIN, BigSoundBank.com, CC0 (cut into even loops for the game).
 
 Plants, palms, pots, chairs, tables and benches in the river town
   Models from Poly Haven (polyhaven.com) and Mint (mint.gg), CC0 (public domain), made smaller for the web in the
