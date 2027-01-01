@@ -1,5 +1,19 @@
 # Uusitalo 4x4, changes
 
+## 2.99.40: races, chases and animals (1 January 2027)
+- **Races are easier to follow.** Tall orange flags with arrows stand at the next gate, smaller ones at the one after it, and black and white ones at the finish. The navigator shows the way along the course.
+- Opponents no longer vanish or jump in front of your eyes. One who rolls over stays there until you look away.
+- R takes you back to the last gate you passed, never forward, so leaving the course is no short cut.
+- **Opponents in the forest races get on.** They stood still at the first hill or tree. They now look for room between the trees, have the pull for the hills, and no tree or stone stands on the course itself.
+- Forest rounds no longer turn back on themselves at the start line, where the cars met head-on.
+- Your money is always on the screen while driving, in races too.
+- **Conmando drive away from the police.** They keep to the roads and get out only when their car is wrecked, held in (you can do that too) or stuck. Once they are rid of the police they may come back at you. They no longer run after police cars on foot.
+- **Police cars get past a post or a wall.** They look ahead, back up and go round on the side with more room. One tries to get in front of the car they chase, and a flat tyre can end the chase. Police who are after Conmando come for you when you break the law near them.
+- **The animals in India walk about.** Cows, buffaloes and street dogs graze, wander along the roads, cross them now and then, and step aside for a car or a horn.
+- New dogs, in India and on leashes in Finland. They walk and trot properly.
+- Chases overtake slower traffic instead of braking behind it or driving into it.
+- Lorries, buses and tractors no longer park with their nose in a house.
+
 ## 2.99.39: India and Norway are far away (1 January 2027)
 - India and Norway have been moved far outside Finland. They can no longer be seen from the Finnish side, not in the distance and not on the map, and no road leads there by chance. The story takes you there, as before.
 - Saves made in India or Norway still open in the right place.
