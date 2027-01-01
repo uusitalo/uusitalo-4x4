@@ -38,6 +38,9 @@ G. Samaniego, free for non-commercial use. Names and colours are the game's own.
 Local news (only when turned on): Yle's public RSS feeds, https://yle.fi. Used to pick subjects; the sentences in the
 game are the game's own.
 
+Real road works and closed roads: Fintraffic / digitraffic.fi, license CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). Read from its open data while you play, and fitted to the game's roads.
+
 Lofoten: heights from the digital terrain model of the Norwegian Mapping Authority (Kartverket, geonorge.no), CC BY 4.0;
 roads, houses, shorelines and place names © OpenStreetMap contributors, Open Database License (ODbL).
 

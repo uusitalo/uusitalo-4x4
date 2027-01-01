@@ -1,5 +1,14 @@
 # Uusitalo 4x4, changes
 
+## 2.99.44: real road works (1 January 2027)
+- **Real road works and closed roads.** The game asks Fintraffic's open data what is being worked on today, and it is there on the same road in the game: warning signs, barriers, a digger and its workers in their real working hours, blinking lamps at night. Where the real works have a lower speed limit, the game has it too, and the other cars and the police know it.
+- **Closed roads are closed.** The navigator and the traffic take another way. Two half rows of barriers leave a slow bend through, so a house or a task on a closed road can always be reached. If a road is the only way somewhere, it stays open past the works.
+- They are on the map (orange with a mark for works, red for a closed road; point at one to read about it) and in the phone under Local news. You are told when you drive towards one.
+- It can be switched off in Settings, Game: "Real road works and closed roads". Films and races are never disturbed by them. Accidents and road conditions are not used.
+- **Lofoten's villages have lawns.** Whole villages stood on bare gravel. Now there is grass between the houses, with a gravel way from each house to its road.
+- **Lofoten's sea has one colour to the horizon.** The bright water used to meet nearly black sea in a straight line.
+- When your car was towed or set back in the middle of traffic, a lorry could be left standing inside it for good. Now the road is cleared first.
+
 ## 2.99.43: the road from Pori to Huittinen, and lawns (1 January 2027)
 - **A new stretch of road: Pori to Huittinen.** Road 2 along the Kokemäki river, through Nakkila, Harjavalta and Kokemäki, 65 km made from survey data. It joins Pori and Sastamala, so there is a round to drive: Turku, Pori, Huittinen and back.
 - **Three new towns.** Nakkila, Harjavalta and Kokemäki have their real streets, street names, house numbers, railway, petrol stations, shops and places to eat.
