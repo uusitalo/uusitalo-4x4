@@ -1,5 +1,24 @@
 # Uusitalo 4x4, changes
 
+## 2.99.43: the road from Pori to Huittinen, and lawns (1 January 2027)
+- **A new stretch of road: Pori to Huittinen.** Road 2 along the Kokemäki river, through Nakkila, Harjavalta and Kokemäki, 65 km made from survey data. It joins Pori and Sastamala, so there is a round to drive: Turku, Pori, Huittinen and back.
+- **Three new towns.** Nakkila, Harjavalta and Kokemäki have their real streets, street names, house numbers, railway, petrol stations, shops and places to eat.
+- **Lawns round the homes.** In Pori, in Ahlainen and along the road to Helsinki the yards of whole neighbourhoods were bare gravel. Now there is grass, with a gravel way from each house to its street. In and round Turku many homes got such a way too.
+- The fine stripes of a groomed ski slope no longer show as a thin line round yards in winter.
+- **Driving in rain looks and sounds better.** The rings round the wheels in puddles are gone, and so is the slapping sound. The drops of water on the camera are small and soft now: no more round discs with a bright edge.
+- **Forest beyond the edges.** Past the built country along the new roads the hills were bare and looked like plastic. Now the forests stand where they really are, as far as you can see, in all Finnish areas.
+- Pines in winter look like pines: snow lies on the needles in clumps with green between, where every tuft used to be one white leaf.
+- **Story films look as they were meant to.** Seen again from "Story so far", each film now plays at its own place, with the car, clothes, weather, time of day and season of the story, whatever you drive and wherever you are now. Afterwards everything is as it was. The long film runs in the order of the story.
+- Watching a film again never changes your game: nothing is found, given or saved while you are at the film's place.
+- Constable Lehto is himself in the very first film too, and the letters one opens are seen in one's hands.
+- **Real tunnels in Lofoten.** Five tunnels on the road through the islands are open, with walls, lamps and the mountain over them. The road goes on north past Hamnøy, where it used to end in grass, and a closed-road barrier stands where the area ends.
+- **Softer bridges.** The road rises on to a bridge in a long curve instead of a kink, in Lofoten and everywhere else.
+- **The camera stays out of buildings**, in the car and on foot.
+- Motorbikes, mopeds and cars wait behind your car or go round it. They used to drive through it when it stood in their way.
+- Light poles and lamps that stood in a lane in the Indian towns are now beside the road.
+- Spray from the wheels on wet roads is thin streaks of water, no longer a white cloud.
+- A police car that gets stuck against another car backs off and goes round.
+
 ## 2.99.42: Ellivuori ski resort and real roofs (1 January 2027)
 - **Ellivuori ski resort by the lake, 17 km by road from Vammala.** The hill, the slopes, the lifts, the hotel area and the road there are in their real places and at their real heights, made from survey data.
 - **In winter the lifts run** from ten in the morning to eight in the evening: people are pulled up, ski down in turns and go round you. Park on a lift's track and it stops. At night and early in the morning the snow guns blow. Both can be heard close by. In the other seasons the lifts stand still and the hill is there to climb with the Ranger.
@@ -7,6 +26,7 @@
 - Pick Ellivuori ski resort in the navigator's list of sights to get there. Bigger towns that are farther away have a list of their own now; only the two dozen nearest places showed before.
 - **Real roofs for houses with wings.** More than half of the one-family houses are not plain boxes, and those had a flat lid for a roof. Now they have pitched roofs that meet each other as they should, everywhere in Finland.
 - In winter people on the streets wear long sleeves and trousers. Some used to walk about in T-shirts and shorts.
+
 ## 2.99.41: the road to Sastamala (1 January 2027)
 - **A new area: Sastamala.** Drive north from Turku through Aura, Oripää, Virttaa and Huittinen to Vammala, 116 km of real road made from survey data, with the country on both sides of it. Nothing needs to be unlocked: follow the road or pick a place on the map.
 - **Four places to stop at.** Oripää, Virttaa, Huittinen and Vammala have their real streets, street names, house numbers, railway, crossings and bridges, with traffic and people.
