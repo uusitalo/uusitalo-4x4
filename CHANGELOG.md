@@ -1,5 +1,17 @@
 # Uusitalo 4x4, changes
 
+## 2.99.48: your story, your choice (1 January 2027)
+- **More choices in the main story.** Five new questions come up in the later part of it. What you answer changes what people say, who is waiting for you, how hard a fight is and what it costs.
+- **More than one ending.** The story can now end in several ways, and which ones are open depends on what you have answered before. Each has its own film.
+- **See the other endings without starting again.** When the story is over, the Story page shows your answers and the endings you have found, and one button takes you back to the last question.
+- All of it is spoken in English and in Finnish.
+- **Wounds show.** A hit in the leg or the arm bleeds through the clothes just there and runs down, drops stay on the ground, and whoever is hit holds the place with a free hand and limps on that leg. First aid puts a white bandage on it. The same goes for the police, the gangs and people in the street, and for other players.
+- **Above the health there is now a small figure** with the hurt limb in red: what it does (no running, or a shaky aim), for how long, and what helps. One can now bandage a hurt arm or leg even when the health is full.
+- What people out walking carry has its right colours: bags, prams, bicycles, sticks and dogs were the colour of skin.
+- **A new kind of man on the street.** The first of the new people: real cloth folds, pores, hair and seams, made at a much higher quality than the old ones. More will follow.
+- A wooden shelter with a bench at one bus stop.
+- Faces no longer turn brick red when the sun is low.
+
 ## 2.99.47: signs, lights and a rainbow (1 January 2027)
 - **Fuel stations have a tall price sign by the road.** The mark of the chain on top, and under it 95, 98 and diesel in red and green lamps. The figures are the real price at the pump, and they change when the news changes the price of fuel.
 - **Blue direction boards before the junctions of main roads.** At hundreds of junctions, from Turku to Pori, Sastamala and Helsinki. Each has a small map of the junction, the towns every way leads to, road numbers, and districts near by on white. The directions are worked out from the game's own roads, so they never send you wrong.

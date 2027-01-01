@@ -13,6 +13,7 @@ The navigator's voice was made with Kokoro-82M, Apache License 2.0. The club's m
 Scanned trees, stumps, stones, ground and building textures: Poly Haven, CC0. Asphalt with cracks: ambientCG (Asphalt027C), CC0. Sounds: recordings from freesound.org, CC0.
 People: bodies, clothes, hair and skins from the MakeHuman project, CC0. Pistol: Poly Haven, CC0. Sounds of guns, steps and the
 siren were made for this game.
+The new kind of man on the street (from version 2.99.48): made with Humanoit (humanoit.dev), figure data by Epic Games.
 The main character's newer head, hair and body (from version 2.84.0): made with MetaHuman, Epic Games. His jeans:
 "male classic jeans" by punkduck, CC BY 4.0; his T-shirt by MRT, CC0; both from the MakeHuman community's packs.
 Hooded jacket by Elvaerwyn, CC BY 4.0; "male trousers" 1 and 2 by Mindfront, CC BY 4.0; fisherman sweater by MRT, CC0; all
