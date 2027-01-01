@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.99.39: India and Norway are far away (1 January 2027)
+- India and Norway have been moved far outside Finland. They can no longer be seen from the Finnish side, not in the distance and not on the map, and no road leads there by chance. The story takes you there, as before.
+- Saves made in India or Norway still open in the right place.
+- The hills north of the river town in India can be seen now. The Norwegian mountains used to stand in front of them.
+- On the road to Helsinki the far view is the real one again. Before, strange mountains and sea showed there far out.
+
 ## 2.99.38: the story holds together (1 January 2027)
 - **The whole story was read through and put in order.** Places where it could stop, come in the wrong order or say two different things are mended.
 - After buying the Ranger you drive a little way first. The search of the car comes when you stop.
