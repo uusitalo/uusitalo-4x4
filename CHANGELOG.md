@@ -1,5 +1,17 @@
 # Uusitalo 4x4, changes
 
+## 2.99.45: a plane and a helicopter to fly (1 January 2027)
+- **A small plane to fly.** It stands at Turku airport, and E gets in. W and S are the throttle, and the plane flies where you look: with the mouse, or A and D to turn, Shift up and Ctrl down. It needs speed to stay up: pulled up too hard without throttle it stalls, and the nose has to go down again. The flaps come out by themselves when it is slow. S brakes on the ground.
+- **A helicopter to fly.** It stands beside the plane. W S A D fly it over the ground, Shift lifts, Ctrl sets it down, the mouse turns it. Let go of the keys and it hangs still.
+- Both have a cockpit with working dials, lights that show at night, and real recorded motor sounds: a Robinson R44 helicopter and a Cessna 152. C changes between the pilot's eyes and the view from behind.
+- **The engine can fail in the air.** It does not happen on every flight, but a knock makes it likelier. First it coughs and smokes, then it stops. The plane still glides and can be landed. The helicopter sinks with its rotor turning in the wind, and Shift just over the ground softens the landing.
+- **Jump out with a parachute.** Press E twice in the air. You fall, Space opens the parachute, A and D steer, S slows it just before the ground. If you forget, it opens by itself. The empty plane flies on and crashes. Lower than 30 metres is too low to jump.
+- A hard landing or a house in the way wrecks them. A new one is brought to the airport in a while. Set down on water they are lost, and you swim.
+- In the story a flight costs 100 € (the plane) or 200 € (the helicopter). In free roaming they are free. Not in multiplayer yet.
+- You can fly a few kilometres past the built world, then it turns you back. India and Norway are still reached from the terminal.
+- Both are marked on the map, with a blue sign at the airport.
+- To try them at once, write in the chat: `lets fly a plane` or `lets fly a helicopter`. To try the parachute, write `lets break the engine` in the air.
+
 ## 2.99.44: real road works (1 January 2027)
 - **Real road works and closed roads.** The game asks Fintraffic's open data what is being worked on today, and it is there on the same road in the game: warning signs, barriers, a digger and its workers in their real working hours, blinking lamps at night. Where the real works have a lower speed limit, the game has it too, and the other cars and the police know it.
 - **Closed roads are closed.** The navigator and the traffic take another way. Two half rows of barriers leave a slow bend through, so a house or a task on a closed road can always be reached. If a road is the only way somewhere, it stays open past the works.
