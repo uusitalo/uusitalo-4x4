@@ -2,6 +2,7 @@ Contains data from the National Land Survey of Finland: elevation model 2 m, top
 data, orthophotos. Licence CC BY 4.0, https://www.maanmittauslaitos.fi/en/opendata-licence-cc40
 The road to Helsinki is made from the 10 m elevation model and the topographic database of the National Land Survey.
 The Sastamala area (Aura, Oripää, Huittinen, Vammala) comes from the same survey data, fetched through kartat.kapsi.fi, CC BY 4.0.
+The Ellivuori ski hill (heights, slopes, woods) comes from the same survey data; its slopes, lifts and service places: © OpenStreetMap contributors, Open Database License (ODbL).
 Contains data from the Finnish Forest Centre (Metsäkeskus): canopy height model and forest grid data. Licence CC BY 4.0.
 Changed: trails, small bumps, mud, stones, road paint, lamps, cars and people were added; tree kinds are estimates.
 Places of stores, petrol stations and landmarks, which way traffic goes on each road and the street names: © OpenStreetMap contributors, Open Database License (ODbL),

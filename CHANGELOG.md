@@ -1,5 +1,12 @@
 # Uusitalo 4x4, changes
 
+## 2.99.42: Ellivuori ski resort and real roofs (1 January 2027)
+- **Ellivuori ski resort by the lake, 17 km by road from Vammala.** The hill, the slopes, the lifts, the hotel area and the road there are in their real places and at their real heights, made from survey data.
+- **In winter the lifts run** from ten in the morning to eight in the evening: people are pulled up, ski down in turns and go round you. Park on a lift's track and it stops. At night and early in the morning the snow guns blow. Both can be heard close by. In the other seasons the lifts stand still and the hill is there to climb with the Ranger.
+- Groomed snow on the slopes, with the fine stripes of the piste machine, and floodlights in the dark.
+- Pick Ellivuori ski resort in the navigator's list of sights to get there. Bigger towns that are farther away have a list of their own now; only the two dozen nearest places showed before.
+- **Real roofs for houses with wings.** More than half of the one-family houses are not plain boxes, and those had a flat lid for a roof. Now they have pitched roofs that meet each other as they should, everywhere in Finland.
+- In winter people on the streets wear long sleeves and trousers. Some used to walk about in T-shirts and shorts.
 ## 2.99.41: the road to Sastamala (1 January 2027)
 - **A new area: Sastamala.** Drive north from Turku through Aura, Oripää, Virttaa and Huittinen to Vammala, 116 km of real road made from survey data, with the country on both sides of it. Nothing needs to be unlocked: follow the road or pick a place on the map.
 - **Four places to stop at.** Oripää, Virttaa, Huittinen and Vammala have their real streets, street names, house numbers, railway, crossings and bridges, with traffic and people.
