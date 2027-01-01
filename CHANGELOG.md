@@ -1,5 +1,19 @@
 # Uusitalo 4x4, changes
 
+## 2.99.38: the story holds together (1 January 2027)
+- **The whole story was read through and put in order.** Places where it could stop, come in the wrong order or say two different things are mended.
+- After buying the Ranger you drive a little way first. The search of the car comes when you stop.
+- People ring you about the next meeting: you hear who waits and where.
+- Side stories have their own marks on the map and their own lines on the Story page. The box on the screen says what to do there.
+- If something needs the evening or the night, you can stay and wait there.
+- The price of the Ranger can lie partly in the safe at home: the main task now says so and leads there.
+- The seasons follow the story from winter to summer, and change after a film and not in front of your eyes.
+- After the long drive north you drive the last kilometres yourself. After the ending Jaska can drive you home.
+- Loading another save no longer carries a tape, a call or a trip over from the game you left.
+- A saved game in the middle of a trip starts where you set off.
+- The ferry from Turku to Lofoten opens when the story has told of it. In free driving it always goes.
+- Kerbs along the streets are straighter.
+
 ## 2.99.37
 - **Things break the way they are built.** Bins, benches, bollards, flower boxes, flagpoles, lanterns, car park lamps,
   bus shelters, market stalls, café chairs, bicycles, level crossing posts and more each have their own limit: a slow
