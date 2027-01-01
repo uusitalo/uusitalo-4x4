@@ -1,5 +1,14 @@
 # Uusitalo 4x4, changes
 
+## 2.99.41: the road to Sastamala (1 January 2027)
+- **A new area: Sastamala.** Drive north from Turku through Aura, Oripää, Virttaa and Huittinen to Vammala, 116 km of real road made from survey data, with the country on both sides of it. Nothing needs to be unlocked: follow the road or pick a place on the map.
+- **Four places to stop at.** Oripää, Virttaa, Huittinen and Vammala have their real streets, street names, house numbers, railway, crossings and bridges, with traffic and people.
+- More than a hundred shops, petrol stations, cafés and restaurants stand where such places really are. Their names are invented.
+- The churches stand in their places. Tyrvää church in Vammala has its two towers, which few churches in Finland have.
+- **Better yards in the new area:** lawns round the homes with a gravel drive to the street, paved ground at shops and real car parks.
+- The navigator's time on long ways is closer to the truth. It used to promise almost two hours for 60 km.
+- The map page shows the new area, and the country beside it in darker colours. A false strip of sea east of Säkylä is gone.
+
 ## 2.99.40: races, chases and animals (1 January 2027)
 - **Races are easier to follow.** Tall orange flags with arrows stand at the next gate, smaller ones at the one after it, and black and white ones at the finish. The navigator shows the way along the course.
 - Opponents no longer vanish or jump in front of your eyes. One who rolls over stays there until you look away.
