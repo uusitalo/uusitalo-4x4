@@ -1,5 +1,16 @@
 # Uusitalo 4x4, changes
 
+## 2.99.50: your own name over the door, and tighter turns in the air (1 January 2027)
+- **Your business is easy to know.** When you have bought a place, your own name is on the wall, over the door, on the counter's page and on the map, with a gold star beside each. When you come close, a small card at the top of the screen says that it is yours, how it is doing and what is in the till.
+- **Congratulations!** Buying a business is now a moment of its own: a flash, confetti, a cheer, and the keeper and guests wave.
+- **The guide leads to the door.** Before, it stopped on the road, sometimes beside the wrong house. Three bars (Turku, Raisio, Kaarina) have moved to a door right by a street; if you own one of them, it has moved with its till and stock. Places for sale show their price over the door.
+- Shops and garages in low houses had no front at all; now they have a window, a door and a sign.
+- **People are solid.** You can no longer walk through them, and they step round you.
+- **People stand like people.** Many leaned back with the hips far ahead. Standing, talking on the phone, drinking, crossed arms and hands on the hips are all made again or straightened.
+- **Softer bodies and working muscles.** The chest and the stomach give way under an arm instead of the arm going in, and the muscles of arms and legs tighten when they work.
+- **The plane and the helicopter turn much tighter.** Hold A or D and the plane leans up to 75 degrees and comes half round in about 6 seconds and 150 metres; before it took 21 seconds and 700 metres. It never leans so far that the wing lets go at the speed it has. The helicopter turns a corner at full speed in 3.5 seconds instead of 10.
+- **Dearer things under the bar's table.** A hand grenade costs 900 €, a remote charge 1 500 € and a belt for the M249 1 200 €, each price for one piece. The same goods cost the same everywhere.
+
 ## 2.99.49: a film while it loads, and a show at the night club (1 January 2027)
 - **A new loading screen: a short film.** Seven shots taken in the game itself: a dusty road at sunset, the police behind you, snow from the air, a wet street at night, a boat, a car blowing up, and uncle's slippers. Each start begins with another one. Under the picture the Ranger drives along the horizon, with the sun rising and setting behind it, to show how far the loading is. The page that loads the ground before a drive has the same film. Opening the game takes no longer than before.
 - **A show at the night club.** Six numbers by turns on the stage: Charleston, salsa, breakdance, macarena, a dance from Punjab and a Cossack dance, with different dancers, women and men, each in clothes of their own. The whole floor joins in the macarena.
