@@ -1,5 +1,13 @@
 # Uusitalo 4x4, changes
 
+## 2.99.49: a film while it loads, and a show at the night club (1 January 2027)
+- **A new loading screen: a short film.** Seven shots taken in the game itself: a dusty road at sunset, the police behind you, snow from the air, a wet street at night, a boat, a car blowing up, and uncle's slippers. Each start begins with another one. Under the picture the Ranger drives along the horizon, with the sun rising and setting behind it, to show how far the loading is. The page that loads the ground before a drive has the same film. Opening the game takes no longer than before.
+- **A show at the night club.** Six numbers by turns on the stage: Charleston, salsa, breakdance, macarena, a dance from Punjab and a Cossack dance, with different dancers, women and men, each in clothes of their own. The whole floor joins in the macarena.
+- **Sit down and watch it.** F on the sofa by the floor, or close to the stage. C changes the view: eight cameras round the room that cut with the music, or your own eyes.
+- People on the dance floor no longer all dance the same way.
+- **Hands and arms stay outside the body.** They went through broad stomachs and wide skirts when people danced, talked, folded their arms or held their hips. Every figure is measured, and its arms are kept clear of its own body and of each other.
+- **The Ranger's headlamps shine.** Only the low lamps in the bumper were bright; the main headlamps looked as if they were off.
+- Faces and cars in the films at night have light on them without balls of light hanging in the air beside them.
 ## 2.99.48: your story, your choice (1 January 2027)
 - **More choices in the main story.** Five new questions come up in the later part of it. What you answer changes what people say, who is waiting for you, how hard a fight is and what it costs.
 - **More than one ending.** The story can now end in several ways, and which ones are open depends on what you have answered before. Each has its own film.
