@@ -1,5 +1,16 @@
 # Uusitalo 4x4, changes
 
+## 2.99.51: new faces for the two friends (2 January 2027)
+- **The main character is made again from the ground up:** face, hair, beard, body and clothes, in much finer detail. He wears a linen shirt, jeans and running shoes. The black T-shirt of before is still in the clothes shops, and so is every older outfit.
+- **Jaska is made again the same way:** face, glasses, long beard, leather vest and palm shirt. If you liked an earlier one better: Settings, "Friends' faces".
+- **New clothes no longer change who you are.** All the outfits in the shops now have the new face.
+- **Clothes you bought stay on.** Some of them were forgotten when the game was started again, and vests and helmets did not show on them. Both are cured.
+- **Hands on the handlebar.** On motorbikes and mopeds the rider now holds the bar, leans forward as far as it takes, and the hands turn with it. Before, they floated above it. Through the rider's eyes you now see the bar and not your own shoulders.
+- **The sauna scenes are in the right place.** When you watched the whole story from the menu, they played far away from the sauna.
+- **The people outside your bar are real now.** Bullets, grenades, fists and cars went straight through them, and through those on the walking street by Turku market square. Now they fall, run away, and the police hear of it. They come back when you have been away.
+- **No more road signs in the middle of a lane.** About 1 400 signs across the map stood on another road than their own, mostly where a lane joins. They are moved to the roadside, and 81 that had no room are left out.
+- Dark corners and skin close up: a faint grid that could be seen on faces is gone.
+
 ## 2.99.50: your own name over the door, and tighter turns in the air (1 January 2027)
 - **Your business is easy to know.** When you have bought a place, your own name is on the wall, over the door, on the counter's page and on the map, with a gold star beside each. When you come close, a small card at the top of the screen says that it is yours, how it is doing and what is in the till.
 - **Congratulations!** Buying a business is now a moment of its own: a flash, confetti, a cheer, and the keeper and guests wave.
