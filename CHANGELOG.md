@@ -1,5 +1,11 @@
 # Uusitalo 4x4, changes
 
+## 2.99.53: cloth you can see, and two faults gone (2 January 2027)
+- **Clothes have a weave.** Linen, denim and knitwear show their threads when you stand close, instead of flat colour.
+- **People keep their full shape further away.** The game draws the finest copy of a person for as far as your computer has time to spare, and steps down only when it must.
+- **A walker's red bag no longer lights up like a tail light** in rain or at dusk.
+- **R no longer sets the car down at an edge.** Back on the wheels now looks at the ground a car's length around and keeps away from quays, ditches and cut banks.
+
 ## 2.99.52: hospitals where they really are (2 January 2027)
 - **Hospitals, health centres and police stations are in their real places.** 65 of them, from Meilahti to Houtskari and Pori, each in the house it really is in, with glass doors under a roof, its name over them and light all night. Walk in with F, or stop the car by the door. The first aid posts, which were only a sign by the road, are gone.
 - **The police helicopter's light is real.** The beam begins at the lamp under its nose, ends where it lands, and trees, houses and people throw shadows in it. Before, a painted streak began in the empty air beside the helicopter.
