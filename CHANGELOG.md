@@ -1,5 +1,10 @@
 # Uusitalo 4x4, changes
 
+## 2.99.52: hospitals where they really are (2 January 2027)
+- **Hospitals, health centres and police stations are in their real places.** 65 of them, from Meilahti to Houtskari and Pori, each in the house it really is in, with glass doors under a roof, its name over them and light all night. Walk in with F, or stop the car by the door. The first aid posts, which were only a sign by the road, are gone.
+- **The police helicopter's light is real.** The beam begins at the lamp under its nose, ends where it lands, and trees, houses and people throw shadows in it. Before, a painted streak began in the empty air beside the helicopter.
+- **Back on the wheels at once.** The hint to press R comes as soon as the car lies still. R also turns the car over when you have climbed out and stand beside it.
+
 ## 2.99.51: new faces for the two friends (2 January 2027)
 - **The main character is made again from the ground up:** face, hair, beard, body and clothes, in much finer detail. He wears a linen shirt, jeans and running shoes. The black T-shirt of before is still in the clothes shops, and so is every older outfit.
 - **Jaska is made again the same way:** face, glasses, long beard, leather vest and palm shirt. If you liked an earlier one better: Settings, "Friends' faces".
